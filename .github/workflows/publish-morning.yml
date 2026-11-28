@@ -1,0 +1,48 @@
+name: publish-morning
+# Every day at 05:00 Qatar time (02:00 UTC = 21:00 New York): posts one Short from queue/morning.txt
+# (same line format as publish.txt, normally "<episode> <date> <short-id>"). Owner's call, 28 Nov 2026.
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+  push:
+    paths: ["queue/go-morning.txt"]   # pushed by the 05:00 Windows task so the post goes out on time
+concurrency:
+  group: publish
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pyyaml requests
+      - name: Publish the queued morning Short
+        env:
+          MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+        run: |
+          # queue/morning.txt: one "<episode> [YYYY-MM-DD] [short-id]" per line. The first line whose date is
+          # today or earlier (or that has no date) is posted tonight and removed; later lines wait for their day.
+          # With a short id (b, c, d...) only that extra Short of the episode is posted.
+          today=$(date -u +%F)
+          line=$(tr -d '\r' < queue/morning.txt | awk -v t="$today" 'NF && ($2=="" || $2<=t) {print; exit}')
+          ep=$(echo "$line" | awk '{print $1}')
+          sid=$(echo "$line" | awk '{print $3}')
+          if [ -z "$ep" ]; then echo "nothing due today"; exit 0; fi
+          sed -i "s/^  mode: .*/  mode: make/" config.yml
+          python -m oaf.upload --episode "$ep" ${sid:+--short "$sid"} \
+            --base-url "https://github.com/${{ github.repository }}/releases/download/$ep/"
+          git checkout config.yml
+          echo "$ep $(date -u +%F) $sid" >> queue/published.txt
+          tr -d '\r' < queue/morning.txt | grep -vxF "$line" > queue/rest.txt || true
+          mv queue/rest.txt queue/morning.txt
+          git config user.name "oaf-bot"
+          git config user.email "oaf-bot@users.noreply.github.com"
+          git add queue/
+          git commit -m "published $ep $sid (morning)"
+          git pull --rebase -q && git push
