@@ -72,12 +72,33 @@
    "cue": "The nearest big airport is too far"
   },
   {
+   "n": 109,
+   "t": "0:16",
+   "tool": "flux",
+   "prompt": "Airliner gliding over the dark Manitoba prairie",
+   "cue": "aircraft is now, effectively, a"
+  },
+  {
    "n": 6,
    "t": "0:24",
    "tool": "flux",
    "prompt": "Airliner gliding over the dark flat prairie of Manitoba at dusk, engines dark, lakes reflecting the sky",
    "sfx": "wind",
-   "cue": "a hundred and thirty tonne glider"
+   "cue": "This was not a leak. It"
+  },
+  {
+   "n": 101,
+   "t": "0:24",
+   "tool": "flux",
+   "prompt": "Crumpled paper fuel slip with blurred handwritten numbers",
+   "cue": "It was a number. One number"
+  },
+  {
+   "n": 102,
+   "t": "0:24",
+   "tool": "flux",
+   "prompt": "Twin-engine airliner high in a dark evening sky, engines silent",
+   "cue": "In the next ten minutes, you"
   },
   {
    "n": 7,
@@ -145,6 +166,13 @@
    "cue": "But the captain, Robert Pearson, believed"
   },
   {
+   "n": 116,
+   "t": "1:40",
+   "tool": "flux",
+   "prompt": "Hand holding a measuring stick by a fuel tank",
+   "cue": "So they would measure the fuel"
+  },
+  {
    "n": 15,
    "t": "1:50",
    "tool": "flux",
@@ -184,6 +212,20 @@
    "sfx": "pencil",
    "chapter": "The number",
    "cue": "Here is where the mistake"
+  },
+  {
+   "n": 110,
+   "t": "2:30",
+   "tool": "flux",
+   "prompt": "Ground crew pulling a dipstick from under a wing",
+   "cue": "The ground crew measured how much"
+  },
+  {
+   "n": 111,
+   "t": "2:30",
+   "tool": "flux",
+   "prompt": "Diagram: fuel tank, measuring stick, litre jug",
+   "cue": "To turn litres into weight, you"
   },
   {
    "n": 20,
@@ -251,6 +293,13 @@
    "cue": "The first warning came"
   },
   {
+   "n": 114,
+   "t": "4:20",
+   "tool": "flux",
+   "prompt": "Two amber warning lights in a dark cockpit",
+   "cue": "Then a second warning. The right"
+  },
+  {
    "n": 28,
    "t": "4:35",
    "tool": "flux",
@@ -275,6 +324,13 @@
    "cue": "a small propeller dropped out into the wind"
   },
   {
+   "n": 112,
+   "t": "5:05",
+   "tool": "flux",
+   "prompt": "Open manual with blank pages",
+   "cue": "No manual had a page for"
+  },
+  {
    "n": 31,
    "t": "5:20",
    "tool": "flux",
@@ -289,6 +345,13 @@
    "prompt": "Pilot's hands on an airliner control column, gripping firmly, dim light",
    "sfx": "breathing",
    "cue": "He found the speed that would carry"
+  },
+  {
+   "n": 115,
+   "t": "5:35",
+   "tool": "flux",
+   "prompt": "First officer writing calculations on a notepad",
+   "cue": "The first officer, Maurice Quintal, did"
   },
   {
    "n": 33,
@@ -324,6 +387,20 @@
    "cue": "Two boys were riding bicycles"
   },
   {
+   "n": 103,
+   "t": "6:35",
+   "tool": "flux",
+   "prompt": "Two pilots seen from behind, runway far below, too high",
+   "cue": "As they approached, the pilots saw"
+  },
+  {
+   "n": 104,
+   "t": "6:35",
+   "tool": "flux",
+   "prompt": "Captain crossing the controls, yoke one way, rudder the other",
+   "cue": "So Pearson did something you"
+  },
+  {
    "n": 37,
    "t": "6:50",
    "tool": "flux",
@@ -346,6 +423,13 @@
    "prompt": "An airliner on a runway with its nose down on the concrete, a long trail of dust and smoke behind it",
    "sfx": "screech",
    "cue": "The nose wheel collapsed"
+  },
+  {
+   "n": 113,
+   "t": "7:20",
+   "tool": "flux",
+   "prompt": "Airliner stopped, nose on the runway, slides out",
+   "cue": "The aircraft stopped before reaching"
   },
   {
    "n": 40,
@@ -381,6 +465,34 @@
    "cue": "Training and manuals had gaps"
   },
   {
+   "n": 105,
+   "t": "8:20",
+   "tool": "flux",
+   "prompt": "Pilot caps and a framed medal, 1985",
+   "cue": "The pilots were later honoured"
+  },
+  {
+   "n": 106,
+   "t": "8:20",
+   "tool": "flux",
+   "prompt": "Twin-engine 767 taking off, 1990s",
+   "cue": "It was repaired and flew"
+  },
+  {
+   "n": 107,
+   "t": "8:20",
+   "tool": "flux",
+   "prompt": "Spacecraft approaching Mars",
+   "cue": "NASA lost a spacecraft called"
+  },
+  {
+   "n": 108,
+   "t": "8:20",
+   "tool": "flux",
+   "prompt": "Spacecraft burning up in the Mars atmosphere",
+   "cue": "The spacecraft flew too close"
+  },
+  {
    "n": 44,
    "t": "8:35",
    "tool": "flux",
@@ -392,7 +504,7 @@
    "n": 45,
    "t": "8:50",
    "tool": "flux",
-   "prompt": "An old airliner parked in the Mojave desert boneyard at sunset, retired",
+   "prompt": "A retired twin-engine Boeing 767 parked in a desert boneyard at sunset",
    "sfx": "desert wind",
    "cue": "The flaw was never in the engines"
   },
