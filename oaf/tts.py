@@ -76,7 +76,7 @@ def _gemini_key() -> str:
     return f.read_text(encoding="utf-8").strip() if f.exists() else ""
 
 
-def _chunks(text: str, limit: int = 2400) -> list[str]:
+def _chunks(text: str, limit: int = 6000) -> list[str]:
     """Split at paragraph (then sentence) ends so each request stays a natural read."""
     out, cur = [], ""
     for para in [p.strip() for p in text.split("\n\n") if p.strip()]:
@@ -159,7 +159,9 @@ def _gemini(text: str, voice: str, style: str, model: str, out_wav: Path) -> Non
             raw.write_bytes(base64.b64decode(inline["data"]))
             part = out_wav.with_name(f"{out_wav.stem}_g{i:02d}.wav")
             run(["ffmpeg", "-y", "-f", "s16le", "-ar", str(rate), "-ac", "1", "-i", str(raw), "-ar", "48000",
-                 "-af", "apad=pad_dur=0.45", str(part)])
+                 "-af", "loudnorm=I=-16:TP=-1.5:LRA=11,apad=pad_dur=0.45", "-ar", "48000", str(part)])
+            # each chunk levelled on its own: EP04's chunks differed by up to 3 dB, which a listener (and Gemini's
+            # review) heard as a different narrator at every join. Chunks are 6,000 characters (was 2,400): fewer joins.
             secs = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                          str(part)], capture_output=True, text=True).stdout or 0)
             if secs >= words / 0.9:  # far longer than any natural read = the model rambled: ask again

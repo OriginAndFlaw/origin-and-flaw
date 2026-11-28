@@ -70,7 +70,7 @@
       "n": 5,
       "t": "0:16",
       "tool": "flux",
-      "prompt": "A black non-stick frying pan on a dark stove, faint orange glow reflected in its surface",
+      "prompt": "Clean 3D diagram on dark teal: a drop of water sliding off a glossy white slippery surface, amber glow, no labels",
       "sfx": "kitchen ambience",
       "cue": "This is the story of the slipperiest"
     },
@@ -78,7 +78,7 @@
       "n": 6,
       "t": "0:24",
       "tool": "flux",
-      "prompt": "Modern kitchen at night, a pan on the stove, warm light",
+      "prompt": "A fishing reel with tangled line on an old wooden jetty by a French lake at dawn, 1950s",
       "sfx": "fridge hum",
       "cue": "How a fishing trip put it"
     },
