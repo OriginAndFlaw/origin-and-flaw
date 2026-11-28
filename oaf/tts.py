@@ -91,6 +91,24 @@ def _chunks(text: str, limit: int = 2400) -> list[str]:
     return out
 
 
+def median_pitch(path: Path) -> float:
+    """Median speaking pitch (Hz) by autocorrelation over voiced 40 ms frames; 0 when nothing is voiced."""
+    import numpy as np
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                         capture_output=True).stdout
+    x = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768
+    sr, win, out = 16000, 640, []
+    for i in range(0, len(x) - win, win):
+        seg = x[i:i + win] - x[i:i + win].mean()
+        if np.sqrt((seg ** 2).mean()) < 0.02:
+            continue
+        c = np.correlate(seg, seg, "full")[win - 1:]
+        k = sr // 300 + int(np.argmax(c[sr // 300:sr // 70]))
+        if c[k] > 0.3 * c[0]:
+            out.append(sr / k)
+    return float(np.median(out)) if out else 0.0
+
+
 def _gemini(text: str, voice: str, style: str, model: str, out_wav: Path) -> None:
     """Google AI Studio text-to-speech, read in chunks and joined with short pauses. Raises GeminiQuota
     when the free daily limit is used up (the caller then reads the whole thing with edge-tts)."""
@@ -98,9 +116,10 @@ def _gemini(text: str, voice: str, style: str, model: str, out_wav: Path) -> Non
     if not key:
         raise GeminiQuota("no Gemini key")
     parts = []
+    pitches: list[float] = []
     for i, chunk in enumerate(_chunks(text)):
         words = len(chunk.split())
-        for attempt in range(3):
+        for attempt in range(5):
             prompt = f"Read {style}:\n\n{chunk}" if style and attempt < 2 else chunk
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                               headers={"content-type": "application/json", "x-goog-api-key": key}, timeout=300,
@@ -121,10 +140,21 @@ def _gemini(text: str, voice: str, style: str, model: str, out_wav: Path) -> Non
                  "-af", "apad=pad_dur=0.45", str(part)])
             secs = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                          str(part)], capture_output=True, text=True).stdout or 0)
-            if secs < words / 0.9:  # far longer than any natural read = the model rambled: ask again
+            if secs >= words / 0.9:  # far longer than any natural read = the model rambled: ask again
+                log(f"Gemini take {i} is {secs:.0f}s for {words} words: asking again")
+                continue
+            # The same prebuilt voice can come back as a different-sounding narrator in one chunk (EP04, 28 Nov:
+            # 2:40-5:20 at ~150 Hz against ~98 Hz elsewhere; the viewer hears two narrators). Every chunk must sit
+            # within 15% of the chunks accepted so far (a slow drift over 10 min, as in EP03, is fine), or it is read again.
+            p = median_pitch(part)
+            ref_pitch = sorted(pitches)[len(pitches) // 2] if pitches else 0.0
+            if not ref_pitch or not p or abs(p - ref_pitch) <= 0.15 * ref_pitch:
+                pitches.append(p)
                 parts.append(part)
                 break
-            log(f"Gemini take {i} is {secs:.0f}s for {words} words: asking again")
+            if attempt == 4:
+                raise RuntimeError(f"Gemini chunk {i} keeps coming back in another voice ({p:.0f} Hz vs {ref_pitch:.0f} Hz)")
+            log(f"Gemini take {i} sounds like another narrator ({p:.0f} Hz vs {ref_pitch:.0f} Hz): asking again")
         else:
             raise RuntimeError(f"Gemini could not read chunk {i}")
     lst = out_wav.with_name(out_wav.stem + "_g.txt")

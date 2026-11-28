@@ -64,25 +64,28 @@
       "clip": "hook/04.mp4"
     },
     {
+      "n": 7,
+      "t": "0:36",
+      "tool": "flux",
+      "prompt": "An old film projector beam in a dark classroom",
+      "sfx": "projector clatter",
+      "cue": "You may have seen the famous film"
+    },
+    {
       "n": 5,
       "t": "0:16",
       "tool": "flux",
       "prompt": "A school physics textbook open on a desk with a diagram of a wave, no readable words",
-      "sfx": "page turn"
+      "sfx": "page turn",
+      "cue": "The word most of us learned"
     },
     {
       "n": 6,
       "t": "0:26",
       "tool": "flux",
       "prompt": "A long slender suspension bridge twisting over grey water, a single car stopped on the tilted deck",
-      "sfx": "wind"
-    },
-    {
-      "n": 7,
-      "t": "0:36",
-      "tool": "flux",
-      "prompt": "An old film projector beam in a dark classroom",
-      "sfx": "projector clatter"
+      "sfx": "wind",
+      "cue": "Here is what really happened"
     },
     {
       "n": 8,
@@ -91,56 +94,70 @@
       "prompt": "Aerial view of the Tacoma Narrows strait in Washington State, green hills, grey water, 1938",
       "sfx": "gulls",
       "chapter": "Two designs, one cheaper",
-      "cue": "To understand why"
+      "cue": "To understand why, we have to"
+    },
+    {
+      "n": 101,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Two huge steel suspension cables running over a tall bridge tower against a grey sky, 1938",
+      "cue": "That means the road hangs"
     },
     {
       "n": 9,
       "t": "0:55",
       "tool": "flux",
       "prompt": "A 1930s engineer's drafting table with a bridge drawing showing a deep steel truss under the road, no readable words",
-      "sfx": "pencil"
+      "sfx": "pencil",
+      "cue": "Clark Eldridge, drew the first design"
     },
     {
       "n": 10,
       "t": "1:05",
       "tool": "flux",
       "prompt": "A 1930s engineer seen from behind studying a large suspension bridge blueprint pinned to a wall",
-      "sfx": "paper"
+      "sfx": "paper",
+      "cue": "he put a deep steel frame"
     },
     {
       "n": 11,
       "t": "1:15",
       "tool": "flux",
       "prompt": "Clean 3D diagram on dark teal: a cross-section of a deep open steel truss under a bridge road, amber glow, no labels",
-      "sfx": "soft tone"
+      "sfx": "soft tone",
+      "cue": "A truss is a frame made"
     },
     {
       "n": 12,
       "t": "1:25",
       "tool": "flux",
       "prompt": "A 1930s office desk with stacks of dollar bills and a bridge plan, dramatic light, no readable words",
-      "sfx": "coins"
+      "sfx": "coins",
+      "cue": "His design would cost around eleven"
     },
     {
       "n": 13,
       "t": "1:35",
       "tool": "flux",
       "prompt": "Clean 3D diagram on dark teal: a cross-section of a thin solid steel plate girder under a bridge road, amber glow, no labels",
-      "sfx": "soft tone"
+      "sfx": "soft tone",
+      "cue": "He took away the deep truss"
     },
     {
       "n": 14,
       "t": "1:45",
       "tool": "flux",
       "prompt": "A sleek slender suspension bridge at sunset, elegant thin road deck, 1940",
-      "sfx": "wind"
+      "sfx": "wind",
+      "cue": "It looked light and graceful"
     },
     {
       "n": 15,
       "t": "1:55",
       "tool": "flux",
       "prompt": "Clean 3D diagram on dark teal: two bridge cross-sections side by side, one deep and open, one thin and solid, amber glow, no labels",
-      "sfx": "soft tone"
+      "sfx": "soft tone",
+      "cue": "Hold on to that difference"
     },
     {
       "n": 16,
@@ -149,42 +166,61 @@
       "prompt": "Opening day of a 1940 suspension bridge, cars and crowds as tiny silhouettes, flags, sunny summer day",
       "sfx": "crowd",
       "chapter": "Galloping Gertie",
-      "cue": "The bridge opened on"
+      "cue": "The bridge opened on the first of July"
     },
     {
       "n": 17,
       "t": "2:17",
       "tool": "flux",
       "prompt": "1930s construction workers seen from behind on a steel bridge deck high above water",
-      "sfx": "wind, hammering"
+      "sfx": "wind, hammering",
+      "cue": "Even while it was being built"
     },
     {
       "n": 18,
       "t": "2:29",
       "tool": "flux",
       "prompt": "Close-up of a worker's gloved hand holding a lemon on a steel bridge railing",
-      "sfx": "wind"
+      "sfx": "wind",
+      "cue": "Some of them sucked on lemons"
     },
     {
       "n": 19,
       "t": "2:41",
       "tool": "flux",
       "prompt": "A 1930s car on a bridge road that rises in a visible wave ahead of it, seen from the shore",
-      "sfx": "engine"
+      "sfx": "engine",
+      "cue": "You could stand on the shore"
     },
     {
       "n": 20,
       "t": "2:53",
       "tool": "flux",
       "prompt": "People in 1940 clothing standing at the shore watching a long bridge sway, seen from behind",
-      "sfx": "murmur"
+      "sfx": "murmur",
+      "cue": "People did not stay away"
     },
     {
       "n": 21,
       "t": "3:05",
       "tool": "flux",
       "prompt": "Heavy steel cables anchored to a huge concrete block at the shore beneath a bridge",
-      "sfx": "creak"
+      "sfx": "creak",
+      "cue": "They tried tying the road down"
+    },
+    {
+      "n": 102,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A 1940 university workshop with a small wooden model of a long suspension bridge on a bench, lamp light, no readable words",
+      "cue": "A professor from the University of Washington"
+    },
+    {
+      "n": 103,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal: a long bridge deck bending gently up and down in a slow wave, amber glow, no labels",
+      "cue": "Remember this. In all those months"
     },
     {
       "n": 22,
@@ -200,28 +236,32 @@
       "t": "3:32",
       "tool": "flux",
       "prompt": "A wind gauge spinning on a pole in a storm",
-      "sfx": "whirr"
+      "sfx": "whirr",
+      "cue": "That is strong, but it is not a storm"
     },
     {
       "n": 24,
       "t": "3:44",
       "tool": "flux",
       "prompt": "A 1930s sedan alone on a long bridge in strong wind, seen from behind",
-      "sfx": "wind"
+      "sfx": "wind",
+      "cue": "A newspaper editor named Leonard Coatsworth"
     },
     {
       "n": 25,
       "t": "3:56",
       "tool": "flux",
       "prompt": "A professor in a 1940 hat and coat seen from behind holding a film camera on a windy bridge",
-      "sfx": "wind"
+      "sfx": "wind",
+      "cue": "Professor Farquharson was on the bridge too"
     },
     {
       "n": 26,
       "t": "4:08",
       "tool": "flux",
       "prompt": "Close-up of a suspension cable band on a bridge cable, bolts straining",
-      "sfx": "metal groan"
+      "sfx": "metal groan",
+      "cue": "at about three minutes past ten"
     },
     {
       "n": 27,
@@ -229,35 +269,40 @@
       "tool": "flow",
       "prompt": "A long suspension bridge road deck twisting slowly, one edge rising high while the other drops, seen along its length from one tower, grey sky, static camera",
       "sfx": "groaning steel",
-      "clip": "hook/27.mp4"
+      "clip": "hook/27.mp4",
+      "cue": "One edge of the road went up"
     },
     {
       "n": 28,
       "t": "4:30",
       "tool": "flux",
       "prompt": "A bridge road deck tilted steeply sideways, the railing high in the sky",
-      "sfx": "wind"
+      "sfx": "wind",
+      "cue": "The road was tilting as steeply"
     },
     {
       "n": 29,
       "t": "4:42",
       "tool": "flux",
       "prompt": "A 1930s car stopped crooked against a bridge curb on a tilted road, door open",
-      "sfx": "creak"
+      "sfx": "creak",
+      "cue": "car was thrown against the curb"
     },
     {
       "n": 30,
       "t": "4:54",
       "tool": "flux",
       "prompt": "A man in a 1940 coat seen from behind crawling on hands and knees along a tilted bridge road toward a tower",
-      "sfx": "wind"
+      "sfx": "wind",
+      "cue": "So he crawled on his hands"
     },
     {
       "n": 31,
       "t": "5:06",
       "tool": "flux",
       "prompt": "A cocker spaniel sitting alone in the back seat of a 1930s car, frightened eyes",
-      "sfx": "soft whine"
+      "sfx": "soft whine",
+      "cue": "In the car was Tubby"
     },
     {
       "n": 32,
@@ -266,42 +311,54 @@
       "prompt": "A bridge tower seen from below with the twisted road deck tearing at mid-span",
       "sfx": "snapping steel",
       "chapter": "The fall",
-      "cue": "Then, at about eleven"
+      "cue": "Then, at about eleven o'clock"
     },
     {
       "n": 33,
       "t": "5:32",
       "tool": "flux",
       "prompt": "A huge section of bridge road falling toward grey water, debris in the air",
-      "sfx": "roar"
+      "sfx": "roar",
+      "cue": "A section of road around six"
     },
     {
       "n": 34,
       "t": "5:44",
       "tool": "flux",
       "prompt": "A gaping empty gap in a suspension bridge, broken cables hanging over grey water",
-      "sfx": "wind, silence"
+      "sfx": "wind, silence",
+      "cue": "No person died that day"
     },
     {
       "n": 35,
       "t": "5:56",
       "tool": "flux",
       "prompt": "A 1940 film camera on a tripod pointed at a ruined bridge, film reel beside it",
-      "sfx": "camera whirr"
+      "sfx": "camera whirr",
+      "cue": "And the whole thing was filmed"
+    },
+    {
+      "n": 104,
+      "t": "",
+      "tool": "flux",
+      "prompt": "An archive vault with old metal film canisters on shelves, soft light, no readable words",
+      "cue": "Their film is now in the United States"
     },
     {
       "n": 36,
       "t": "6:08",
       "tool": "flux",
       "prompt": "Grainy black-and-white film frames on a lightbox showing a twisting bridge",
-      "sfx": "projector"
+      "sfx": "projector",
+      "cue": "A film is made of many still pictures"
     },
     {
       "n": 37,
       "t": "6:20",
       "tool": "flux",
       "prompt": "A cinema screen in 1940 showing a newsreel of a bridge, audience silhouettes",
-      "sfx": "newsreel music"
+      "sfx": "newsreel music",
+      "cue": "Ever since, that film has been shown"
     },
     {
       "n": 38,
@@ -313,46 +370,57 @@
       "cue": "So why did the bridge twist"
     },
     {
+      "n": 105,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal: two wave lines out of step, one fast and one slow, amber glow, no labels",
+      "cue": "But the numbers do not fit"
+    },
+    {
       "n": 39,
       "t": "6:52",
       "tool": "flux",
       "prompt": "Clean 3D diagram on dark teal: wind swirls peeling off a flat bridge deck, amber glow, no labels",
-      "sfx": "wind tone"
+      "sfx": "wind tone",
+      "cue": "As the wind passed the bridge"
     },
     {
       "n": 40,
       "t": "7:04",
       "tool": "flux",
       "prompt": "Clean 3D diagram on dark teal: a bridge deck twisting and its own twist catching more wind, arrows of air, amber, no labels",
-      "sfx": "soft tone"
+      "sfx": "soft tone",
+      "cue": "What really happened is called flutter"
+    },
+    {
+      "n": 106,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A long bridge road deck twisting violently in the wind, seen from below the deck, grey sky",
+      "cue": "The bridge was feeding its own motion"
     },
     {
       "n": 41,
       "t": "7:16",
       "tool": "flux",
       "prompt": "A flag snapping in strong wind, close-up",
-      "sfx": "flapping"
+      "sfx": "flapping",
+      "cue": "Think of a flag snapping"
     },
     {
       "n": 42,
       "t": "7:28",
       "tool": "flux",
       "prompt": "A 1990s physics office with papers and a model bridge, lamp light, no readable words",
-      "sfx": "quiet"
+      "sfx": "quiet",
+      "cue": "Then, in nineteen ninety one"
     },
     {
-      "n": 43,
-      "t": "7:42",
+      "n": 107,
+      "t": "",
       "tool": "flux",
-      "prompt": "A university wind tunnel lab in 1941 with a long model bridge inside",
-      "sfx": "fan hum"
-    },
-    {
-      "n": 44,
-      "t": "7:56",
-      "tool": "flux",
-      "prompt": "Engineers seen from behind watching a model bridge twist in a wind tunnel",
-      "sfx": "fan"
+      "prompt": "Clean 3D diagram on dark teal: a thin solid bridge deck catching the wind like a sail, arrows of air, amber glow, no labels",
+      "cue": "And this is the flaw at"
     },
     {
       "n": 45,
@@ -361,56 +429,79 @@
       "prompt": "The 1950 replacement suspension bridge with a deep open steel truss under its road, sunny day",
       "sfx": "traffic",
       "chapter": "What it changed",
-      "cue": "The new Tacoma Narrows Bridge"
+      "cue": "The new Tacoma Narrows Bridge opened"
+    },
+    {
+      "n": 43,
+      "t": "7:42",
+      "tool": "flux",
+      "prompt": "A university wind tunnel lab in 1941 with a long model bridge inside",
+      "sfx": "fan hum",
+      "cue": "tested its design on a model"
+    },
+    {
+      "n": 44,
+      "t": "7:56",
+      "tool": "flux",
+      "prompt": "Engineers seen from behind watching a model bridge twist in a wind tunnel",
+      "sfx": "fan",
+      "cue": "A wind tunnel is a tunnel"
     },
     {
       "n": 46,
       "t": "8:32",
       "tool": "flux",
       "prompt": "Close-up of open steel grates in a bridge road letting wind through",
-      "sfx": "wind"
-    },
-    {
-      "n": 47,
-      "t": "8:44",
-      "tool": "flux",
-      "prompt": "Underwater view of a sunken steel bridge deck covered in sea life, fish swimming",
-      "sfx": "water"
+      "sfx": "wind",
+      "cue": "open gaps in the road"
     },
     {
       "n": 48,
       "t": "8:56",
       "tool": "flux",
       "prompt": "A modern long suspension bridge model in a modern wind tunnel lab",
-      "sfx": "fan"
+      "sfx": "fan",
+      "cue": "Since then, testing long bridges"
     },
     {
       "n": 49,
       "t": "9:08",
       "tool": "flux",
       "prompt": "Twin modern suspension bridges over the Tacoma Narrows at sunset",
-      "sfx": "gentle wind"
+      "sfx": "gentle wind",
+      "cue": "Every great suspension bridge built since"
+    },
+    {
+      "n": 47,
+      "t": "8:44",
+      "tool": "flux",
+      "prompt": "Underwater view of a sunken steel bridge deck covered in sea life, fish swimming",
+      "sfx": "water",
+      "cue": "And the old bridge is still down there"
     },
     {
       "n": 50,
       "t": "9:20",
       "tool": "flux",
       "prompt": "A small dog's collar resting on a car seat in soft light",
-      "sfx": "silence"
+      "sfx": "silence",
+      "cue": "So the next time you see"
     },
     {
       "n": 51,
       "t": "9:32",
       "tool": "flux",
       "prompt": "A long bridge over calm water at dusk, lights coming on",
-      "sfx": "gentle music"
+      "sfx": "gentle music",
+      "cue": "Tell me in the comments"
     },
     {
       "n": 52,
       "t": "9:44",
       "tool": "flux",
       "prompt": "Two half-built bridge sections reaching toward each other over a river, a visible height gap between them",
-      "sfx": "wind"
+      "sfx": "wind",
+      "cue": "In the next episode, two countries"
     }
   ],
   "short": {

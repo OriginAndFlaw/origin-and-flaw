@@ -338,7 +338,7 @@
       "n": 38,
       "t": "6:52",
       "tool": "flux",
-      "prompt": "A 1960s family kitchen, eggs sliding out of a pan onto a plate",
+      "prompt": "A 1960s family kitchen, a fried egg sliding out of a shiny dark non-stick frying pan onto a plate",
       "sfx": "sizzle",
       "cue": "it spread to almost every kitchen"
     },
@@ -384,13 +384,27 @@
       "cue": "But leave an empty pan on high heat"
     },
     {
+      "n": 101,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A modern home kitchen at night, a dark non-stick pan resting on a stove top, warm light",
+      "cue": "So what does this mean",
+      "chapter": "What it means today"
+    },
+    {
       "n": 44,
       "t": "8:20",
       "tool": "flux",
       "prompt": "Spacesuit fabric and wire insulation laid out on a white bench",
       "sfx": "fabric",
-      "chapter": "What it means today",
-      "cue": "So what does this mean"
+      "cue": "goes into wire insulation, for aircraft"
+    },
+    {
+      "n": 102,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A hiker in a waterproof jacket seen from behind walking through heavy rain on a mountain trail",
+      "cue": "It is in waterproof jackets"
     },
     {
       "n": 45,
@@ -401,12 +415,40 @@
       "cue": "It is the white tape plumbers wrap"
     },
     {
+      "n": 103,
+      "t": "",
+      "tool": "flux",
+      "prompt": "An astronaut in a white space suit floating outside a space station, visor reflecting Earth, no face visible",
+      "cue": "It is in space suits"
+    },
+    {
+      "n": 104,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A steel gas cylinder sawn open on a 1938 laboratory bench, white powder inside, a hacksaw beside it",
+      "cue": "And it all started with a cylinder"
+    },
+    {
+      "n": 105,
+      "t": "",
+      "tool": "flux",
+      "prompt": "An old 1938 lab notebook lying beside a modern non-stick frying pan on a dark table, amber light, no readable words",
+      "cue": "That is the pattern we see"
+    },
+    {
       "n": 46,
       "t": "9:00",
       "tool": "flux",
-      "prompt": "A single black frying pan hanging on a kitchen wall under amber light",
+      "prompt": "A dark modern non-stick frying pan hanging on a kitchen wall under warm amber light",
       "sfx": "silence",
       "cue": "Next time you slide an egg out"
+    },
+    {
+      "n": 106,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A corroded green bronze lump with tiny gear teeth on the seabed beside an ancient wooden shipwreck, a diver's torch beam",
+      "cue": "In the next episode, we go back"
     }
   ],
   "short": {
