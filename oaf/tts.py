@@ -109,6 +109,28 @@ def median_pitch(path: Path) -> float:
     return float(np.median(out)) if out else 0.0
 
 
+_LISTENER = None
+
+
+def heard_ratio(audio: Path, text: str) -> float:
+    """Share of `text`'s words that a speech listener hears, in order (difflib matching blocks)."""
+    global _LISTENER
+    import difflib
+    import numpy as np
+    from faster_whisper import WhisperModel
+    if _LISTENER is None:
+        _LISTENER = WhisperModel("base", device="cpu", compute_type="int8")
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(audio), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                         capture_output=True).stdout
+    segs, _ = _LISTENER.transcribe(np.frombuffer(pcm, np.int16).astype(np.float32) / 32768, beam_size=1)
+    norm = lambda s: [w for w in re.sub(r"[^\w\s]", " ", s.lower()).split() if w]
+    want, got = norm(text), norm(" ".join(s.text for s in segs))
+    if not want:
+        return 1.0
+    sm = difflib.SequenceMatcher(None, want, got, autojunk=False)
+    return sum(b.size for b in sm.get_matching_blocks()) / len(want)
+
+
 def _gemini(text: str, voice: str, style: str, model: str, out_wav: Path) -> None:
     """Google AI Studio text-to-speech, read in chunks and joined with short pauses. Raises GeminiQuota
     when the free daily limit is used up (the caller then reads the whole thing with edge-tts)."""
@@ -142,6 +164,14 @@ def _gemini(text: str, voice: str, style: str, model: str, out_wav: Path) -> Non
                                          str(part)], capture_output=True, text=True).stdout or 0)
             if secs >= words / 0.9:  # far longer than any natural read = the model rambled: ask again
                 log(f"Gemini take {i} is {secs:.0f}s for {words} words: asking again")
+                continue
+            # The take must say THIS chunk's words: EP05 (28 Nov) had a chunk that repeated earlier lines and skipped a
+            # whole section (eclipse dials, "Who built it?"), so chapters and pictures ran against the wrong words.
+            said = heard_ratio(part, chunk)
+            if said < 0.85:
+                log(f"Gemini take {i} says only {said:.0%} of its text: asking again")
+                if attempt == 4:
+                    raise RuntimeError(f"Gemini chunk {i} never read its own text ({said:.0%})")
                 continue
             # The same prebuilt voice can come back as a different-sounding narrator in one chunk (EP04, 28 Nov:
             # 2:40-5:20 at ~150 Hz against ~98 Hz elsewhere; the viewer hears two narrators). Every chunk must sit

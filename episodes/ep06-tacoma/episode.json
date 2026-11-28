@@ -88,13 +88,21 @@
       "cue": "Here is what really happened"
     },
     {
+      "n": 201,
+      "t": "",
+      "tool": "flow",
+      "prompt": "chapter opener animated from still 8",
+      "sfx": "wind over water",
+      "clip": "hook/ch08.mp4",
+      "cue": "To understand why, we have to",
+      "chapter": "Two designs, one cheaper"
+    },
+    {
       "n": 8,
       "t": "0:45",
       "tool": "flux",
       "prompt": "Aerial view of the Tacoma Narrows strait in Washington State, green hills, grey water, 1938",
-      "sfx": "gulls",
-      "chapter": "Two designs, one cheaper",
-      "cue": "To understand why, we have to"
+      "sfx": "gulls"
     },
     {
       "n": 101,
@@ -160,13 +168,21 @@
       "cue": "Hold on to that difference"
     },
     {
+      "n": 202,
+      "t": "",
+      "tool": "flow",
+      "prompt": "chapter opener animated from still 16",
+      "sfx": "crowd, flags",
+      "clip": "hook/ch16.mp4",
+      "cue": "The bridge opened on the first of July",
+      "chapter": "Galloping Gertie"
+    },
+    {
       "n": 16,
       "t": "2:05",
       "tool": "flux",
       "prompt": "Opening day of a 1940 suspension bridge, cars and crowds as tiny silhouettes, flags, sunny summer day",
-      "sfx": "crowd",
-      "chapter": "Galloping Gertie",
-      "cue": "The bridge opened on the first of July"
+      "sfx": "crowd"
     },
     {
       "n": 17,
@@ -223,13 +239,21 @@
       "cue": "Remember this. In all those months"
     },
     {
+      "n": 203,
+      "t": "",
+      "tool": "flow",
+      "prompt": "chapter opener animated from still 22",
+      "sfx": "howling wind",
+      "clip": "hook/ch22.mp4",
+      "cue": "On the seventh of November",
+      "chapter": "The last morning"
+    },
+    {
       "n": 22,
       "t": "3:20",
       "tool": "flux",
       "prompt": "Grey dawn over the Tacoma Narrows, wind whipping the water, 1940",
-      "sfx": "strong wind",
-      "chapter": "The last morning",
-      "cue": "On the seventh of November"
+      "sfx": "strong wind"
     },
     {
       "n": 23,
@@ -305,13 +329,21 @@
       "cue": "In the car was Tubby"
     },
     {
+      "n": 204,
+      "t": "",
+      "tool": "flow",
+      "prompt": "chapter opener animated from still 32",
+      "sfx": "tearing steel",
+      "clip": "hook/ch32.mp4",
+      "cue": "Then, at about eleven o'clock",
+      "chapter": "The fall"
+    },
+    {
       "n": 32,
       "t": "5:20",
       "tool": "flux",
       "prompt": "A bridge tower seen from below with the twisted road deck tearing at mid-span",
-      "sfx": "snapping steel",
-      "chapter": "The fall",
-      "cue": "Then, at about eleven o'clock"
+      "sfx": "snapping steel"
     },
     {
       "n": 33,
@@ -370,6 +402,13 @@
       "cue": "So why did the bridge twist"
     },
     {
+      "n": 112,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal: steady wind arrows pushing a long bridge deck in an even rhythm, amber glow, no labels",
+      "cue": "The popular story says the wind"
+    },
+    {
       "n": 105,
       "t": "",
       "tool": "flux",
@@ -391,6 +430,13 @@
       "prompt": "Clean 3D diagram on dark teal: a bridge deck twisting and its own twist catching more wind, arrows of air, amber, no labels",
       "sfx": "soft tone",
       "cue": "What really happened is called flutter"
+    },
+    {
+      "n": 108,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal: a twisting bridge deck with amber wind arrows growing larger with each twist, no labels",
+      "cue": "Each twist made the wind push"
     },
     {
       "n": 106,
@@ -423,13 +469,28 @@
       "cue": "And this is the flaw at"
     },
     {
+      "n": 109,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A sleek slender 1940 suspension bridge with thin solid side girders seen in profile against a grey sky",
+      "cue": "A slimmer, cheaper, more elegant design"
+    },
+    {
+      "n": 205,
+      "t": "",
+      "tool": "flow",
+      "prompt": "chapter opener animated from still 45",
+      "sfx": "water, gulls",
+      "clip": "hook/ch45.mp4",
+      "cue": "The new Tacoma Narrows Bridge opened",
+      "chapter": "What it changed"
+    },
+    {
       "n": 45,
       "t": "8:20",
       "tool": "flux",
       "prompt": "The 1950 replacement suspension bridge with a deep open steel truss under its road, sunny day",
-      "sfx": "traffic",
-      "chapter": "What it changed",
-      "cue": "The new Tacoma Narrows Bridge opened"
+      "sfx": "traffic"
     },
     {
       "n": 43,
@@ -480,6 +541,13 @@
       "cue": "And the old bridge is still down there"
     },
     {
+      "n": 110,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A weathered bronze historic plaque on a stone by the water near a long bridge, no readable words",
+      "cue": "It is even listed on the"
+    },
+    {
       "n": 50,
       "t": "9:20",
       "tool": "flux",
@@ -502,6 +570,13 @@
       "prompt": "Two half-built bridge sections reaching toward each other over a river, a visible height gap between them",
       "sfx": "wind",
       "cue": "In the next episode, two countries"
+    },
+    {
+      "n": 111,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Two halves of a bridge meeting over a river, one half visibly higher than the other, engineers seen from behind",
+      "cue": "When the two halves meet in"
     }
   ],
   "short": {

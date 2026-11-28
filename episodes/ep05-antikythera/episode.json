@@ -87,6 +87,13 @@
       "cue": "This object is more than two"
     },
     {
+      "n": 101,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A storm over the Aegean Sea in 1900, a small wooden sponge-diving boat battling dark waves",
+      "cue": "Nobody planned to find it"
+    },
+    {
       "n": 8,
       "t": "0:45",
       "tool": "flux",
@@ -201,6 +208,13 @@
       "cue": "Most experts at the time simply"
     },
     {
+      "n": 102,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Corroded green bronze fragments in a dusty 1920s museum display case, no labels",
+      "cue": "So for half a century, the"
+    },
+    {
       "n": 22,
       "t": "3:20",
       "tool": "flux",
@@ -232,6 +246,20 @@
       "prompt": "A 1970s scientist's desk covered in gear diagrams and tooth counts, no readable words",
       "sfx": "pencil",
       "cue": "Price counted the teeth on every wheel"
+    },
+    {
+      "n": 103,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A 1974 scientific paper and hand-drawn gear diagrams spread on a desk under a lamp, no readable words",
+      "cue": "In nineteen seventy four he published"
+    },
+    {
+      "n": 104,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal: interlocking bronze gears glowing like a circuit, amber glow, no labels",
+      "cue": "Some people now call it the"
     },
     {
       "n": 26,
@@ -289,6 +317,20 @@
       "sfx": "ticking",
       "chapter": "A computer for the sky",
       "cue": "Here is the part that"
+    },
+    {
+      "n": 105,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Close-up of a small bronze crank handle on the side of a worn wooden box",
+      "cue": "On the side, there was a"
+    },
+    {
+      "n": 106,
+      "t": "",
+      "tool": "flux",
+      "prompt": "The front dial of an ancient bronze calculator with Sun and Moon pointers among zodiac symbols, no readable letters",
+      "cue": "On the front, pointers showed where"
     },
     {
       "n": 33,
@@ -355,6 +397,13 @@
       "cue": "Inscriptions read in twenty sixteen even"
     },
     {
+      "n": 107,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A modern laboratory bench with a 3D-printed reconstruction of an ancient gear mechanism, soft light",
+      "cue": "In twenty twenty one, a team"
+    },
+    {
       "n": 41,
       "t": "7:00",
       "tool": "flux",
@@ -388,6 +437,13 @@
       "cue": "We do not even know exactly when"
     },
     {
+      "n": 108,
+      "t": "",
+      "tool": "flux",
+      "prompt": "An ancient Greek workshop with a craftsman's tools and small bronze gears on a wooden bench, oil lamp light, no people",
+      "cue": "A machine this refined is not"
+    },
+    {
       "n": 45,
       "t": "7:50",
       "tool": "flux",
@@ -411,6 +467,20 @@
       "sfx": "file scrape",
       "chapter": "The flaw",
       "cue": "And now the flaw"
+    },
+    {
+      "n": 109,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Early 1900s scholars in dark suits seen from behind dismissing a corroded bronze lump on a table",
+      "cue": "But the bigger flaw was not"
+    },
+    {
+      "n": 110,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Bronze fragments slowly corroding in an open drawer of a dark museum storeroom",
+      "cue": "And while they argued, the machine"
     },
     {
       "n": 48,
@@ -446,12 +516,33 @@
       "cue": "So why does this matter"
     },
     {
+      "n": 111,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A modern engineer's hands assembling a brass replica of an ancient gear mechanism on a workbench",
+      "cue": "Today engineers build working copies of"
+    },
+    {
       "n": 52,
       "t": "9:40",
       "tool": "flux",
       "prompt": "A single bronze gear wheel resting on dark sand, amber light",
       "sfx": "silence",
       "cue": "Next time you look at the Moon"
+    },
+    {
+      "n": 112,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A bright full Moon over a small Greek island at night, an old stone house with a lit window",
+      "cue": "Tell me in the comments: what"
+    },
+    {
+      "n": 113,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A long slender 1940 suspension bridge twisting in the wind over grey water, stormy sky",
+      "cue": "In the next episode, we look"
     }
   ],
   "short": {

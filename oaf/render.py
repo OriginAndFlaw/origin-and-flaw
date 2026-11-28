@@ -149,12 +149,45 @@ def read_script(folder: Path, name: str, max_words: int | None) -> str:
 
 # ---------- timing ----------
 
+def plan_starts(scenes: list[dict]) -> list[float]:
+    """Planned start of each scene from its "t". Scenes added later (empty "t") or moved out of time order sit
+    between their neighbours; the voice cues place them exactly afterwards (EP04 render crashed on t="")."""
+    raw: list = []
+    last = -1.0
+    for s in scenes:
+        try:
+            v = secs(s.get("t") or "")
+        except ValueError:
+            v = None
+        if v is not None and v <= last:
+            v = None
+        raw.append(v)
+        if v is not None:
+            last = v
+    known = [i for i, v in enumerate(raw) if v is not None]
+    if not known:
+        return [i * 10.0 for i in range(len(scenes))]
+    out = list(raw)
+    for i, v in enumerate(raw):
+        if v is not None:
+            continue
+        a = max((k for k in known if k < i), default=None)
+        b = min((k for k in known if k > i), default=None)
+        if a is not None and b is not None:
+            out[i] = raw[a] + (raw[b] - raw[a]) * (i - a) / (b - a)
+        elif a is not None:
+            out[i] = raw[a] + 10.0 * (i - a)
+        else:
+            out[i] = max(0.0, raw[b] - 10.0 * (b - i))
+    return out
+
+
 def plan_long(scenes: list[dict], total: float, hook_seconds: float,
               clip_len: dict[int, float] | None = None) -> list[float]:
     """Seconds per scene: a hook scene with a real Flow clip plays that clip's full length (never a frozen
     tail), other hook scenes share the planned hook time, body scenes are scaled to fill the voice."""
     clip_len = clip_len or {}
-    starts = [secs(s["t"]) for s in scenes]
+    starts = plan_starts(scenes)
     gaps = [b - a for a, b in zip(starts, starts[1:])]
     tail = sorted(gaps)[len(gaps) // 2] if gaps else total
     planned = gaps + [tail]

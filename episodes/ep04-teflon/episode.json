@@ -156,6 +156,13 @@
       "cue": "Inside, stuck to the bottom and the walls"
     },
     {
+      "n": 113,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal: small gas molecules joining one after another into long chains, amber glow, no labels",
+      "cue": "Under the pressure inside the cylinder"
+    },
+    {
       "n": 16,
       "t": "2:20",
       "tool": "flux",
@@ -163,6 +170,13 @@
       "sfx": "soft tone",
       "chapter": "The slipperiest thing on Earth",
       "cue": "What they had made"
+    },
+    {
+      "n": 109,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal: a single glowing bond between a carbon atom and a fluorine atom, like a steel link, amber glow, no labels",
+      "cue": "The bond between carbon and fluorine"
     },
     {
       "n": 17,
@@ -220,6 +234,20 @@
       "sfx": "radio static",
       "chapter": "The bomb needed it",
       "cue": "Then came the war"
+    },
+    {
+      "n": 107,
+      "t": "",
+      "tool": "flux",
+      "prompt": "1940s scientists seen from behind at a large blackboard full of equations in a secret wartime laboratory, no readable writing",
+      "cue": "began a secret project to build"
+    },
+    {
+      "n": 108,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal: many large glowing atoms with a few slightly smaller ones mixed among them, amber glow, no labels",
+      "cue": "Natural uranium is mostly one type"
     },
     {
       "n": 24,
@@ -360,12 +388,33 @@
       "cue": "For decades, making it used another chemical"
     },
     {
+      "n": 110,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A quiet river at dawn with mist over the water, a large chemical factory far in the background",
+      "cue": "It got into rivers"
+    },
+    {
+      "n": 111,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A glass of tap water on a kitchen table in morning light",
+      "cue": "It got into drinking water"
+    },
+    {
       "n": 41,
       "t": "7:28",
       "tool": "flux",
       "prompt": "A 1990s courtroom seen from the back, empty benches, tall windows",
       "sfx": "gavel echo",
       "cue": "DuPont faced legal action"
+    },
+    {
+      "n": 112,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A modern factory line of new non-stick pans under bright clean light, no brand names",
+      "cue": "In the end, the industry stopped"
     },
     {
       "n": 42,
@@ -434,6 +483,13 @@
       "tool": "flux",
       "prompt": "An old 1938 lab notebook lying beside a modern non-stick frying pan on a dark table, amber light, no readable words",
       "cue": "That is the pattern we see"
+    },
+    {
+      "n": 114,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A non-stick pan on a stove beside an old 1940s photograph of a wartime factory, amber light, no faces, no readable words",
+      "cue": "A kitchen tool can carry the history"
     },
     {
       "n": 46,
