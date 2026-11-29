@@ -27,12 +27,22 @@ async def _edge(text: str, voice: str, rate: str, out: Path) -> None:
     await edge_tts.Communicate(text, voice, rate=rate).save(str(out))
 
 
+def _chirp_key() -> str:
+    """Service-account JSON for Cloud TTS: GOOGLE_TTS_KEY_JSON (cloud), else ~/.flow-mcp/google-tts-key.json (this PC,
+    put there by the owner; 29 Nov 2026, paid from the GCP free-trial credit)."""
+    k = env("GOOGLE_TTS_KEY_JSON")
+    if k:
+        return k
+    f = Path.home() / ".flow-mcp" / "google-tts-key.json"
+    return f.read_text(encoding="utf-8-sig") if f.exists() else ""
+
+
 def _chirp(text: str, voice: str, rate: float, out: Path) -> None:
     """Google Cloud TTS REST with a service-account key (GOOGLE_TTS_KEY_JSON). Chunks at ~4,500 bytes."""
     from google.oauth2 import service_account
     from google.auth.transport.requests import Request
 
-    info = json.loads(env("GOOGLE_TTS_KEY_JSON"))
+    info = json.loads(_chirp_key())
     creds = service_account.Credentials.from_service_account_info(
         info, scopes=["https://www.googleapis.com/auth/cloud-platform"])
     creds.refresh(Request())
@@ -251,8 +261,8 @@ def narrate(text: str, lang: str, cfg: dict, out_wav: Path) -> Path:
         return out_wav
     raw = out_wav.with_name(out_wav.stem + "_raw")
     engine = vc["engine"]
-    if engine == "chirp" and not env("GOOGLE_TTS_KEY_JSON"):
-        log("chirp chosen but GOOGLE_TTS_KEY_JSON is not set: using edge-tts")
+    if engine == "chirp" and not _chirp_key():
+        log("chirp chosen but no Cloud TTS key (GOOGLE_TTS_KEY_JSON or ~/.flow-mcp/google-tts-key.json): using edge-tts")
         engine = "edge"
     if engine == "gemini":
         g = vc["gemini"]
@@ -274,7 +284,7 @@ def narrate(text: str, lang: str, cfg: dict, out_wav: Path) -> Path:
         wav = trim_silence(wav, out_wav.with_name(out_wav.stem + "_tight.wav"), vc.get("trim_tool", "ffmpeg"))
     run(["ffmpeg", "-y", "-i", str(wav), "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "1",
          str(out_wav)])
-    if take and engine == "gemini" and os.environ.get("OAF_SAVE_VOICE") == "1":
+    if take and engine in ("gemini", "chirp") and os.environ.get("OAF_SAVE_VOICE") == "1":
         take.parent.mkdir(parents=True, exist_ok=True)
         run(["ffmpeg", "-y", "-i", str(out_wav), "-c:a", "aac", "-b:a", "128k", str(take)])
         log(f"saved {lang} narration as {take}")

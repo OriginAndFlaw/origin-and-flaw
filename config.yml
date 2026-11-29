@@ -40,6 +40,7 @@ voice:
   chirp:
     en: en-US-Chirp3-HD-Charon
     ar: ar-XA-Chirp3-HD-Charon
+    es: es-US-Chirp3-HD-Charon
     speaking_rate: 0.94
   trim_silence: true   # shorten long pauses
   trim_tool: ffmpeg    # ffmpeg (tested) | auto-editor (squeezed speech in tests)
