@@ -387,7 +387,7 @@
       "tool": "flux",
       "prompt": "Road construction on a riverbank, an excavator and a fresh gravel embankment leading up to a bridge, winter, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "excavator",
-      "cue": "On the German bank, the road works"
+      "cue": "On the German bank, workers were still"
     },
     {
       "n": 45,
@@ -533,7 +533,7 @@
       "tool": "flux",
       "prompt": "Clean 3D diagram on dark teal background: a tall measuring scale standing on a glowing starting point at its base, amber glow, no labels, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "soft tone",
-      "cue": "A number is only true together"
+      "cue": "A number only means something"
     },
     {
       "n": 63,
