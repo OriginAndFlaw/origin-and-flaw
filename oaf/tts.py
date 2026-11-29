@@ -269,9 +269,12 @@ def narrate(text: str, lang: str, cfg: dict, out_wav: Path) -> Path:
         try:
             raw = raw.with_suffix(".wav")
             _gemini(text, g.get("voices", {}).get(lang, g["voice"]), g.get("style", ""), g["model"], raw)
-        except GeminiQuota as e:
-            log(f"Gemini voice not available ({str(e)[:80]}): reading {lang} with edge-tts")
-            engine = "edge"
+        except (GeminiQuota, RuntimeError) as e:
+            # 29 Nov 2026: Gemini stays the narrator (same voice as every episode so far, more expressive); when it
+            # cannot finish a take, Chirp 3 HD Charon (same voice family, ~96 Hz like Gemini's ~95-100) reads the WHOLE
+            # take, so one episode never mixes two engines. edge-tts only when there is no Cloud TTS key either.
+            engine = "chirp" if _chirp_key() and lang in vc.get("chirp", {}) else "edge"
+            log(f"Gemini voice not available ({str(e)[:80]}): reading {lang} with {engine}")
     if engine == "chirp":
         raw = raw.with_suffix(".wav")
         _chirp(text, vc["chirp"][lang], vc["chirp"]["speaking_rate"], raw)
