@@ -383,5 +383,60 @@
     }
    ]
   }
+ ],
+ "thumbnails": [
+  {
+   "id": "A",
+   "image": "thumb_A.jpg",
+   "scene": 21,
+   "words": "ONE NUT",
+   "amber": "NUT",
+   "layout": "hero",
+   "focus": [
+    0.5,
+    0.48
+   ],
+   "zoom": 1.25
+  },
+  {
+   "id": "B",
+   "images": [
+    "thumb_B_1.jpg",
+    "thumb_B_2.jpg"
+   ],
+   "scenes": [
+    11,
+    15
+   ],
+   "words": "ONE CHANGE",
+   "amber": "CHANGE",
+   "layout": "split",
+   "focus": [
+    [
+     0.5,
+     0.6
+    ],
+    [
+     0.45,
+     0.5
+    ]
+   ],
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "C",
+   "image": "thumb_C.jpg",
+   "scene": 7,
+   "words": "114",
+   "amber": "114",
+   "layout": "hero",
+   "focus": [
+    0.6,
+    0.5
+   ]
+  }
  ]
 }

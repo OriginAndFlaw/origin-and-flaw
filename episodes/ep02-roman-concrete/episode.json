@@ -449,5 +449,60 @@
     }
    ]
   }
+ ],
+ "thumbnails": [
+  {
+   "id": "A",
+   "image": "thumb_A.jpg",
+   "scene": 19,
+   "words": "IT HEALS",
+   "amber": "HEALS",
+   "layout": "hero",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "zoom": 1.2
+  },
+  {
+   "id": "B",
+   "images": [
+    "thumb_B_1.jpg",
+    "thumb_B_2.jpg"
+   ],
+   "scenes": [
+    4,
+    27
+   ],
+   "words": "50 vs 2,000",
+   "amber": "2,000",
+   "layout": "split",
+   "focus": [
+    [
+     0.4,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "C",
+   "image": "thumb_C.jpg",
+   "scene": 6,
+   "words": "STILL STANDING",
+   "amber": "STANDING",
+   "layout": "hero",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  }
  ]
 }

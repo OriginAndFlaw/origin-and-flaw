@@ -645,5 +645,61 @@
     }
    ]
   }
+ ],
+ "thumbnails": [
+  {
+   "id": "A",
+   "image": "thumb_A.jpg",
+   "scene": 10,
+   "words": "NO FUEL",
+   "amber": "FUEL",
+   "layout": "hero",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": 1.2
+  },
+  {
+   "id": "B",
+   "images": [
+    "thumb_B_1.jpg",
+    "thumb_B_2.jpg"
+   ],
+   "scenes": [
+    19,
+    2
+   ],
+   "words": "KG \u2260 LB",
+   "amber": "\u2260",
+   "layout": "split",
+   "focus": [
+    [
+     0.55,
+     0.6
+    ],
+    [
+     0.35,
+     0.42
+    ]
+   ],
+   "zoom": [
+    1.0,
+    1.6
+   ]
+  },
+  {
+   "id": "C",
+   "image": "thumb_C.jpg",
+   "scene": 37,
+   "words": "41,000 FT",
+   "amber": "41,000",
+   "layout": "hero",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": 1.3
+  }
  ]
 }
