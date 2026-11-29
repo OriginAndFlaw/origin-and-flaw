@@ -1,0 +1,93 @@
+How high is the sea? It sounds like a question with one answer. It is not. Germany measures its heights from one sea. Switzerland measures its heights from another. And on a bridge over the river Rhine, between those two countries, that small difference, plus one wrong sign, added up to fifty four centimetres.
+
+That is about the length of your arm, from your shoulder to your wrist. On a new bridge, that is enormous.
+
+You may have read that the two halves of this bridge met in the middle and missed each other. That is not what happened. The real story is stranger, and in a way, better. It is about a mistake hiding inside a plus sign. We will get to that sign. But first, the bridge.
+
+There is a town called Laufenburg. Actually, there are two. One Laufenburg sits on the Swiss bank of the Rhine. The other Laufenburg sits on the German bank, right across the water. Two towns, one name, and a river between them that is also a border.
+
+Every day, more and more cars and trucks pushed through the narrow old streets of both towns. The town's former mayor recalls that people were already talking about a new bridge in nineteen seventy one. In nineteen seventy nine, the towns formally asked for one.
+
+The answer took a long time. But it came. The Swiss canton of Aargau and the German state of Baden-Württemberg agreed to build a new bridge together. A canton is one of the states that make up Switzerland. The two sides would share the cost.
+
+The design was a concrete bridge, two hundred and twenty five metres long, in three spans. A span is the stretch of bridge between two supports. When it opened, it would take about five thousand vehicles a day out of the old streets.
+
+Building started in two thousand two. And from the very start, the engineers knew about one tricky detail. Here it is.
+
+When we say a mountain is eight hundred metres high, we mean eight hundred metres above sea level. But the sea is never still. It has waves. It has tides. It rises and falls every single day. So which sea level do we mean?
+
+Long ago, each country had to choose a starting point, a zero. Every height in that country is measured from it.
+
+Germany's heights go back to a gauge in Amsterdam, on the North Sea. A gauge is simply a measuring post in the water.
+
+Switzerland has no sea at all. So it did something unusual. The whole country's heights hang from one small marker on a rock in the harbour of Geneva. Its height was set at three hundred and seventy three point six metres. And that number was worked out, step by step, from the sea at Marseille, in France, on the Mediterranean.
+
+Here is a fun detail. Switzerland once got its own zero wrong. In the eighteen forties, that marker was given a height of three hundred and seventy six point eight six metres. That was too high. It was corrected around nineteen hundred and two. So Swiss maps made before nineteen hundred and two read about three point two six metres too high.
+
+Now put the two systems side by side at Laufenburg. The North Sea zero and the Mediterranean zero do not agree. Near the Rhine, the difference between them is twenty seven centimetres. The same spot on the ground has two different heights, one German and one Swiss.
+
+Think of two tall buildings. In one, the street level is called floor zero. In the other, the street level is called floor one. Two friends agree to meet on the tenth floor. They will never find each other. They both followed the rules. They are just on different floors.
+
+So, to say it plainly: Germany and Switzerland do not agree on where sea level is. If you just learned that, a like tells me to make more videos like this one.
+
+Now comes the important part. The engineers knew all of this. The twenty seven centimetre difference was not a secret. It was in the plans. Someone had to take the Swiss heights and correct them by twenty seven centimetres, so they would match the German heights.
+
+To match, the Swiss level had to go up by twenty seven centimetres.
+
+But in the planning, about twelve years before the problem was found, a plus became a minus. The correction was made the wrong way. The Swiss level went down by twenty seven centimetres, instead of up.
+
+Do the sum with me. It was twenty seven centimetres too low, when it should have been twenty seven centimetres higher. Twenty seven plus twenty seven. Fifty four centimetres.
+
+One small sign. A minus where a plus should be. And the wrong sign sat in the plans for about twelve years before anyone noticed. After all, the difference had been dealt with. It was right there in the plans. Wasn't it?
+
+Hold on to that thought, because this is the flaw at the heart of the story. Smart people knew about the problem, and they still got it wrong.
+
+By two thousand three, the bridge was reaching out across the river. It was built in stages. Each stage was a section of concrete, poured into a mould. That mould is called formwork, a big box of wood or steel that holds wet concrete until it hardens.
+
+Two sections were already concreted when the problem showed up.
+
+In December two thousand three, the site team made a routine height check. Nothing special. Just the normal measuring that happens on every big building site. They compared the height of the bridge with the height of the road it had to meet on the German bank.
+
+The numbers did not match. The difference was fifty four centimetres.
+
+Imagine that moment. The bridge was already reaching out over a border river. Some of the concrete had already hardened. On the twenty fourth of December, Canton Aargau told the public plainly. The bridge needed a correction.
+
+So how do you fix a fifty four centimetre mistake in a bridge that is already partly built?
+
+There were two choices. You could change the bridge. But parts of it were already standing, in hard concrete.
+
+Or you could change the road.
+
+On the German bank, the road works that would lead up to the bridge were still going on. So the engineers chose the simple answer. The road on the German side was adjusted. It was lowered, to meet the bridge at its height.
+
+Canton Aargau said the change could be made with very little extra work. According to the canton, there was no extra cost to the clients, and no delay to the opening date.
+
+And they kept that promise. On Friday, the seventeenth of December, two thousand four, the new bridge over the Rhine opened, exactly on time. Cars rolled across from Switzerland to Germany. And no driver felt a step of fifty four centimetres, because there was none.
+
+In a speech in two thousand six, Switzerland's transport minister said the error had been on the Swiss planning side. No one was hurt. Nothing fell down. A routine check had done its job.
+
+So tell me in the comments. If you were in charge, which would you have lowered, the German road or the Swiss bridge? And be honest. Would you have caught that sign?
+
+Every week, I tell the story of one thing built by smart people, and the one flaw nobody saw. Subscribe so you do not miss the next one.
+
+Now, you might think the town would be embarrassed. It was not. Laufenburg laughed.
+
+Every year, towns in this part of Europe hold a carnival called Fasnacht. People dress up, play loud music in the streets, and make fun of the year's news. And that year, there was a lot to make fun of. The bridge mistake became a theme of the carnival.
+
+The town's former mayor recalls one moment in particular. A carnival jester took a ladder, the kind people use for picking fruit. He sawed fifty four centimetres off it. Then he gave it to the mayor. A ladder, to help him bridge the gap.
+
+People also suggested new names for the bridge. One idea was the Difference Bridge. Another was the Fifty Four Bridge. In the end, those names were turned down. The bridge kept its proper name, the High Rhine Bridge.
+
+It is easy to laugh. But mistakes like this one are not rare. They happen whenever two ways of measuring meet, and someone assumes they match.
+
+In nineteen ninety nine, NASA lost a spacecraft called the Mars Climate Orbiter. Software on the ground gave out the push of its small rocket engines in an American unit, called pound force seconds. The navigation team expected the metric unit, newton seconds. The spacecraft was lost at Mars. The spacecraft alone had cost about one hundred and twenty five million dollars.
+
+And in nineteen eighty three, an Air Canada passenger jet ran out of fuel in the air. Its fuel had been worked out with a number for pounds instead of kilograms. So it carried only about half the fuel it needed. The pilots glided it down to a landing at a place called Gimli, and no one died. If you watched our episode on the Gimli Glider, you know that story well.
+
+Pounds and kilograms. Newtons and pounds. A North Sea and a Mediterranean. Every one of these is the same flaw. A number is only true together with the thing it is measured from. Fifty four centimetres sounds like a measuring mistake. It was really a mistake about where zero is.
+
+And the difference between Laufenburg and those other stories is simple. At Laufenburg, someone checked. A normal, boring, routine height check found the error while it could still be fixed. That check is the real hero of this story.
+
+So the next time you see a height on a map, ask yourself one question. Above which sea?
+
+This bridge was saved because someone checked the numbers. Next week, a young chemist in a London lab is asked to test a new powder. In the story he told, he heard the word taste. So he put it on his tongue. What came out of that lab is in millions of drinks today.

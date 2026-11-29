@@ -1,0 +1,597 @@
+{
+  "id": "ep07-laufenburg",
+  "title": "Two Countries, Two Sea Levels, One 54 cm Mistake",
+  "alt_titles": [
+    "The Bridge Built to Two Different Sea Levels",
+    "A Plus Became a Minus. The Bridge Was 54 cm Off"
+  ],
+  "description": "How high is the sea? Germany measures its heights from the North Sea, from a gauge in Amsterdam. Switzerland measures from a marker on a rock in Geneva harbour, worked out from the Mediterranean at Marseille. Where the two countries meet, on the river Rhine at Laufenburg, the two zeros are 27 centimetres apart.\n\nWhen the Swiss canton of Aargau and the German state of Baden-Württemberg built a new bridge between the two towns called Laufenburg, the planners knew about that 27 cm. But a plus became a minus. The Swiss level was lowered by 27 cm instead of raised, and 27 + 27 made 54 cm. The wrong sign sat in the plans for about 12 years.\n\nIt was not discovered by two halves missing each other in mid-air. In December 2003, a routine height check during construction found the 54 cm. The road on the German side was lowered to meet the bridge, and the High Rhine Bridge opened on time on 17 December 2004. This is the story of the sign, the check that caught it, the carnival joke the town made of it, and why every height on a map depends on where you put zero.\n\nChapters\n0:00 Two seas, one bridge\n0:51 Two towns, one name\n2:11 Where is sea level?\n4:27 The plus that became a minus\n5:44 The routine check\n6:52 The fix\n8:28 The town laughs back\n9:26 What a zero really is\n\nSources: Canton of Aargau press release \"Brücke Laufenburg: Korrektur nötig\" (24 Dec 2003); swissinfo.ch, \"Meereshöhe ist nicht gleich Meereshöhe\" (2004); SRF fact check \"5 Technik-Fails\"; nfz.ch, \"Das Meer und die Rheinbrücke\" (2024, by the town's former mayor); perspectiva.ch (speech of 7 March 2006); swisstopo and Wikipedia, Metres above the Sea (Switzerland); Wikipedia, Normalhöhennull and Amsterdam Ordnance Datum; Physics Today and IEEE Spectrum on the Mars Climate Orbiter; CBC Archives on the Gimli Glider.\n\nAI note: narration voice and visuals are AI-generated; no images show the real people or the real bridge.\n\n#engineering #history #documentary #sealevel #laufenburg",
+  "tags": [
+    "laufenburg bridge",
+    "hochrheinbrücke",
+    "54 cm bridge mistake",
+    "sea level difference",
+    "germany switzerland bridge",
+    "two sea levels",
+    "height datum",
+    "engineering mistakes",
+    "sign error",
+    "engineering history",
+    "documentary",
+    "the 1 inch mistake",
+    "origin and flaw"
+  ],
+  "thumbnail": {
+    "scene": 14,
+    "words": "+27 → −27"
+  },
+  "hook_seconds": 20,
+  "intro_chapter": "Two seas, one bridge",
+  "scripts": {
+    "en": "script_en.txt",
+    "es": "script_es.txt"
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "t": "0:00",
+      "tool": "flow",
+      "prompt": "Grey North Sea waves rolling toward a flat sandy shore under a heavy sky, slow push in, static horizon, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "waves, wind",
+      "clip": "hook/01.mp4"
+    },
+    {
+      "n": 2,
+      "t": "0:04",
+      "tool": "flow",
+      "prompt": "Clear blue Mediterranean water lapping against a stone harbour wall in warm morning light, slow push in, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "gentle waves",
+      "clip": "hook/02.mp4"
+    },
+    {
+      "n": 3,
+      "t": "0:08",
+      "tool": "flow",
+      "prompt": "Two calm water surfaces side by side at slightly different heights, a tall surveyor's measuring staff rising between them, slow camera move along the gap, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "low drone",
+      "clip": "hook/03.mp4"
+    },
+    {
+      "n": 4,
+      "t": "0:12",
+      "tool": "flow",
+      "prompt": "A modern three-span concrete road bridge over a fast green river between two old stone towns, slow aerial drift toward the bridge, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "river, wind",
+      "clip": "hook/04.mp4"
+    },
+    {
+      "n": 5,
+      "t": "0:21",
+      "tool": "flux",
+      "prompt": "A wooden folding carpenter's ruler opened to about half a metre lying beside a person's outstretched arm on a workbench, no markings visible, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "soft tone",
+      "cue": "That is about the length of your arm"
+    },
+    {
+      "n": 6,
+      "t": "0:30",
+      "tool": "flux",
+      "prompt": "A pile of old printed newspapers on a cafe table beside a river, columns blurred and unreadable, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "paper rustle",
+      "cue": "You may have read that the two halves"
+    },
+    {
+      "n": 7,
+      "t": "0:39",
+      "tool": "flux",
+      "prompt": "Close-up of an engineer's pencil and calculator on a page of handwritten calculations, deep focus blur, no readable numbers, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "pencil",
+      "cue": "The real story is stranger"
+    },
+    {
+      "n": 8,
+      "t": "0:51",
+      "tool": "flux",
+      "prompt": "Aerial view of a small medieval town spread over both banks of a fast green river, old stone houses and a church tower, dusk, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "river",
+      "cue": "There is a town called Laufenburg",
+      "chapter": "Two towns, one name"
+    },
+    {
+      "n": 9,
+      "t": "0:59",
+      "tool": "flux",
+      "prompt": "View across a green river from one old stone town to a matching old town on the far bank, rooftops and towers, morning mist, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "birds, river",
+      "cue": "The other Laufenburg sits on the German bank"
+    },
+    {
+      "n": 10,
+      "t": "1:16",
+      "tool": "flux",
+      "prompt": "An empty 1970s town council room with wooden chairs, papers and an ashtray on a long table, warm lamp light, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "clock ticking",
+      "cue": "The town's former mayor recalls that people"
+    },
+    {
+      "n": 11,
+      "t": "1:28",
+      "tool": "flux",
+      "prompt": "A long meeting table with two neat stacks of documents facing each other and two fountain pens, a river visible through the window, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "pen scratch",
+      "cue": "The answer took a long time"
+    },
+    {
+      "n": 12,
+      "t": "1:38",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal background: a relief map of a winding river that forms a border between two regions, one region gently lit, amber glow, no labels, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "soft tone",
+      "cue": "A canton is one of the states"
+    },
+    {
+      "n": 13,
+      "t": "1:46",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal background: a long three-span concrete beam bridge across a river, its supports glowing, amber glow, no labels, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "soft tone",
+      "cue": "The design was a concrete bridge"
+    },
+    {
+      "n": 14,
+      "t": "1:56",
+      "tool": "flux",
+      "prompt": "Evening traffic crossing a modern concrete bridge over a green river, soft light trails, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "traffic hum",
+      "cue": "When it opened, it would take"
+    },
+    {
+      "n": 15,
+      "t": "2:11",
+      "tool": "flux",
+      "prompt": "A forested Swiss hill and an alpine peak above low clouds at sunrise, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "wind",
+      "cue": "When we say a mountain is eight hundred",
+      "chapter": "Where is sea level?"
+    },
+    {
+      "n": 16,
+      "t": "2:18",
+      "tool": "flux",
+      "prompt": "Waves breaking on a grey North Sea beach, foam and spray, overcast, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "waves",
+      "cue": "But the sea is never still"
+    },
+    {
+      "n": 17,
+      "t": "2:29",
+      "tool": "flux",
+      "prompt": "Two 19th-century surveyors seen from behind beside a brass levelling instrument on a wooden tripod at a stone harbour, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "wind, gulls",
+      "cue": "Long ago, each country had to choose"
+    },
+    {
+      "n": 18,
+      "t": "2:37",
+      "tool": "flux",
+      "prompt": "An old Amsterdam harbour at dawn with a weathered wooden measuring post standing in the water, brick warehouses behind, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "water lapping",
+      "cue": "Germany's heights go back to a gauge"
+    },
+    {
+      "n": 19,
+      "t": "2:46",
+      "tool": "flux",
+      "prompt": "Lake Geneva harbour on a misty morning, two large granite rocks rising out of calm water, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "lake, gulls",
+      "cue": "Switzerland has no sea at all"
+    },
+    {
+      "n": 20,
+      "t": "2:58",
+      "tool": "flux",
+      "prompt": "Close-up of a small bronze survey marker set into a granite rock, water droplets on the stone, no engraving visible, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "drip",
+      "cue": "Its height was set at three hundred"
+    },
+    {
+      "n": 21,
+      "t": "3:03",
+      "tool": "flux",
+      "prompt": "The old harbour of Marseille on the Mediterranean, blue water, stone fort walls, morning sun, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "harbour bells",
+      "cue": "And that number was worked out"
+    },
+    {
+      "n": 22,
+      "t": "3:10",
+      "tool": "flux",
+      "prompt": "An 1840s surveyor's leather notebook and brass instrument on a wooden desk by candlelight, pages blank, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "candle crackle",
+      "cue": "Here is a fun detail"
+    },
+    {
+      "n": 23,
+      "t": "3:25",
+      "tool": "flux",
+      "prompt": "An old folded paper map of mountains with hand-drawn contour lines under a magnifying glass, no readable writing, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "paper",
+      "cue": "It was corrected around nineteen hundred"
+    },
+    {
+      "n": 24,
+      "t": "3:35",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal background: two flat water levels floating one above the other with a small bright gap between them, a vertical measuring bar crossing both, amber glow, no labels, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "soft tone",
+      "cue": "Now put the two systems side by side"
+    },
+    {
+      "n": 25,
+      "t": "3:44",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal background: a river valley with two transparent horizontal planes hovering over it at slightly different heights, amber glow, no labels, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "soft tone",
+      "cue": "Near the Rhine, the difference between them"
+    },
+    {
+      "n": 26,
+      "t": "3:54",
+      "tool": "flux",
+      "prompt": "Two tall apartment buildings standing side by side at dusk, rows of lit windows, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "city hum",
+      "cue": "Think of two tall buildings"
+    },
+    {
+      "n": 27,
+      "t": "4:04",
+      "tool": "flux",
+      "prompt": "A person seen from behind waiting alone in an empty high-floor corridor with a city view through the window, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "quiet",
+      "cue": "Two friends agree to meet on the tenth floor"
+    },
+    {
+      "n": 28,
+      "t": "4:14",
+      "tool": "flux",
+      "prompt": "High aerial view of a green river winding through a valley at sunset, the river line dividing two countrysides, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "wind",
+      "cue": "So, to say it plainly"
+    },
+    {
+      "n": 29,
+      "t": "4:27",
+      "tool": "flux",
+      "prompt": "Bridge engineering drawings spread across a desk under a lamp, rolled plans and a set square, no readable text, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "paper",
+      "cue": "Now comes the important part",
+      "chapter": "The plus that became a minus"
+    },
+    {
+      "n": 30,
+      "t": "4:37",
+      "tool": "flux",
+      "prompt": "An engineer's hand holding a pencil over a printed table of figures, shallow focus, no readable numbers, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "pencil",
+      "cue": "Someone had to take the Swiss heights"
+    },
+    {
+      "n": 31,
+      "t": "4:45",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal background: a glowing horizontal level line lifting upward, a bright arrow pointing up, amber glow, no labels, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "rising tone",
+      "cue": "To match, the Swiss level had to"
+    },
+    {
+      "n": 32,
+      "t": "4:50",
+      "tool": "flux",
+      "prompt": "A 1990s engineering office at night, a boxy computer monitor glowing on a desk stacked with papers, one lamp on, empty chair, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "computer hum",
+      "cue": "But in the planning, about twelve years"
+    },
+    {
+      "n": 33,
+      "t": "5:00",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal background: a glowing horizontal level line sinking downward, a bright arrow pointing down, amber glow, no labels, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "falling tone",
+      "cue": "The Swiss level went down by twenty"
+    },
+    {
+      "n": 34,
+      "t": "5:05",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal background: two equal glowing bars placed end to end to form one bar twice as long, amber glow, no labels, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "two soft hits",
+      "cue": "Do the sum with me"
+    },
+    {
+      "n": 35,
+      "t": "5:20",
+      "tool": "flux",
+      "prompt": "Folders of building plans stacked on an office shelf gathering dust, soft light through blinds, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "clock ticking",
+      "cue": "And the wrong sign sat in the plans"
+    },
+    {
+      "n": 36,
+      "t": "5:33",
+      "tool": "flux",
+      "prompt": "Extreme close-up of a single tiny ink stroke on white paper seen through a magnifying glass, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "heartbeat",
+      "cue": "Hold on to that thought"
+    },
+    {
+      "n": 37,
+      "t": "5:44",
+      "tool": "flux",
+      "prompt": "A concrete bridge under construction reaching out from a riverbank over a green river, scaffolding and formwork at its end, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "construction",
+      "cue": "By two thousand three, the bridge",
+      "chapter": "The routine check"
+    },
+    {
+      "n": 38,
+      "t": "5:56",
+      "tool": "flux",
+      "prompt": "Close-up of wooden formwork boxes and steel reinforcing bars waiting for concrete on a bridge deck, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "hammering",
+      "cue": "That mould is called formwork"
+    },
+    {
+      "n": 39,
+      "t": "6:07",
+      "tool": "flux",
+      "prompt": "A winter bridge construction site at dawn, frost on the concrete, a surveyor seen from behind at a levelling instrument on a tripod, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "cold wind",
+      "cue": "In December two thousand three, the site"
+    },
+    {
+      "n": 40,
+      "t": "6:18",
+      "tool": "flux",
+      "prompt": "View along a half-built bridge deck toward a road embankment on the far riverbank, survey stakes in the ground, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "wind",
+      "cue": "They compared the height of the bridge"
+    },
+    {
+      "n": 41,
+      "t": "6:28",
+      "tool": "flux",
+      "prompt": "Close-up of a tall surveying staff standing on concrete, its markings blurred, cold winter light, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "tense tone",
+      "cue": "The difference was fifty four centimetres"
+    },
+    {
+      "n": 42,
+      "t": "6:38",
+      "tool": "flux",
+      "prompt": "An office desk by a window in winter, a printed document face down, Christmas lights glowing in an old town below, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "distant bells",
+      "cue": "On the twenty fourth of December, Canton"
+    },
+    {
+      "n": 43,
+      "t": "6:52",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal background: a fork in a path, one branch leading to a bridge, the other to a road, amber glow, no labels, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "soft tone",
+      "cue": "There were two choices",
+      "chapter": "The fix"
+    },
+    {
+      "n": 44,
+      "t": "7:02",
+      "tool": "flux",
+      "prompt": "Road construction on a riverbank, an excavator and a fresh gravel embankment leading up to a bridge, winter, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "excavator",
+      "cue": "On the German bank, the road works"
+    },
+    {
+      "n": 45,
+      "t": "7:12",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal background: a road ramp lowering smoothly to meet the end of a bridge deck, a bright arrow pointing down, amber glow, no labels, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "soft tone",
+      "cue": "The road on the German side was adjusted"
+    },
+    {
+      "n": 46,
+      "t": "7:20",
+      "tool": "flux",
+      "prompt": "Engineers in hard hats seen from behind studying plans in a site cabin, winter light, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "murmur",
+      "cue": "Canton Aargau said the change could"
+    },
+    {
+      "n": 47,
+      "t": "7:32",
+      "tool": "flux",
+      "prompt": "A finished concrete bridge over a green river on a clear December day, frost on the banks, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "gentle music",
+      "cue": "And they kept that promise"
+    },
+    {
+      "n": 48,
+      "t": "7:50",
+      "tool": "flux",
+      "prompt": "An empty wooden lectern in a grand hall with soft window light, no readable text, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "hall echo",
+      "cue": "In a speech in two thousand six"
+    },
+    {
+      "n": 49,
+      "t": "8:04",
+      "tool": "flux",
+      "prompt": "The end of a concrete bridge meeting a road on a riverbank, seen from below, dusk, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "river",
+      "cue": "So tell me in the comments"
+    },
+    {
+      "n": 50,
+      "t": "8:17",
+      "tool": "flux",
+      "prompt": "A surveyor's levelling instrument silhouetted on a tripod at sunset beside a river, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "gentle music",
+      "cue": "Every week, I tell the story"
+    },
+    {
+      "n": 51,
+      "t": "8:28",
+      "tool": "flux",
+      "prompt": "A narrow old town street decorated for carnival with colourful banners and streamers, evening, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "drums",
+      "cue": "Now, you might think the town",
+      "chapter": "The town laughs back"
+    },
+    {
+      "n": 52,
+      "t": "8:39",
+      "tool": "flux",
+      "prompt": "Carnival musicians in wooden masks and colourful costumes playing brass instruments in an old street, seen from behind, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "brass band",
+      "cue": "People dress up, play loud music"
+    },
+    {
+      "n": 53,
+      "t": "8:53",
+      "tool": "flux",
+      "prompt": "A carnival jester in a bright costume seen from behind holding a saw beside a tall fruit-picking ladder, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "crowd laughter",
+      "cue": "The town's former mayor recalls one moment"
+    },
+    {
+      "n": 54,
+      "t": "9:02",
+      "tool": "flux",
+      "prompt": "Close-up of a hand saw cutting through the leg of a wooden fruit ladder, sawdust in the air, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "sawing",
+      "cue": "He sawed fifty four centimetres off it"
+    },
+    {
+      "n": 55,
+      "t": "9:11",
+      "tool": "flux",
+      "prompt": "A small carnival float shaped like a bridge in a town square, paper flowers, crowd as tiny silhouettes, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "crowd",
+      "cue": "People also suggested new names"
+    },
+    {
+      "n": 56,
+      "t": "9:26",
+      "tool": "flux",
+      "prompt": "Close-up of two old measuring tools side by side, a brass ruler and a folding rule, markings out of focus, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "soft tone",
+      "cue": "It is easy to laugh",
+      "chapter": "What a zero really is"
+    },
+    {
+      "n": 57,
+      "t": "9:36",
+      "tool": "flux",
+      "prompt": "A small spacecraft with solar panels approaching a red planet in dark space, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "space hum",
+      "cue": "In nineteen ninety nine, NASA lost"
+    },
+    {
+      "n": 58,
+      "t": "9:50",
+      "tool": "flux",
+      "prompt": "A dark 1999 mission control room with rows of glowing screens, people seen from behind, no readable text, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "beeps",
+      "cue": "The navigation team expected the metric"
+    },
+    {
+      "n": 59,
+      "t": "10:01",
+      "tool": "flux",
+      "prompt": "A 1980s twin-engine passenger jet gliding silently over flat farmland at dusk, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "wind",
+      "cue": "And in nineteen eighty three, an Air"
+    },
+    {
+      "n": 60,
+      "t": "10:18",
+      "tool": "flux",
+      "prompt": "A passenger jet touching down on an old runway, smoke from its tyres, wide shot, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "screech",
+      "cue": "The pilots glided it down to a landing"
+    },
+    {
+      "n": 61,
+      "t": "10:30",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal background: three pairs of mismatched measuring scales side by side, each pair slightly out of line, amber glow, no labels, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "soft tone",
+      "cue": "Pounds and kilograms"
+    },
+    {
+      "n": 62,
+      "t": "10:38",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal background: a tall measuring scale standing on a glowing starting point at its base, amber glow, no labels, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "soft tone",
+      "cue": "A number is only true together"
+    },
+    {
+      "n": 63,
+      "t": "10:50",
+      "tool": "flux",
+      "prompt": "A surveyor's levelling instrument on a tripod beside a finished concrete bridge at dawn, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "birds",
+      "cue": "And the difference between Laufenburg and"
+    },
+    {
+      "n": 64,
+      "t": "11:06",
+      "tool": "flux",
+      "prompt": "An old map with contour lines and a compass on a wooden table, no readable writing, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "paper",
+      "cue": "So the next time you see a height"
+    },
+    {
+      "n": 65,
+      "t": "11:23",
+      "tool": "flux",
+      "prompt": "A gloved hand tipping a little white powder from a metal spatula beside a glass flask on a 1970s laboratory bench, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "sfx": "glass clink",
+      "cue": "In the story he told"
+    }
+  ],
+  "short": {
+    "title": "Two Sea Levels. One Bridge. 54 cm Off. #shorts",
+    "en": "short_en.txt",
+    "ar": "short_ar.txt",
+    "scenes": [
+      {
+        "n": "s1",
+        "tool": "flow",
+        "prompt": "Two calm water surfaces side by side at slightly different heights, a tall surveyor's measuring staff rising between them.",
+        "clip": "hook/short.mp4",
+        "use": 5
+      },
+      {
+        "tool": "flux",
+        "use": 5
+      },
+      {
+        "tool": "flux",
+        "use": 20
+      },
+      {
+        "tool": "flux",
+        "use": 35
+      },
+      {
+        "tool": "flux",
+        "use": 50
+      },
+      {
+        "tool": "flux",
+        "use": 65
+      }
+    ]
+  }
+}

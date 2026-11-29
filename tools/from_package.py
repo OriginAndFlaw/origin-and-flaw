@@ -42,11 +42,14 @@ def main(pkg: str, ep_id: str) -> None:
     chapters = re.findall(r"^(\d+:\d\d) (.+)$", desc.group(1) if desc else "", re.M)
 
     scenes = []
-    for row in re.findall(r"^\| (\d+) \| ([^|]+) \| ([^|]+) \| ([^|]+) \| ([^|]+) \|$", section(md, 2), re.M):
-        n, t, tool, prompt, sfx = (x.strip() for x in row)
+    # optional 6th column = narration cue (the exact script words the picture starts on)
+    for row in re.findall(r"^\| (\d+) \| ([^|]+) \| ([^|]+) \| ([^|]+) \| ([^|]+) \|(?: ([^|]*) \|)?$", section(md, 2), re.M):
+        n, t, tool, prompt, sfx, cue = (x.strip() for x in row)
         t = t.split("-")[0]
         sc = {"n": int(n), "t": t, "tool": "flow" if "FLOW" in tool.upper() else "flux",
               "prompt": prompt, "sfx": sfx}
+        if cue:
+            sc["cue"] = cue
         if sc["tool"] == "flow":
             sc["clip"] = f"hook/{int(n):02d}.mp4"
         scenes.append(sc)
@@ -57,7 +60,7 @@ def main(pkg: str, ep_id: str) -> None:
         later = [s for s in scenes if s["tool"] == "flux" and secs(s["t"]) >= secs(ct) - 1 and not s.get("chapter")]
         if later:
             later[0]["chapter"] = title.strip()
-            if cue.strip():
+            if cue.strip() and not later[0].get("cue"):
                 later[0]["cue"] = cue.strip()
 
     (folder / "script_en.txt").write_text(body_text(section(md, 3)), encoding="utf-8")
