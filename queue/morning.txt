@@ -1,4 +1,3 @@
-ep03-gimli-glider 2026-11-29 c
 ep03-gimli-glider 2026-11-30 d
 ep02-roman-concrete 2026-12-01 c
 ep02-roman-concrete 2026-12-02 d
