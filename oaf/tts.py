@@ -76,7 +76,7 @@ def _gemini_key() -> str:
     return f.read_text(encoding="utf-8").strip() if f.exists() else ""
 
 
-def _chunks(text: str, limit: int = 6000) -> list[str]:
+def _chunks(text: str, limit: int = 1500) -> list[str]:
     """Split at paragraph (then sentence) ends so each request stays a natural read."""
     out, cur = [], ""
     for para in [p.strip() for p in text.split("\n\n") if p.strip()]:
@@ -141,7 +141,7 @@ def _gemini(text: str, voice: str, style: str, model: str, out_wav: Path) -> Non
     pitches: list[float] = []
     for i, chunk in enumerate(_chunks(text)):
         words = len(chunk.split())
-        for attempt in range(5):
+        for attempt in range(8):
             prompt = f"Read {style}:\n\n{chunk}" if style and attempt < 2 else chunk
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                               headers={"content-type": "application/json", "x-goog-api-key": key}, timeout=300,
@@ -153,7 +153,13 @@ def _gemini(text: str, voice: str, style: str, model: str, out_wav: Path) -> Non
             if r.status_code >= 500:
                 continue
             r.raise_for_status()
-            inline = next(p["inlineData"] for p in r.json()["candidates"][0]["content"]["parts"] if "inlineData" in p)
+            cand = (r.json().get("candidates") or [{}])[0]
+            inline = next((p["inlineData"] for p in cand.get("content", {}).get("parts", []) if "inlineData" in p), None)
+            if inline is None:  # EP05 (29 Nov): a reply with no audio at all (finishReason only): ask again
+                log(f"Gemini take {i} came back with no audio ({cand.get('finishReason')}): asking again")
+                if attempt == 7:
+                    raise RuntimeError(f"Gemini gave no audio for chunk {i} five times ({cand.get('finishReason')})")
+                continue
             rate = int(re.search(r"rate=(\d+)", inline.get("mimeType", "")).group(1)) if "rate=" in inline.get("mimeType", "") else 24000
             raw = out_wav.with_name(f"{out_wav.stem}_g{i:02d}.pcm")
             raw.write_bytes(base64.b64decode(inline["data"]))
@@ -172,19 +178,21 @@ def _gemini(text: str, voice: str, style: str, model: str, out_wav: Path) -> Non
             said = heard_ratio(part, chunk)
             if said < 0.85:
                 log(f"Gemini take {i} says only {said:.0%} of its text: asking again")
-                if attempt == 4:
+                if attempt == 7:
                     raise RuntimeError(f"Gemini chunk {i} never read its own text ({said:.0%})")
                 continue
             # The same prebuilt voice can come back as a different-sounding narrator in one chunk (EP04, 28 Nov:
             # 2:40-5:20 at ~150 Hz against ~98 Hz elsewhere; the viewer hears two narrators). Every chunk must sit
-            # within 15% of the chunks accepted so far (a slow drift over 10 min, as in EP03, is fine), or it is read again.
+            # within 7% of the chunks accepted so far, or it is read again. 29 Nov: a 6,000-character chunk drifted INSIDE
+            # itself (EP04 6:00-7:30 at ~88 Hz and 3-4 dB quieter against ~100 Hz before; the review heard "a different
+            # voice" again), so chunks are 1,500 characters (~1.5 min, little room to drift) and the check is 7%.
             p = median_pitch(part)
             ref_pitch = sorted(pitches)[len(pitches) // 2] if pitches else 0.0
-            if not ref_pitch or not p or abs(p - ref_pitch) <= 0.15 * ref_pitch:
+            if not ref_pitch or not p or abs(p - ref_pitch) <= 0.07 * ref_pitch:
                 pitches.append(p)
                 parts.append(part)
                 break
-            if attempt == 4:
+            if attempt == 7:
                 raise RuntimeError(f"Gemini chunk {i} keeps coming back in another voice ({p:.0f} Hz vs {ref_pitch:.0f} Hz)")
             log(f"Gemini take {i} sounds like another narrator ({p:.0f} Hz vs {ref_pitch:.0f} Hz): asking again")
         else:
