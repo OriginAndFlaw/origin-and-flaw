@@ -24,3 +24,13 @@ scout -> researcher -> fact-checker -> psychologist -> script -> plain language 
 ## Done when
 Every slot in queue/publish.txt and queue/morning.txt is filled up to 3 Jan 2027, every release has long.mp4,
 the Shorts and a thumbnail, and every episode passed the review. Posting needs no Claude or Gemini.
+
+## Line-up revised 29 Nov (search report + algorithm report)
+EP07 Laufenburg and EP08 Sucralose stay (scripted; EP08 titled with "Splenda" in mind for search).
+Then, by search demand + the "person under pressure" shape:
+EP09 Walkie-Talkie building melting a car (20 Fenchurch St), EP10 Vasa (two rulers angle), EP11 Hubble's flawed mirror
+(verify every figure), EP12 Percy Shaw cat's eyes, EP13 Mars Climate Orbiter, EP14 Pont du Gard, EP15 Hartford 1978 +
+Kemper Arena 1979, EP16 Tunnel of Eupalinos, EP17 Super Glue. Sadd el-Kafara and laminated glass become Shorts.
+EP08's ending teaser must change from Sadd el-Kafara to EP09 (Walkie-Talkie) before EP08's voice is recorded.
+Live retitles: Hyatt -> "Hyatt Regency Collapse: The Tiny Change That Killed 114"; Gimli -> "Gimli Glider: The Jet That
+Ran Out of Fuel at 41,000 ft"; Roman concrete keeps its title.
