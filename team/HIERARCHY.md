@@ -27,3 +27,25 @@ signing it, and nothing ships without the CEO's GO and the commander's final che
 - A senior may send work back only once; after that it goes up with both views and the level above decides.
 - The CEO reads the weekly numbers (team/reports/algorithm-growth-*.md targets) every Monday and moves topics, not cadence.
 - Facts: a claim without 2 sources is cut at any level. Money or credits: CEO GO first, owner's OK for anything new.
+
+## Performance: replace what does not deliver (owner, 29 Nov 2026)
+- Every agent's output gets a score from the level above: 2 = PASS first time, 1 = PASS after one FIX, 0 = FAIL.
+  Scores go into team/reports/scoreboard.md (date, episode, seat, score, reason).
+- A seat that scores 0 twice in a row, or averages under 1.2 over its last 5 jobs, is "fired": its brief is rewritten
+  by the commander (stricter checklist, better sources, examples of good output) and the next job runs with the new
+  brief. The old brief is kept in team/retired/ for comparison. If the new brief also fails twice, split the seat in two.
+- Every agent runs on the strongest model available (the commander's own); never a cheaper model for a seat that
+  writes facts, scripts, titles or thumbnails.
+
+## Skills each seat must use (load with the Skill tool before working)
+| Seat | Skills |
+|---|---|
+| Topic scout, search analyst | yt-viral, yt-seo, yt-plan, anthropic-skills:deep-research |
+| Researcher, fact-checker | anthropic-skills:deep-research |
+| Audience psychologist, scriptwriter | yt-script, yt-retention, yt-chapters |
+| Plain-language editor | humanize-kit:humanize, ig-human (de-slop check only) |
+| Thumbnails, titles, packaging | yt-package, yt-seo |
+| Shorts | yt-shorts, ig-reel (hook formulas) |
+| Algorithm analyst, growth, CEO | yt-audit, yt-retention, yt-plan |
+| Picture reviewer, timing checker | earshot (sound and sync), media-use |
+| Comments and community | yt-comment |
