@@ -284,7 +284,25 @@ def find_phrase(ws: list[dict], phrase: str, after: float = -1.0) -> float | Non
         for i in range(len(heard) - n + 1):
             if ws[i]["s"] > after and sum(a == b for a, b in zip(heard[i:i + n], want)) >= 0.7 * n:
                 return ws[i]["s"]
+    # Numbers left out: the listener writes "1930s" or "11:00" where the script says "nineteen thirties" or
+    # "eleven o'clock" (EP06, 29 Nov: 4 cues missed, pictures held 18 s on the wrong words). Compare only the
+    # words that are not numbers, with an 80% rule.
+    def plain(tokens):
+        return [(k, t) for k, t in enumerate(tokens) if t and not any(c.isdigit() for c in t) and t not in _NUMWORDS]
+    pw = [t for _, t in plain(want)]
+    ph = plain(heard)
+    m = len(pw)
+    if m >= 2:
+        for i in range(len(ph) - m + 1):
+            k = ph[i][0]
+            if ws[k]["s"] > after and sum(a == b for (_, a), b in zip(ph[i:i + m], pw)) >= max(2, 0.8 * m):
+                return ws[k]["s"]
     return None
+
+
+_NUMWORDS = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+                "seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand "
+                "million billion twenties thirties forties fifties sixties seventies eighties nineties".split())
 
 
 def anchor_chapters(scenes: list[dict], lengths: list[float], ws: list[dict]):

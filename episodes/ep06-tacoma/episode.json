@@ -101,7 +101,7 @@
       "n": 113,
       "t": "",
       "tool": "flux",
-      "prompt": "Aerial view of the Tacoma Narrows strait in the late 1930s, a deep narrow channel of water between wooded shores, no bridge yet",
+      "prompt": "A 1930s state government office, a large coastal map pinned on the wall, rolled plans and a desk lamp, no readable text",
       "cue": "In the late nineteen thirties, Washington State"
     },
     {
@@ -109,7 +109,8 @@
       "t": "0:45",
       "tool": "flux",
       "prompt": "Aerial view of the Tacoma Narrows strait in Washington State, green hills, grey water, 1938",
-      "sfx": "gulls"
+      "sfx": "gulls",
+      "cue": "The Narrows is a strait"
     },
     {
       "n": 101,
@@ -185,18 +186,18 @@
       "chapter": "Galloping Gertie"
     },
     {
+      "n": 16,
+      "t": "2:05",
+      "tool": "flux",
+      "prompt": "Opening day of a slender 1940 suspension bridge with a narrow two-lane road, a few old cars, people as tiny silhouettes on the walkways, flags, sunny",
+      "sfx": "crowd"
+    },
+    {
       "n": 114,
       "t": "",
       "tool": "flux",
       "prompt": "Low angle along the narrow two-lane road deck of a slender 1940 suspension bridge, one old car far away",
       "cue": "It had just two lanes"
-    },
-    {
-      "n": 16,
-      "t": "2:05",
-      "tool": "flux",
-      "prompt": "Opening day of a 1940 suspension bridge, cars and crowds as tiny silhouettes, flags, sunny summer day",
-      "sfx": "crowd"
     },
     {
       "n": 17,
@@ -302,6 +303,13 @@
       "cue": "at about three minutes past ten"
     },
     {
+      "n": 117,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Clean 3D diagram on dark teal background: a suspension bridge deck seen end-on, rotating around its centre line, curved arrows, amber glow, no labels",
+      "cue": "It started to twist"
+    },
+    {
       "n": 27,
       "t": "4:20",
       "tool": "flow",
@@ -314,7 +322,7 @@
       "n": 28,
       "t": "4:30",
       "tool": "flux",
-      "prompt": "A bridge road deck tilted steeply sideways, the railing high in the sky",
+      "prompt": "Clean 3D diagram on dark teal background: a long suspension bridge road deck twisting along its length like a ribbon, one edge up and the other down, amber glow, no labels",
       "sfx": "wind",
       "cue": "The road was tilting as steeply"
     },
@@ -379,7 +387,7 @@
       "n": 35,
       "t": "5:56",
       "tool": "flux",
-      "prompt": "A 1940 film camera on a tripod pointed at a ruined bridge, film reel beside it",
+      "prompt": "A 1940 film camera on a wooden tripod on a grassy hillside, aimed at a slender suspension bridge over grey water in the distance, overcast",
       "sfx": "camera whirr",
       "cue": "And the whole thing was filmed"
     },
@@ -403,7 +411,7 @@
       "t": "",
       "tool": "flux",
       "prompt": "A 1950s classroom seen from the back, a film projector beam, a black and white film of a twisting bridge on the screen",
-      "cue": "Ever since, that film has been shown"
+      "cue": "Some of this film was shot"
     },
     {
       "n": 37,
@@ -427,7 +435,7 @@
       "t": "",
       "tool": "flux",
       "prompt": "A child on a playground swing at golden hour seen from behind, an adult hand pushing, soft motion",
-      "cue": "Your pushes match the swing"
+      "cue": "Your pushes match"
     },
     {
       "n": 112,
@@ -584,6 +592,13 @@
       "cue": "So the next time you see"
     },
     {
+      "n": 118,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A 1940 car driving over a gently rolling suspension bridge road, the road rising in a soft wave ahead of it, grey sky",
+      "cue": "People once rode that bridge"
+    },
+    {
       "n": 51,
       "t": "9:32",
       "tool": "flux",
@@ -603,8 +618,15 @@
       "n": 111,
       "t": "",
       "tool": "flux",
-      "prompt": "Two halves of a bridge meeting over a river, one half visibly higher than the other, engineers seen from behind",
-      "cue": "When the two halves meet in"
+      "prompt": "A surveyor seen from behind at a levelling instrument on a half-built concrete bridge deck at a winter dawn, a road embankment on the far bank",
+      "cue": "Just before the road was joined"
+    },
+    {
+      "n": 119,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A lone wooden tide-measuring post standing in calm grey sea water at dusk, a distant horizon",
+      "cue": "And the reason is a question"
     }
   ],
   "short": {
