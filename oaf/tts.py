@@ -7,6 +7,7 @@ import json
 import re
 import shutil
 import subprocess
+import time
 from pathlib import Path
 
 import requests
@@ -158,11 +159,16 @@ def _gemini(text: str, voice: str, style: str, model: str, out_wav: Path) -> Non
         words = len(chunk.split())
         for attempt in range(8):
             prompt = f"Read {style}:\n\n{chunk}" if style and attempt < 2 else chunk
-            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                              headers={"content-type": "application/json", "x-goog-api-key": key}, timeout=300,
-                              json={"contents": [{"parts": [{"text": prompt}]}],
-                                    "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
-                                        "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}})
+            try:
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                  headers={"content-type": "application/json", "x-goog-api-key": key}, timeout=300,
+                                  json={"contents": [{"parts": [{"text": prompt}]}],
+                                        "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
+                                            "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}})
+            except requests.exceptions.RequestException as e:  # EP06 ES (29 Nov): connection reset mid-reply
+                log(f"Gemini take {i}: network error ({str(e)[:60]}): asking again")
+                time.sleep(10)
+                continue
             if r.status_code == 429 or "quota" in r.text[:500].lower():
                 raise GeminiQuota(r.text[:200])
             if r.status_code >= 500:
