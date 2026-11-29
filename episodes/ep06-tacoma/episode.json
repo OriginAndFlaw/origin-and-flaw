@@ -98,6 +98,13 @@
       "chapter": "Two designs, one cheaper"
     },
     {
+      "n": 113,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Aerial view of the Tacoma Narrows strait in the late 1930s, a deep narrow channel of water between wooded shores, no bridge yet",
+      "cue": "In the late nineteen thirties, Washington State"
+    },
+    {
       "n": 8,
       "t": "0:45",
       "tool": "flux",
@@ -176,6 +183,13 @@
       "clip": "hook/ch16.mp4",
       "cue": "The bridge opened on the first of July",
       "chapter": "Galloping Gertie"
+    },
+    {
+      "n": 114,
+      "t": "",
+      "tool": "flux",
+      "prompt": "Low angle along the narrow two-lane road deck of a slender 1940 suspension bridge, one old car far away",
+      "cue": "It had just two lanes"
     },
     {
       "n": 16,
@@ -385,6 +399,13 @@
       "cue": "A film is made of many still pictures"
     },
     {
+      "n": 115,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A 1950s classroom seen from the back, a film projector beam, a black and white film of a twisting bridge on the screen",
+      "cue": "Ever since, that film has been shown"
+    },
+    {
       "n": 37,
       "t": "6:20",
       "tool": "flux",
@@ -400,6 +421,13 @@
       "sfx": "soft tone",
       "chapter": "Not resonance",
       "cue": "So why did the bridge twist"
+    },
+    {
+      "n": 116,
+      "t": "",
+      "tool": "flux",
+      "prompt": "A child on a playground swing at golden hour seen from behind, an adult hand pushing, soft motion",
+      "cue": "Your pushes match the swing"
     },
     {
       "n": 112,
