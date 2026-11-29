@@ -472,7 +472,8 @@
       "n": 114,
       "t": "",
       "prompt": "Extreme close-up of two worn ancient bronze gear wheels meshing loosely, a visible gap between their uneven teeth",
-      "cue": "Every gear wheel added a little play"
+      "cue": "Every gear wheel added a little play",
+      "tool": "flux"
     },
     {
       "n": 109,

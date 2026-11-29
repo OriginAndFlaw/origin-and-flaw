@@ -72,8 +72,13 @@ def _gemini_key() -> str:
     k = env("GEMINI_API_KEY")
     if k:
         return k.strip()
-    f = Path.home() / ".flow-mcp" / "gemini-key"
-    return f.read_text(encoding="utf-8").strip() if f.exists() else ""
+    # Origin & Flaw has its own key from another Google account (29 Nov 2026): the shared key also runs The Time's
+    # Shadow and its free daily limit ran out. The shared key is only a fallback while the own key is missing.
+    for name in ("gemini-key-oaf", "gemini-key"):
+        f = Path.home() / ".flow-mcp" / name
+        if f.exists() and f.read_text(encoding="utf-8").strip():
+            return f.read_text(encoding="utf-8").strip()
+    return ""
 
 
 def _chunks(text: str, limit: int = 1500) -> list[str]:
