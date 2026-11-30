@@ -586,6 +586,117 @@
       }
     ]
   },
+  "extra_shorts": [
+    {
+      "id": "b",
+      "title": "2,000 Years Under the Sea. Nearly Ruined in a Museum. #shorts",
+      "en": "short_b_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 48
+        },
+        {
+          "tool": "flux",
+          "use": 12
+        },
+        {
+          "tool": "flux",
+          "use": 14
+        },
+        {
+          "tool": "flux",
+          "use": 17
+        },
+        {
+          "tool": "flux",
+          "use": 110
+        },
+        {
+          "tool": "flux",
+          "use": 19
+        },
+        {
+          "tool": "flux",
+          "use": 109
+        },
+        {
+          "tool": "flux",
+          "use": 6
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "title": "2,000 Years Ago, Bronze Gears Copied the Moon #shorts",
+      "en": "short_c_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 106
+        },
+        {
+          "tool": "flux",
+          "use": 34
+        },
+        {
+          "tool": "flux",
+          "use": 35
+        },
+        {
+          "tool": "flux",
+          "use": 31
+        },
+        {
+          "tool": "flux",
+          "use": 33
+        },
+        {
+          "tool": "flux",
+          "use": 105
+        },
+        {
+          "tool": "flux",
+          "use": 37
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "title": "Why This Ancient Gear Has 223 Teeth #shorts",
+      "en": "short_d_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 30
+        },
+        {
+          "tool": "flux",
+          "use": 25
+        },
+        {
+          "tool": "flux",
+          "use": 31
+        },
+        {
+          "tool": "flux",
+          "use": 37
+        },
+        {
+          "tool": "flux",
+          "use": 47
+        },
+        {
+          "tool": "flux",
+          "use": 38
+        },
+        {
+          "tool": "flux",
+          "use": 6
+        }
+      ]
+    }
+  ],
   "callouts": [
     {
       "cue": "In the spring of nineteen hundred",

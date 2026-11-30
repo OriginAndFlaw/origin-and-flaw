@@ -541,6 +541,129 @@
       }
     ]
   },
+  "extra_shorts": [
+    {
+      "id": "b",
+      "title": "How a Fishing Line Put Teflon in Your Kitchen #shorts",
+      "en": "short_b_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 33
+        },
+        {
+          "tool": "flux",
+          "use": 32
+        },
+        {
+          "tool": "flux",
+          "use": 6
+        },
+        {
+          "tool": "flux",
+          "use": 34
+        },
+        {
+          "tool": "flux",
+          "use": 35
+        },
+        {
+          "tool": "flux",
+          "use": 36
+        },
+        {
+          "tool": "flux",
+          "use": 37
+        },
+        {
+          "tool": "flux",
+          "use": 114
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "title": "The Flaw in Your Non-Stick Pan Was Never the Coating #shorts",
+      "en": "short_c_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 101
+        },
+        {
+          "tool": "flux",
+          "use": 18
+        },
+        {
+          "tool": "flux",
+          "use": 36
+        },
+        {
+          "tool": "flux",
+          "use": 39
+        },
+        {
+          "tool": "flux",
+          "use": 111
+        },
+        {
+          "tool": "flux",
+          "use": 40
+        },
+        {
+          "tool": "flux",
+          "use": 41
+        },
+        {
+          "tool": "flux",
+          "use": 112
+        },
+        {
+          "tool": "flux",
+          "use": 46
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "title": "Strong Acid Can't Eat This White Powder #shorts",
+      "en": "short_d_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 18
+        },
+        {
+          "tool": "flux",
+          "use": 16
+        },
+        {
+          "tool": "flux",
+          "use": 109
+        },
+        {
+          "tool": "flux",
+          "use": 17
+        },
+        {
+          "tool": "flux",
+          "use": 19
+        },
+        {
+          "tool": "flux",
+          "use": 21
+        },
+        {
+          "tool": "flux",
+          "use": 22
+        },
+        {
+          "tool": "flux",
+          "use": 23
+        }
+      ]
+    }
+  ],
   "callouts": [
     {
       "cue": "in a laboratory in nineteen thirty eight",
