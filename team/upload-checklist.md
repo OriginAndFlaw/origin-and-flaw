@@ -12,7 +12,7 @@ in YouTube Studio (built-in browser, the owner is signed in) right after each po
    Upload: Languages -> Upload manual -> With timing -> Continue, and put the file into the hidden
    `input[type=file]` (no native picker in the built-in browser: the page JS sets `files` with a DataTransfer and
    fires `change`). Open Edit subtitles, check the first lines are ours, Publish. Never upload a second English track.
-3. Playlist: add to the series playlist (create "Origin & Flaw: engineering disasters" if none exists).
+3. Playlist: the series playlist is "Engineering Disasters Explained" (already exists; EP04 was in it on upload).
 4. End screen: subscribe element + "best for viewer" video, last 20 s.
 5. Pinned comment: one question to the viewer + the next episode's day. No links to outside sites.
 
@@ -29,4 +29,9 @@ in YouTube Studio (built-in browser, the owner is signed in) right after each po
 - EP02 Roman concrete: language English (channel default set here), English CC rebuilt from the script, published.
 - EP01 Hyatt: language English (US), English + Arabic CC and 7 title translations already existed (done by hand
   earlier); whether its English CC is the old whisper spelling is NOT checked yet.
-- Playlists, end screens, pinned comments: not done on any video yet.
+- EP04 Teflon (posted 30 Nov 22:30): video + title language English set by hand (the channel default did NOT
+  apply: both were "Select"), altered content Yes, English CC from the release srt published (230 cues, script
+  spelling), in playlist, end screen subscribe + best-for-viewer (last 20 s), pinned comment with the 2 Dec teaser.
+  Tags field was EMPTY (0/500) although Make is meant to send tags: check the Make scenario.
+- Related video checked on all 8 Shorts up to 30 Nov: every one points to its own long episode.
+- Still to do on EP01-EP03: end screens, pinned comments, playlist check; EP01 English CC spelling.
