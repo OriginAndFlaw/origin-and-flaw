@@ -13,7 +13,7 @@ import re
 import shutil
 from pathlib import Path
 
-from . import cards, images, subtitles, tts
+from . import cards, images, stock, subtitles, tts
 from .common import OUT, duration, ff_path, load_config, load_episode, log, need, run
 
 
@@ -416,6 +416,12 @@ def build_long(ep: dict, folder: Path, cfg: dict, work: Path, out: Path, max_wor
             if sc.get("chapter"):
                 chapter_no += 1
                 ov = cards.chapter_overlay(chapter_no, sc["chapter"], work / f"chapter_{chapter_no}.png", W, H)
+            sv = stock.fetch(sc, ep["id"])
+            if sv:
+                stock.fit(sv, d, duration(sv), seg, cfg, W, H, ov)
+                parts.append(seg)
+                log(f"scene {i + 1}/{len(scenes)} done ({d:.1f}s, Pixabay)")
+                continue
             still = images.get_still(sc, folder, cfg)
             hold = cfg["video"].get("max_hold", 7.5)
             k = max(1, int(-(-d // hold)))  # owner/Gemini review: change the picture every 5-8 s
@@ -511,7 +517,11 @@ def build_short(ep: dict, folder: Path, cfg: dict, work: Path, out: Path, lang: 
             fit_clip(clip, d, seg, cfg, W, H)
         else:
             src = by_n.get(int(sc["use"])) if sc.get("use") else sc
-            ken_burns(images.get_still(src, folder, cfg), d, seg, i + 7, cfg, W, H)
+            sv = stock.fetch(src, ep["id"])
+            if sv:
+                stock.fit(sv, d, duration(sv), seg, cfg, W, H)
+            else:
+                ken_burns(images.get_still(src, folder, cfg), d, seg, i + 7, cfg, W, H)
         parts.append(seg)
     picture = concat(parts, work / f"picture_short_{lang_tag}.mp4")
     audio = mix_audio(voice, total, cfg, work / f"mix_short_{lang_tag}.wav", ep["id"] + lang_tag)
