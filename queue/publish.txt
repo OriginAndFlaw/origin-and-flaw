@@ -2,3 +2,4 @@ ep04-teflon 2026-11-30
 ep03-gimli-glider 2026-12-01 b
 ep05-antikythera 2026-12-02
 ep01-hyatt-regency 2026-12-03 c
+ep06-tacoma 2026-12-04
