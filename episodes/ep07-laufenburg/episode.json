@@ -256,7 +256,15 @@
       "prompt": "Close-up of a small bronze survey marker set into a granite rock, water droplets on the stone, no engraving visible, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "drip",
       "cue": "Its height was set at three hundred",
-      "stock_query": "granite rock water drops close up"
+      "stock_query": "stone rock rain drops macro",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2026/04/25/348904_medium.mp4",
+        "page": "https://pixabay.com/videos/id-348904/",
+        "user": "Mario_Krimer",
+        "id": 348904,
+        "duration": 42,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 21,
@@ -265,7 +273,15 @@
       "prompt": "The old harbour of Marseille on the Mediterranean, blue water, stone fort walls, morning sun, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "harbour bells",
       "cue": "And that number was worked out",
-      "stock_query": "marseille"
+      "stock_query": "marseille",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2023/05/15/163199-827101396_large.mp4",
+        "page": "https://pixabay.com/videos/id-163199/",
+        "user": "Chris_Mars",
+        "id": 163199,
+        "duration": 12,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 22,
@@ -291,7 +307,15 @@
       "prompt": "An old folded paper map of mountains with hand-drawn contour lines under a magnifying glass, no readable writing, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "paper",
       "cue": "It was corrected around nineteen hundred",
-      "stock_query": "old map magnifying glass"
+      "stock_query": "vintage map",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2019/12/11/30090-379047777_large.mp4",
+        "page": "https://pixabay.com/videos/id-30090/",
+        "user": "caelan",
+        "id": 30090,
+        "duration": 30,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 24,
@@ -410,7 +434,15 @@
       "prompt": "A 1990s engineering office at night, a boxy computer monitor glowing on a desk stacked with papers, one lamp on, empty chair, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "computer hum",
       "cue": "But in the planning, about twelve years",
-      "stock_query": "old computer office night"
+      "stock_query": "crt monitor",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2026/10/02/380318_large.mp4",
+        "page": "https://pixabay.com/videos/id-380318/",
+        "user": "MrWashingt0n",
+        "id": 380318,
+        "duration": 8,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 33,
@@ -435,7 +467,15 @@
       "prompt": "Folders of building plans stacked on an office shelf gathering dust, soft light through blinds, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "clock ticking",
       "cue": "And the wrong sign sat in the plans",
-      "stock_query": "office shelf folders dust"
+      "stock_query": "office documents folders",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2026/04/26/349087_medium.mp4",
+        "page": "https://pixabay.com/videos/id-349087/",
+        "user": "MuhammadAhmad10",
+        "id": 349087,
+        "duration": 17,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 36,
@@ -462,7 +502,7 @@
       "sfx": "construction",
       "cue": "By two thousand three, the bridge",
       "chapter": "The routine check",
-      "stock_query": "bridge construction river"
+      "stock_query": "bridge construction"
     },
     {
       "n": 38,
@@ -488,7 +528,7 @@
       "prompt": "A winter bridge construction site at dawn, frost on the concrete, a surveyor seen from behind at a levelling instrument on a tripod, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "cold wind",
       "cue": "In December two thousand three, the site",
-      "stock_query": "construction site winter frost"
+      "stock_query": "construction site morning"
     },
     {
       "n": 40,
@@ -497,7 +537,7 @@
       "prompt": "View along a half-built bridge deck toward a road embankment on the far riverbank, survey stakes in the ground, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "wind",
       "cue": "They compared the height of the bridge",
-      "stock_query": "bridge construction site"
+      "stock_query": "construction workers bridge"
     },
     {
       "n": 41,
@@ -506,7 +546,7 @@
       "prompt": "Close-up of a tall surveying staff standing on concrete, its markings blurred, cold winter light, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "tense tone",
       "cue": "The difference was fifty four centimetres",
-      "stock_query": "surveying construction measuring"
+      "stock_query": "surveyor construction site"
     },
     {
       "n": 42,
@@ -566,7 +606,15 @@
       "prompt": "Engineers in hard hats seen from behind studying plans in a site cabin, winter light, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "murmur",
       "cue": "Canton Aargau said the change could",
-      "stock_query": "engineers hard hats plans"
+      "stock_query": "engineers construction plans",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2020/06/20/42701-432087143_large.mp4",
+        "page": "https://pixabay.com/videos/id-42701/",
+        "user": "AlexKopeykin",
+        "id": 42701,
+        "duration": 30,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 47,
@@ -575,7 +623,7 @@
       "prompt": "A finished concrete bridge over a green river on a clear December day, frost on the banks, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "gentle music",
       "cue": "And they kept that promise",
-      "stock_query": "rhine river winter"
+      "stock_query": "river bridge winter"
     },
     {
       "n": 48,
@@ -584,7 +632,7 @@
       "prompt": "An empty wooden lectern in a grand hall with soft window light, no readable text, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "hall echo",
       "cue": "In a speech in two thousand six",
-      "stock_query": "empty lectern hall"
+      "stock_query": "empty hall window light"
     },
     {
       "n": 49,
@@ -593,7 +641,7 @@
       "prompt": "The end of a concrete bridge meeting a road on a riverbank, seen from below, dusk, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "river",
       "cue": "So tell me in the comments",
-      "stock_query": "bridge under view dusk"
+      "stock_query": "bridge underneath"
     },
     {
       "n": 50,
@@ -602,7 +650,7 @@
       "prompt": "A surveyor's levelling instrument silhouetted on a tripod at sunset beside a river, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "gentle music",
       "cue": "Every week, I tell the story",
-      "stock_query": "surveyor tripod sunset"
+      "stock_query": "theodolite"
     },
     {
       "n": 51,
@@ -612,7 +660,7 @@
       "sfx": "drums",
       "cue": "Now, you might think the town",
       "chapter": "The town laughs back",
-      "stock_query": "carnival street decorations old town"
+      "stock_query": "fasnacht"
     },
     {
       "n": 52,
@@ -621,7 +669,7 @@
       "prompt": "Carnival musicians in wooden masks and colourful costumes playing brass instruments in an old street, seen from behind, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "brass band",
       "cue": "People dress up, play loud music",
-      "stock_query": "carnival masks musicians"
+      "stock_query": "guggenmusik"
     },
     {
       "n": 53,
@@ -638,7 +686,7 @@
       "prompt": "Close-up of a hand saw cutting through the leg of a wooden fruit ladder, sawdust in the air, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "sawing",
       "cue": "He sawed fifty four centimetres off it",
-      "stock_query": "hand saw cutting wood"
+      "stock_query": "hand saw"
     },
     {
       "n": 55,
@@ -647,7 +695,7 @@
       "prompt": "A small carnival float shaped like a bridge in a town square, paper flowers, crowd as tiny silhouettes, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "crowd",
       "cue": "People also suggested new names",
-      "stock_query": "carnival parade town square"
+      "stock_query": "carnival costume"
     },
     {
       "n": 56,
@@ -657,7 +705,7 @@
       "sfx": "soft tone",
       "cue": "It is easy to laugh",
       "chapter": "What a zero really is",
-      "stock_query": "measuring tools ruler"
+      "stock_query": "measuring tape"
     },
     {
       "n": 57,
@@ -683,7 +731,7 @@
       "prompt": "A dark 1999 mission control room with rows of glowing screens, people seen from behind, no readable text, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "beeps",
       "cue": "The navigation team expected the metric",
-      "stock_query": "control room screens"
+      "stock_query": "mission control"
     },
     {
       "n": 59,
@@ -692,7 +740,15 @@
       "prompt": "A 1980s twin-engine passenger jet gliding silently over flat farmland at dusk, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "wind",
       "cue": "And in nineteen eighty three, an Air",
-      "stock_query": "airplane sky flying"
+      "stock_query": "airplane flying sunset",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2015/08/10/196-135846104_large.mp4",
+        "page": "https://pixabay.com/videos/id-196/",
+        "user": "Life-Of-Vids",
+        "id": 196,
+        "duration": 23,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 60,
@@ -701,7 +757,7 @@
       "prompt": "A passenger jet touching down on an old runway, smoke from its tyres, wide shot, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "screech",
       "cue": "The pilots glided it down to a landing",
-      "stock_query": "airplane landing runway"
+      "stock_query": "airplane landing"
     },
     {
       "n": 61,
@@ -726,7 +782,15 @@
       "prompt": "A surveyor's levelling instrument on a tripod beside a finished concrete bridge at dawn, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "birds",
       "cue": "And the difference between Laufenburg and",
-      "stock_query": "rhine river sunrise"
+      "stock_query": "river sunrise mist",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2022/10/25/136390-764387988_medium.mp4",
+        "page": "https://pixabay.com/videos/id-136390/",
+        "user": "OneGod_TheFather",
+        "id": 136390,
+        "duration": 30,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 64,
@@ -735,7 +799,15 @@
       "prompt": "An old map with contour lines and a compass on a wooden table, no readable writing, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "paper",
       "cue": "So the next time you see a height",
-      "stock_query": "old map compass table"
+      "stock_query": "old map compass",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2019/12/11/30089-379047799_large.mp4",
+        "page": "https://pixabay.com/videos/id-30089/",
+        "user": "caelan",
+        "id": 30089,
+        "duration": 19,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 65,
