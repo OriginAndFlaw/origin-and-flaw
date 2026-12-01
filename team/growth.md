@@ -9,3 +9,8 @@ Channel-level (when asked): watch-hour plan - playlists that auto-play into the 
 point to long videos, Premieres, pinned comments, community posts, compilations/longer cuts of existing episodes,
 best posting times for US/UK. Give numbers: what each lever is likely to add, and why.
 Honest means only: no bots, no sub-for-sub, no misleading titles. Under 600 words.
+
+Shorts also go out as Instagram Reels (@originandflaw, since 1 Dec 2026), and the owner wants every Instagram viewer
+brought to the YouTube channel. So the LAST LINE of every Short script must work on both platforms: name the channel
+in words ("The full story is on YouTube. Search Origin and Flaw."), never "tap the video below" or "linked below",
+which only exist on YouTube. Flag any Short that breaks this.
