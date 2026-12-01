@@ -25,6 +25,7 @@ jobs:
       - name: Publish the queued episode
         env:
           MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+          MAKE_IG_WEBHOOK_URL: ${{ secrets.MAKE_IG_WEBHOOK_URL }}
         run: |
           # queue/publish.txt: one "<episode> [YYYY-MM-DD] [short-id]" per line. The first line whose date is
           # today or earlier (or that has no date) is posted tonight and removed; later lines wait for their day.

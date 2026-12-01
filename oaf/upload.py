@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 
 import requests
@@ -121,6 +122,15 @@ def main() -> None:
             r = requests.post(url, json=payload, timeout=60)
             log(f"Make webhook ({c['kind']}) answered {r.status_code}")
             r.raise_for_status()
+            ig = os.environ.get("MAKE_IG_WEBHOOK_URL", "")
+            if c["kind"] == "short" and ig:  # the same Short as an Instagram Reel (@originandflaw); never fatal
+                cap = (f"{c['title']}\n\nFull documentary on YouTube: Origin & Flaw (link in bio).\n\n"
+                       "Made with AI visuals and narration.\n\n#history #engineering #science #documentary")
+                try:
+                    ri = requests.post(ig, json={**payload, "caption": cap[:2100]}, timeout=60)
+                    log(f"Instagram webhook answered {ri.status_code}")
+                except requests.RequestException as e:
+                    log(f"Instagram webhook failed (YouTube upload is unaffected): {e}")
         return
     yt = yt_client()
     vid = api_upload(yt, out / "long.mp4", ep["title"], ep["description"], ep["tags"], cfg)
