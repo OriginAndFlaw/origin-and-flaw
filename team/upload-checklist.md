@@ -34,4 +34,9 @@ in YouTube Studio (built-in browser, the owner is signed in) right after each po
   spelling), in playlist, end screen subscribe + best-for-viewer (last 20 s), pinned comment with the 2 Dec teaser.
   Tags field was EMPTY (0/500) although Make is meant to send tags: check the Make scenario.
 - Related video checked on all 8 Shorts up to 30 Nov: every one points to its own long episode.
-- Still to do on EP01-EP03: end screens, pinned comments, playlist check; EP01 English CC spelling.
+- 1 Dec: EP01-EP03 all have end screens (subscribe + best-for-viewer, last 20 s) and pinned comments (already
+  there). EP02 and EP03 were NOT in the series playlist: added. EP01's English (US) CC was the whisper text ("Haven
+  Steel", "hanging by a threat", "At 5:07 in the evening" instead of 7:05): replaced with the script-spelled srt
+  (205 cues) via Options -> Upload file -> With timing, published. EP01-EP04 now all match this checklist.
+- Tags: the Make scenario's YouTube "Upload a Video" module had an EMPTY Tags field (advanced settings). Fixed 1 Dec:
+  Tags mapped to split(1.tags; ,). Uploads from EP05 on should carry tags; check the first one.
