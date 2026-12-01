@@ -14,10 +14,37 @@ import argparse
 import json
 import os
 import re
+import unicodedata
 
 import requests
 
 from .common import OUT, env, load_config, load_episode, log
+
+# the searchable topic name for an Instagram caption ("ig_topic" in episode.json overrides it)
+IG_TOPIC = {"ep01-hyatt-regency": "the Hyatt Regency walkway collapse", "ep02-roman-concrete": "Roman concrete",
+            "ep03-gimli-glider": "the Gimli Glider", "ep04-teflon": "Teflon", "ep05-antikythera": "the Antikythera mechanism",
+            "ep06-tacoma": "the Tacoma Narrows Bridge", "ep07-laufenburg": "the Laufenburg bridge", "ep08-sucralose": "sucralose"}
+IG_SKIP = {"documentary", "origin and flaw", "engineering mistakes", "the 1 inch mistake"}
+IG_ASKS = ["Had you heard this story before? Tell us in the comments.",
+           "Would you have spotted the flaw? Tell us in the comments.",
+           "Which story should we tell next? Tell us in the comments."]
+
+
+def ig_caption(ep: dict, title: str) -> str:
+    """Instagram Reel caption (rules as of Dec 2025: the Reel carries the hook, so line 1 is the one ask;
+    search terms as plain words in the body; no link; at most 5 specific hashtags; AI use disclosed)."""
+    clean = re.sub(r"\s*#\w+", "", title).strip()
+    tags = [t for t in ep.get("tags", []) if t.lower() not in IG_SKIP]
+    ask = IG_ASKS[sum(map(ord, clean)) % len(IG_ASKS)]
+    topic = ep.get("ig_topic") or IG_TOPIC.get(ep.get("id", ""), "")
+    body = f"{clean}\n\nThe true story of {topic}, explained in under a minute." if topic else clean
+    tagset = []
+    for t in tags[:3] + ["engineering", "history"]:
+        h = "#" + re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", t.lower()))
+        if len(h) > 2 and h not in tagset:
+            tagset.append(h)
+    return (f"{ask}\n\n{body}\n\nThe full documentary is on our YouTube channel, Origin & Flaw (link in bio).\n\n"
+            f"Made with AI visuals and narration.\n\n{' '.join(tagset[:5])}")[:2100]
 
 
 def yt_client():
@@ -124,8 +151,7 @@ def main() -> None:
             r.raise_for_status()
             ig = os.environ.get("MAKE_IG_WEBHOOK_URL", "")
             if c["kind"] == "short" and ig:  # the same Short as an Instagram Reel (@originandflaw); never fatal
-                cap = (f"{c['title']}\n\nFull documentary on YouTube: Origin & Flaw (link in bio).\n\n"
-                       "Made with AI visuals and narration.\n\n#history #engineering #science #documentary")
+                cap = ig_caption(ep, c["title"])
                 try:
                     ri = requests.post(ig, json={**payload, "caption": cap[:2100]}, timeout=60)
                     log(f"Instagram webhook answered {ri.status_code}")
