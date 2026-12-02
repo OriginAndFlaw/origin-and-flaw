@@ -40,3 +40,8 @@ in YouTube Studio (built-in browser, the owner is signed in) right after each po
   (205 cues) via Options -> Upload file -> With timing, published. EP01-EP04 now all match this checklist.
 - Tags: the Make scenario's YouTube "Upload a Video" module had an EMPTY Tags field (advanced settings). Fixed 1 Dec:
   Tags mapped to split(1.tags; ,). Uploads from EP05 on should carry tags; check the first one.
+- 2 Dec (nightly check, 22:58 Qatar): EP05 Antikythera long (HzM5dR35yKA, 10:24) + its Short (LkiNfQ0-otM) posted
+  22:31 Qatar, morning extra Short "Why Modern Concrete Cracks So Fast" (2xnupRHhG14) at 05:01. Both Shorts reached
+  Instagram (7 posts). Studio steps 1-7 for EP05 NOT done: the built-in browser was signed OUT of Google (YouTube
+  sign-in page) and Instagram. Still to do: EP05 language/altered content, English CC, playlist, end screen, pinned
+  comment, tags check (first upload after the Make tags fix), Related video on LkiNfQ0-otM and 2xnupRHhG14.
