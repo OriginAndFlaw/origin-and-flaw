@@ -45,3 +45,8 @@ in YouTube Studio (built-in browser, the owner is signed in) right after each po
   Instagram (7 posts). Studio steps 1-7 for EP05 NOT done: the built-in browser was signed OUT of Google (YouTube
   sign-in page) and Instagram. Still to do: EP05 language/altered content, English CC, playlist, end screen, pinned
   comment, tags check (first upload after the Make tags fix), Related video on LkiNfQ0-otM and 2xnupRHhG14.
+- 3 Dec (owner signed back in): EP05 HzM5dR35yKA done - language English, AI label Yes, in playlist, end screen,
+  pinned comment (teaser for EP06, Thu 4 Dec), English CC from the release srt (218 cues, script spelling) published.
+  TAGS ARRIVED from Make (235/500): the 1 Dec mapping fix works. Related video + language set on Shorts
+  qTMyQ-MhGbA (Gimli b), 2xnupRHhG14 (Roman d), LkiNfQ0-otM (EP05 main), NvZosTgOD5s (Hyatt d). New Shorts still
+  arrive with language "Select" and Related "None": the nightly check must keep doing both.
