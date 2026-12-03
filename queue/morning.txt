@@ -1,3 +1,6 @@
 ep04-teflon 2026-12-04 b
 ep05-antikythera 2026-12-05 b
 ep04-teflon 2026-12-06 c
+ep06-tacoma 2026-12-07 b
+ep06-tacoma 2026-12-08 c
+ep06-tacoma 2026-12-09 d
