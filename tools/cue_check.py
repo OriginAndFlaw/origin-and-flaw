@@ -1,7 +1,7 @@
 """Cue check before recording or rendering an episode (owner's rule: every picture on time, none held too long).
     python tools/cue_check.py <episode-id> [max_words]
 Lists every scene cue that is not found in the English script in order, and every stretch where one still would
-cover more than `max_words` spoken words (default 45, about 17 s): those need another still. Exit 1 on any problem.
+cover more than `max_words` spoken words (default 30, about 11 s; owner 3 Dec: one picture must not stay long, it gets boring): those need another still. Exit 1 on any problem.
 EP04 (28 Nov) held one still for 33 s and another for 31 s; Gemini's review caught it only after rendering."""
 import json
 import re
@@ -14,7 +14,7 @@ norm = lambda w: re.sub(r"[^a-z0-9']", "", w.lower())
 
 def main() -> int:
     ep = sys.argv[1]
-    limit = int(sys.argv[2]) if len(sys.argv) > 2 else 45
+    limit = int(sys.argv[2]) if len(sys.argv) > 2 else 30
     folder = ROOT / "episodes" / ep
     d = json.loads((folder / "episode.json").read_text(encoding="utf-8"))
     words = [w for w in (norm(x) for x in (folder / d["scripts"]["en"]).read_text(encoding="utf-8").split()) if w]

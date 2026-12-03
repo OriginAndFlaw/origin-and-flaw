@@ -130,6 +130,12 @@
       "stock_query": "rhine river town"
     },
     {
+      "n": 120,
+      "tool": "flux",
+      "cue": "is also a border. Every",
+      "prompt": "A narrow medieval old-town street in a Swiss river town jammed with cars and trucks, seen from behind a stopped car, 2000s"
+    },
+    {
       "n": 10,
       "t": "1:16",
       "tool": "flux",
@@ -171,6 +177,12 @@
       "sfx": "traffic hum",
       "cue": "When it opened, it would take",
       "stock_query": "rhine bridge"
+    },
+    {
+      "n": 121,
+      "tool": "flux",
+      "cue": "started in two thousand two.",
+      "prompt": "Early 2000s bridge construction site on a green river bank, a crane and the first concrete pier, seen from a distance"
     },
     {
       "n": 15,
@@ -250,6 +262,12 @@
       }
     },
     {
+      "n": 122,
+      "tool": "flux",
+      "cue": "is measured from one small",
+      "prompt": "Two large granite boulders rising from calm lake water in a harbour at dawn, a small bronze marker set into one of them"
+    },
+    {
       "n": 20,
       "t": "2:58",
       "tool": "flux",
@@ -299,6 +317,12 @@
         "duration": 60,
         "licence": "Pixabay Content License"
       }
+    },
+    {
+      "n": 123,
+      "tool": "flux",
+      "cue": "was given a height of",
+      "prompt": "An 1840s survey office, an old ledger open beside a brass barometer and a candle, the writing too small to read"
     },
     {
       "n": 23,
@@ -385,6 +409,12 @@
       }
     },
     {
+      "n": 124,
+      "tool": "flux",
+      "cue": "you just learned that, please",
+      "prompt": "A cosy desk at night with a laptop playing a blurred documentary, a cup of tea beside it, warm lamp light"
+    },
+    {
       "n": 29,
       "t": "4:27",
       "tool": "flux",
@@ -461,6 +491,12 @@
       "cue": "Do the sum with me"
     },
     {
+      "n": 125,
+      "tool": "flux",
+      "cue": "seven centimetres. Twenty seven plus",
+      "prompt": "Clean 3D diagram on dark teal background: two glowing amber arrows of equal length, one pointing up and one pointing down, a clear gap between their tips, no text"
+    },
+    {
       "n": 35,
       "t": "5:20",
       "tool": "flux",
@@ -476,6 +512,12 @@
         "duration": 17,
         "licence": "Pixabay Content License"
       }
+    },
+    {
+      "n": 126,
+      "tool": "flux",
+      "cue": "everyone thought the difference was",
+      "prompt": "A stack of engineering plans on a desk with a magnifying glass resting on one sheet, dust drifting in lamp light"
     },
     {
       "n": 36,
@@ -522,6 +564,12 @@
       }
     },
     {
+      "n": 127,
+      "tool": "flux",
+      "cue": "wet concrete until it hardens.",
+      "prompt": "Fresh grey concrete being poured from a chute into a wooden formwork box on a bridge site, close-up"
+    },
+    {
       "n": 39,
       "t": "6:07",
       "tool": "flux",
@@ -564,6 +612,12 @@
         "duration": 33,
         "licence": "Pixabay Content License"
       }
+    },
+    {
+      "n": 128,
+      "tool": "flux",
+      "cue": "So how do you fix",
+      "prompt": "An engineer seen from behind standing at the edge of an unfinished concrete bridge deck at dusk, looking toward the far bank"
     },
     {
       "n": 43,
@@ -617,6 +671,12 @@
       }
     },
     {
+      "n": 129,
+      "tool": "flux",
+      "cue": "extra cost to the clients,",
+      "prompt": "Construction workers seen from behind adjusting steel formwork on a bridge deck in cold winter light"
+    },
+    {
       "n": 47,
       "t": "7:32",
       "tool": "flux",
@@ -624,6 +684,12 @@
       "sfx": "gentle music",
       "cue": "And they kept that promise",
       "stock_query": "river bridge winter"
+    },
+    {
+      "n": 130,
+      "tool": "flux",
+      "cue": "on time. Cars rolled across",
+      "prompt": "Cars driving across a new concrete bridge over a green river on a bright winter day, seen from the riverbank"
     },
     {
       "n": 48,
@@ -635,6 +701,12 @@
       "stock_query": "empty hall window light"
     },
     {
+      "n": 131,
+      "tool": "flux",
+      "cue": "side, in the planning. No",
+      "prompt": "An empty conference podium with a microphone in a wood-panelled hall, soft window light, nobody present"
+    },
+    {
       "n": 49,
       "t": "8:04",
       "tool": "flux",
@@ -642,6 +714,12 @@
       "sfx": "river",
       "cue": "So tell me in the comments",
       "stock_query": "bridge underneath"
+    },
+    {
+      "n": 132,
+      "tool": "flux",
+      "cue": "The German road, or the",
+      "prompt": "Clean 3D diagram on dark teal background: a bridge deck end and a road embankment meeting at different heights, one glowing arrow lowering the road, another lowering the bridge, no text"
     },
     {
       "n": 50,
@@ -672,6 +750,12 @@
       "stock_query": "guggenmusik"
     },
     {
+      "n": 133,
+      "tool": "flux",
+      "cue": "year, there was a lot",
+      "prompt": "A carnival crowd in a narrow medieval street at night, confetti in the air and colourful lanterns, seen from behind"
+    },
+    {
       "n": 53,
       "t": "8:53",
       "tool": "flux",
@@ -696,6 +780,12 @@
       "sfx": "crowd",
       "cue": "People also suggested new names",
       "stock_query": "carnival costume"
+    },
+    {
+      "n": 134,
+      "tool": "flux",
+      "cue": "Bridge. In the end, those",
+      "prompt": "A modern concrete road bridge over the Rhine between two old towns at golden hour, wide view"
     },
     {
       "n": 56,
@@ -725,6 +815,12 @@
       }
     },
     {
+      "n": 135,
+      "tool": "flux",
+      "cue": "ground gave the push of",
+      "prompt": "A 1990s spacecraft mission control room at night, rows of glowing computer screens, people seen from behind, no readable text"
+    },
+    {
       "n": 58,
       "t": "9:50",
       "tool": "flux",
@@ -749,6 +845,12 @@
         "duration": 23,
         "licence": "Pixabay Content License"
       }
+    },
+    {
+      "n": 136,
+      "tool": "flux",
+      "cue": "fuel was worked out using",
+      "prompt": "A fuel truck refuelling a 1980s passenger jet on an airport apron at dusk, close on the fuel hose"
     },
     {
       "n": 60,
@@ -793,6 +895,12 @@
       }
     },
     {
+      "n": 137,
+      "tool": "flux",
+      "cue": "height check found the error",
+      "prompt": "A surveyor seen from behind looking through a levelling instrument on a bridge deck, a measuring staff in the distance, morning light"
+    },
+    {
       "n": 64,
       "t": "11:06",
       "tool": "flux",
@@ -810,6 +918,12 @@
       }
     },
     {
+      "n": 138,
+      "tool": "flux",
+      "cue": "This bridge was saved because",
+      "prompt": "A finished concrete bridge over a calm green river at dawn, mist on the water, peaceful"
+    },
+    {
       "n": 65,
       "t": "11:23",
       "tool": "flux",
@@ -825,6 +939,12 @@
         "duration": 18,
         "licence": "Pixabay Content License"
       }
+    },
+    {
+      "n": 139,
+      "tool": "flux",
+      "cue": "put a little on his",
+      "prompt": "A 1970s chemistry lab bench with glass flasks and a small dish of white powder under a lamp"
     }
   ],
   "short": {
