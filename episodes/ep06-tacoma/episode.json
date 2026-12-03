@@ -662,5 +662,148 @@
         "use": 52
       }
     ]
-  }
+  },
+  "extra_shorts": [
+    {
+      "id": "b",
+      "title": "His Dog Was Still in the Car When the Bridge Fell #shorts",
+      "en": "short_b_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 24
+        },
+        {
+          "tool": "flux",
+          "use": 26
+        },
+        {
+          "tool": "flux",
+          "use": 117
+        },
+        {
+          "tool": "flux",
+          "use": 28
+        },
+        {
+          "tool": "flux",
+          "use": 29
+        },
+        {
+          "tool": "flux",
+          "use": 30
+        },
+        {
+          "tool": "flux",
+          "use": 31
+        },
+        {
+          "tool": "flux",
+          "use": 33
+        },
+        {
+          "tool": "flux",
+          "use": 34
+        },
+        {
+          "tool": "flux",
+          "use": 35
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "title": "It Wasn't Resonance. Your Textbook Got This Bridge Wrong #shorts",
+      "en": "short_c_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 6
+        },
+        {
+          "tool": "flux",
+          "use": 38
+        },
+        {
+          "tool": "flux",
+          "use": 116
+        },
+        {
+          "tool": "flux",
+          "use": 112
+        },
+        {
+          "tool": "flux",
+          "use": 105
+        },
+        {
+          "tool": "flux",
+          "use": 39
+        },
+        {
+          "tool": "flux",
+          "use": 40
+        },
+        {
+          "tool": "flux",
+          "use": 108
+        },
+        {
+          "tool": "flux",
+          "use": 41
+        },
+        {
+          "tool": "flux",
+          "use": 107
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "title": "They Saved $3 Million. The Bridge Lasted Four Months #shorts",
+      "en": "short_d_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 9
+        },
+        {
+          "tool": "flux",
+          "use": 11
+        },
+        {
+          "tool": "flux",
+          "use": 12
+        },
+        {
+          "tool": "flux",
+          "use": 13
+        },
+        {
+          "tool": "flux",
+          "use": 15
+        },
+        {
+          "tool": "flux",
+          "use": 109
+        },
+        {
+          "tool": "flux",
+          "use": 107
+        },
+        {
+          "tool": "flux",
+          "use": 45
+        },
+        {
+          "tool": "flux",
+          "use": 43
+        },
+        {
+          "tool": "flux",
+          "use": 49
+        }
+      ]
+    }
+  ]
 }
