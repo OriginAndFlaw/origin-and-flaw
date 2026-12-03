@@ -953,31 +953,48 @@
     "ar": "short_ar.txt",
     "scenes": [
       {
-        "n": "s1",
-        "tool": "flow",
-        "prompt": "Two calm water surfaces side by side at slightly different heights, a tall surveyor's measuring staff rising between them.",
-        "clip": "hook/short.mp4",
-        "use": 5
+        "tool": "flux",
+        "use": 3
       },
       {
         "tool": "flux",
-        "use": 5
+        "use": 24
       },
       {
         "tool": "flux",
-        "use": 20
+        "use": 4
       },
       {
         "tool": "flux",
-        "use": 35
+        "use": 31
+      },
+      {
+        "tool": "flux",
+        "use": 33
+      },
+      {
+        "tool": "flux",
+        "use": 125
+      },
+      {
+        "tool": "flux",
+        "use": 34
+      },
+      {
+        "tool": "flux",
+        "use": 41
+      },
+      {
+        "tool": "flux",
+        "use": 45
+      },
+      {
+        "tool": "flux",
+        "use": 130
       },
       {
         "tool": "flux",
         "use": 50
-      },
-      {
-        "tool": "flux",
-        "use": 65
       }
     ]
   }
