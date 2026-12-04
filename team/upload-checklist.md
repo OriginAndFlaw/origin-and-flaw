@@ -17,7 +17,7 @@ in YouTube Studio (built-in browser, the owner is signed in) right after each po
 5. Pinned comment: one question to the viewer + the next episode's day. No links to outside sites.
 
 ## Shorts, every Short
-6. Related video = its long episode (standing rule, 29 Nov). If the long one is not out yet, set it the night it is.
+6. Related video = its long episode (standing rule, 29 Nov). Also a pinned comment with ONE short question about the Short's story (owner, 4 Dec: every YouTube video, long or Short, carries a question comment). If the long one is not out yet, set it the night it is.
 7. Same language/altered-content check as step 1.
 
 ## Not possible from this PC yet
