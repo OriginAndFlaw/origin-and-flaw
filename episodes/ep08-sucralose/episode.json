@@ -75,6 +75,12 @@
       "cue": "That one misheard word gave"
     },
     {
+      "n": 120,
+      "tool": "flux",
+      "cue": "it already. It is in",
+      "prompt": "Rows of diet drink cans and yogurt pots on a supermarket shelf, labels blurred and unreadable"
+    },
+    {
       "n": 6,
       "t": "0:32",
       "tool": "flux",
@@ -92,12 +98,25 @@
       "chapter": "A lab full of chlorinated sugar"
     },
     {
+      "n": 121,
+      "tool": "flux",
+      "cue": "named Leslie Hough led a",
+      "prompt": "A 1970s chemistry teacher seen from behind at a blackboard covered in hand-drawn ring molecules, chalk dust in the light"
+    },
+    {
       "n": 8,
       "t": "0:59",
       "tool": "flux",
       "prompt": "Macro close-up of white table sugar crystals in a ceramic bowl on a kitchen counter, sparkling in the light, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "soft tone",
-      "cue": "First, a quick picture of"
+      "cue": "First, a quick picture of",
+      "stock_query": "sugar crystals macro"
+    },
+    {
+      "n": 122,
+      "tool": "flux",
+      "cue": "building blocks called molecules. Think",
+      "prompt": "Clean 3D diagram on dark teal background: a ring-shaped sugar molecule made of glowing amber spheres and sticks, slowly turning, no text"
     },
     {
       "n": 9,
@@ -106,6 +125,12 @@
       "prompt": "Clean 3D diagram on dark teal background: close-up of small pairs of red and white balls glowing at the edges of a sugar molecule model, amber glow, no labels, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "soft tone",
       "cue": "Around its edges are little"
+    },
+    {
+      "n": 123,
+      "tool": "flux",
+      "cue": "smallest piece of a chemical",
+      "prompt": "Clean 3D diagram on dark teal background: a single glowing atom with tiny electrons orbiting it, no text"
     },
     {
       "n": 10,
@@ -153,7 +178,8 @@
       "tool": "flux",
       "prompt": "Slow-motion white crystals falling through a beam of golden light against darkness, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "shimmer",
-      "cue": "It was sweet."
+      "cue": "It was sweet.",
+      "stock_query": "sugar falling slow motion"
     },
     {
       "n": 16,
@@ -187,6 +213,12 @@
       "sfx": "page turn",
       "cue": "In nineteen seventy six, Hough",
       "chapter": "Three chlorines, 600 times sweeter"
+    },
+    {
+      "n": 124,
+      "tool": "flux",
+      "cue": "It was about chlorinated sugars,",
+      "prompt": "A 1970s science journal open on a desk showing drawings of ring molecules, text too small to read, warm reading lamp"
     },
     {
       "n": 20,
@@ -234,7 +266,16 @@
       "tool": "flux",
       "prompt": "A glass of fizzy drink with bubbles rising, warm backlight, dark background, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "fizz",
-      "cue": "If you just learned something"
+      "cue": "If you just learned something",
+      "stock_query": "soda bubbles glass",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2021/10/25/93286-639372399_medium.mp4",
+        "page": "https://pixabay.com/videos/id-93286/",
+        "user": "Engin_Akyurt",
+        "id": 93286,
+        "duration": 60,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 26,
@@ -243,7 +284,22 @@
       "prompt": "An empty country road stretching from a distant city toward hills at dawn, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "wind",
       "cue": "But a powder from a",
-      "chapter": "From London to your kitchen"
+      "chapter": "From London to your kitchen",
+      "stock_query": "empty road dawn",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2026/02/10/333828_medium.mp4",
+        "page": "https://pixabay.com/videos/id-333828/",
+        "user": "doktorkleinmusic",
+        "id": 333828,
+        "duration": 12,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 125,
+      "tool": "flux",
+      "cue": "your table took longer than",
+      "prompt": "A long empty supermarket aisle at night with shelves of plain unbranded packets, cool light"
     },
     {
       "n": 27,
@@ -259,7 +315,16 @@
       "tool": "flux",
       "prompt": "A snowy Canadian city street at dusk in 1991, warm shop windows glowing, no signs, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "snow crunch",
-      "cue": "Canada approved sucralose in nineteen"
+      "cue": "Canada approved sucralose in nineteen",
+      "stock_query": "snowy city street night",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2026/01/26/330502_medium.mp4",
+        "page": "https://pixabay.com/videos/id-330502/",
+        "user": "Solarselle77",
+        "id": 330502,
+        "duration": 15,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 29,
@@ -270,12 +335,27 @@
       "cue": "In April nineteen ninety eight,"
     },
     {
+      "n": 126,
+      "tool": "flux",
+      "cue": "in August nineteen ninety nine,",
+      "prompt": "A 1990s office desk with an official letter and a rubber stamp beside a coffee mug, words unreadable"
+    },
+    {
       "n": 30,
       "t": "4:32",
       "tool": "flux",
       "prompt": "A softly lit globe turning on a desk, small amber lights scattered across many countries, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "soft hum",
-      "cue": "Europe followed in the two"
+      "cue": "Europe followed in the two",
+      "stock_query": "globe spinning",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2020/08/30/48597-454825162_medium.mp4",
+        "page": "https://pixabay.com/videos/id-48597/",
+        "user": "ChristianBodhi",
+        "id": 48597,
+        "duration": 30,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 31,
@@ -291,7 +371,8 @@
       "tool": "flux",
       "prompt": "A 1990s factory machine filling and sealing small plain white paper packets on a conveyor, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "machine rhythm",
-      "cue": "To sell it in shops,"
+      "cue": "To sell it in shops,",
+      "stock_query": "packaging machine factory"
     },
     {
       "n": 33,
@@ -300,7 +381,8 @@
       "prompt": "A plain white paper sweetener packet torn open, white grains spilling out in slow motion, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "paper tear",
       "cue": "And the little packet they",
-      "chapter": "The packet that is mostly filler"
+      "chapter": "The packet that is mostly filler",
+      "stock_query": "sugar packet"
     },
     {
       "n": 34,
@@ -311,12 +393,33 @@
       "cue": "Open one of those zero"
     },
     {
+      "n": 127,
+      "tool": "flux",
+      "cue": "About ninety five percent of",
+      "prompt": "Clean 3D diagram on dark teal background: a sweetener packet cut open, almost all of it plain white filler with one tiny glowing amber speck, no text"
+    },
+    {
       "n": 35,
       "t": "5:19",
       "tool": "flux",
       "prompt": "White powder pouring from a paper packet into a cup of black coffee, steam rising, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "pour, stir",
-      "cue": "The sweetener itself is only"
+      "cue": "The sweetener itself is only",
+      "stock_query": "sugar coffee cup pouring",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2016/08/31/4854-180863259_large.mp4",
+        "page": "https://pixabay.com/videos/id-4854/",
+        "user": "klimkin",
+        "id": 4854,
+        "duration": 12,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 128,
+      "tool": "flux",
+      "cue": "amount for one cup of",
+      "prompt": "A single tiny grain of white powder on the tip of a teaspoon above a cup of black coffee, macro"
     },
     {
       "n": 36,
@@ -327,6 +430,12 @@
       "cue": "And zero calories?"
     },
     {
+      "n": 129,
+      "tool": "flux",
+      "cue": "States, if one serving of",
+      "prompt": "A nutrition label on a food box seen very close and out of focus, unreadable numbers, kitchen counter"
+    },
+    {
       "n": 37,
       "t": "5:47",
       "tool": "flux",
@@ -335,12 +444,25 @@
       "cue": "So the packet is not"
     },
     {
+      "n": 130,
+      "tool": "flux",
+      "cue": "the Splenda brand was sold",
+      "prompt": "Two business people seen from behind shaking hands in a glass office lobby at dusk, faces not visible"
+    },
+    {
       "n": 38,
       "t": "6:00",
       "tool": "flux",
       "prompt": "Rows of plain unbranded drink cans moving along a conveyor in a bottling plant, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "conveyor clatter",
-      "cue": "That same year, Diet Pepsi"
+      "cue": "That same year, Diet Pepsi",
+      "stock_query": "cans conveyor factory"
+    },
+    {
+      "n": 131,
+      "tool": "flux",
+      "cue": "another sweetener, and switched to",
+      "prompt": "Rows of plain silver drink cans on a store shelf with one empty gap, soft light, no logos"
     },
     {
       "n": 39,
@@ -348,7 +470,16 @@
       "tool": "flux",
       "prompt": "Two coffee cups on a cafe table at night, empty chairs, warm light, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "cafe murmur",
-      "cue": "Have you ever misheard an"
+      "cue": "Have you ever misheard an",
+      "stock_query": "coffee cafe table night",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2024/02/25/201947-916877801_medium.mp4",
+        "page": "https://pixabay.com/videos/id-201947/",
+        "user": "Visual_Laurence",
+        "id": 201947,
+        "duration": 30,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 40,
@@ -360,12 +491,24 @@
       "chapter": "The flaw: questions still open"
     },
     {
+      "n": 132,
+      "tool": "flux",
+      "cue": "biggest food safety agencies looked",
+      "prompt": "Two modern government laboratory buildings facing each other across a river at dusk, no signs"
+    },
+    {
       "n": 41,
       "t": "6:32",
       "tool": "flux",
       "prompt": "A tall stack of scientific papers on a desk in a modern government laboratory, no readable words, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "paper",
       "cue": "First, what the regulators say."
+    },
+    {
+      "n": 133,
+      "tool": "flux",
+      "cue": "safe as it is used",
+      "prompt": "A scientist seen from behind reading a thick report beside a lab window, morning light, no readable words"
     },
     {
       "n": 42,
@@ -384,6 +527,12 @@
       "cue": "Regulators set a limit called"
     },
     {
+      "n": 134,
+      "tool": "flux",
+      "cue": "day, for a whole life,",
+      "prompt": "An old man and a young child seen from behind at a breakfast table, a teaspoon stirring a cup, soft morning light"
+    },
+    {
       "n": 44,
       "t": "7:09",
       "tool": "flux",
@@ -392,12 +541,33 @@
       "cue": "The FDA's limit for sucralose"
     },
     {
+      "n": 135,
+      "tool": "flux",
+      "cue": "agency, called EFSA, uses fifteen.",
+      "prompt": "Clean 3D diagram on dark teal background: two glowing amber bars of different heights side by side, no text"
+    },
+    {
       "n": 45,
       "t": "7:23",
       "tool": "flux",
       "prompt": "A baking tray going into a home oven glowing orange inside, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "oven hum",
-      "cue": "The next question is heat."
+      "cue": "The next question is heat.",
+      "stock_query": "oven baking",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2015/08/08/66-135732262_large.mp4",
+        "page": "https://pixabay.com/videos/id-66/",
+        "user": "DistillVideos",
+        "id": 66,
+        "duration": 20,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 136,
+      "tool": "flux",
+      "cue": "and twenty degrees Celsius may",
+      "prompt": "An oven thermometer needle rising past a high mark, the oven glowing orange behind it, close-up"
     },
     {
       "n": 46,
@@ -405,7 +575,16 @@
       "tool": "flux",
       "prompt": "A cake rising inside a glowing home oven, seen through the glass door, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "oven hum",
-      "cue": "Its advice is to avoid"
+      "cue": "Its advice is to avoid",
+      "stock_query": "cake rising oven",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2023/03/08/153817-806178213_large.mp4",
+        "page": "https://pixabay.com/videos/id-153817/",
+        "user": "Kmeel_com",
+        "id": 153817,
+        "duration": 8,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 47,
@@ -413,7 +592,22 @@
       "tool": "flux",
       "prompt": "A scientist seen from behind using a pipette in a modern European food laboratory, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "lab hum",
-      "cue": "In February twenty twenty six,"
+      "cue": "In February twenty twenty six,",
+      "stock_query": "pipette laboratory",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2024/01/20/197489-905015030_medium.mp4",
+        "page": "https://pixabay.com/videos/id-197489/",
+        "user": "Roque_dg",
+        "id": 197489,
+        "duration": 28,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 137,
+      "tool": "flux",
+      "cue": "allowed. But it could not",
+      "prompt": "A small pile of white powder under a magnifying glass on a dark slate table, soft spotlight"
     },
     {
       "n": 48,
@@ -421,7 +615,16 @@
       "tool": "flux",
       "prompt": "A frying pan sizzling on a home stove, steam and heat haze, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "sizzle",
-      "cue": "And it said it could"
+      "cue": "And it said it could",
+      "stock_query": "frying pan cooking",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2015/12/03/1495-147827970_medium.mp4",
+        "page": "https://pixabay.com/videos/id-1495/",
+        "user": "XiaosKitchen",
+        "id": 1495,
+        "duration": 14,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 49,
@@ -430,6 +633,12 @@
       "prompt": "Macro close-up of a glass vial of white powder with one tiny dark speck among the grains, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "quiet",
       "cue": "Then there is an impurity."
+    },
+    {
+      "n": 138,
+      "tool": "flux",
+      "cue": "of scientists studied a substance",
+      "prompt": "Scientists seen from behind at a fume hood with glass flasks of clear liquid, blue lab light"
     },
     {
       "n": 50,
@@ -445,7 +654,22 @@
       "tool": "flux",
       "prompt": "Petri dishes with cell cultures under a microscope lamp in a modern lab, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "lab hum",
-      "cue": "In lab dishes, it damaged"
+      "cue": "In lab dishes, it damaged",
+      "stock_query": "petri dish microscope",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2024/01/20/197486-905015022_medium.mp4",
+        "page": "https://pixabay.com/videos/id-197486/",
+        "user": "Roque_dg",
+        "id": 197486,
+        "duration": 18,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 139,
+      "tool": "flux",
+      "cue": "not a study of people,",
+      "prompt": "Rows of petri dishes inside a lab incubator lit from within, a gloved hand closing the door"
     },
     {
       "n": 52,
@@ -454,6 +678,12 @@
       "prompt": "Clean 3D diagram on dark teal background: many tiny glowing rod-shaped bacteria inside a soft curved tunnel, amber glow, no labels, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "soft tone",
       "cue": "And then there is the"
+    },
+    {
+      "n": 140,
+      "tool": "flux",
+      "cue": "called gut bacteria. In twenty",
+      "prompt": "Microscope view of many tiny rod-shaped bacteria glowing faintly green on a dark background"
     },
     {
       "n": 53,
@@ -501,7 +731,16 @@
       "tool": "flux",
       "prompt": "The Earth at night seen from space, city lights spread across the continents, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "low drone",
-      "cue": "And that is the flaw"
+      "cue": "And that is the flaw",
+      "stock_query": "earth night space",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2015/08/07/2-135653517_large.mp4",
+        "page": "https://pixabay.com/videos/id-2/",
+        "user": "NASA-Imagery",
+        "id": 2,
+        "duration": 31,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 59,
@@ -526,7 +765,8 @@
       "tool": "flux",
       "prompt": "Sugar cane fields at sunset with a distant sugar refinery chimney, no signs, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "wind, birds",
-      "cue": "And a sugar company had"
+      "cue": "And a sugar company had",
+      "stock_query": "sugarcane field sunset"
     },
     {
       "n": 62,
@@ -534,7 +774,22 @@
       "tool": "flux",
       "prompt": "A cafe table with a coffee cup and a small dish of plain white paper sweetener packets, evening light, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "cafe murmur",
-      "cue": "So the next time you"
+      "cue": "So the next time you",
+      "stock_query": "coffee cup sugar packets",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2016/05/12/3158-166338872_large.mp4",
+        "page": "https://pixabay.com/videos/id-3158/",
+        "user": "Life-Of-Vids",
+        "id": 3158,
+        "duration": 50,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 141,
+      "tool": "flux",
+      "cue": "people do not. It was",
+      "prompt": "A quiet cafe in the evening, a small dish of plain white sweetener packets beside a cup, warm bokeh light"
     },
     {
       "n": 63,
@@ -553,12 +808,27 @@
       "cue": "Roughly four thousand six hundred"
     },
     {
+      "n": 142,
+      "tool": "flux",
+      "cue": "a huge stone dam. Of",
+      "prompt": "An ancient stone dam wall under construction in a dry Egyptian valley, workers hauling stone blocks seen from far away, dusty light"
+    },
+    {
       "n": 65,
       "t": "11:08",
       "tool": "flux",
       "prompt": "A brown flash flood rushing through a rocky desert valley past ancient stone ruins, dark sky, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
       "sfx": "rushing water",
-      "cue": "And a flood destroyed it"
+      "cue": "And a flood destroyed it",
+      "stock_query": "flash flood river",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2018/02/14/14324-256171779_large.mp4",
+        "page": "https://pixabay.com/videos/id-14324/",
+        "user": "silas267",
+        "id": 14324,
+        "duration": 19,
+        "licence": "Pixabay Content License"
+      }
     }
   ],
   "short": {
