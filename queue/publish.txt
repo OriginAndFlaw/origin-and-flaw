@@ -4,3 +4,4 @@ ep05-antikythera 2026-12-07 d
 ep07-laufenburg 2026-12-08
 ep07-laufenburg 2026-12-09 b
 ep07-laufenburg 2026-12-10 d
+ep07-laufenburg 2026-12-11 e
