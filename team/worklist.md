@@ -14,8 +14,17 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 ## Queue status (update every run)
 - Scheduled to 10 Dec 22:30 (evening) and 10 Dec 05:00 (morning). Keep at least 5 days ahead.
 
+## Flow note (4 Dec 2026)
+- Flow changed: the aspect ratio is a menu now. flow-mcp/src/flow.ts has the fix (pickAspect), built into dist, but
+  the server on port 8787 is Claude's own process and runs the OLD code until the Claude app restarts (never kill it).
+  Until then use a second server with the new code: in C:/Users/HP/flow-mcp run, in the background,
+  `FLOW_MCP_PORT=8799 FLOW_MCP_HOME=C:/Users/HP/.flow-mcp-8799 node dist/studio.js` (token in that folder), and send
+  image jobs with /api/generate {"project", "scenes":[{"prompt","type":"image","aspect_ratio":"16:9"}]}.
+  Agent mode is broken; generate makes them one by one (~30 s each).
+
 ## Items
-- [ ] EP08 Sucralose stills: 74 Flow images queued 4 Dec (jobs 698da2b0, 230378cd, folders
+- [ ] EP08 Sucralose stills: 74 Flow images re-queued 4 Dec on the 8799 server (the first two batches failed on the
+      aspect menu), folders
       flow-mcp-out/OriginAndFlaw-EP08-stills-0/-1, scene numbers in team/state/ep08_ns0.json and ep08_ns1.json = the order of
       scenes without stock and without images in episodes/ep08-sucralose/episode.json). Check EVERY image on a numbered
       contact sheet (wrong tiles from the account: ID cards, certificates, personal photos -> delete at once, redo).
