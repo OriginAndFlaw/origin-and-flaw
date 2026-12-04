@@ -9,6 +9,7 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
   C:/Users/HP/flow-mcp if the window is closed). Then re-send the EP08 stills (scratch json ep08_g0/ep08_g1 or rebuild
   from team/state/ep08_ns0/ns1 + episode.json prompts) on the 8799 server.
 - 4 Dec ~19:00 (worker run): Flow still SIGNED OUT (status on 8787: signedIn false). EP08 and EP09 stills both wait.
+- 4 Dec ~19:30 (worker run): still SIGNED OUT. Nothing more can move on EP08/EP09 until the owner signs in.
 
 ## Owner's standing words (4 Dec 2026, before leaving)
 - Keep making new videos without stopping.
@@ -19,7 +20,7 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - Perfection: every still, every render, every Short is checked on a contact sheet before it is scheduled.
 
 ## Queue status (update every run)
-- Scheduled to 10 Dec 22:30 (evening) and 10 Dec 05:00 (morning) (checked 4 Dec evening: 6 days ahead). Keep at least 5 days ahead.
+- Scheduled to 10 Dec 22:30 (evening) and 10 Dec 05:00 (morning) (checked 4 Dec night: 6 days ahead). Keep at least 5 days ahead.
 
 ## Flow note (4 Dec 2026)
 - Flow changed: the aspect ratio is a menu now. flow-mcp/src/flow.ts has the fix (pickAspect), built into dist, but
@@ -34,9 +35,9 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
       episodes/ep09-sadd-el-kafara/episode.json). Folder flow-mcp-out/OriginAndFlaw-EP09-stills. Contact-sheet every one.
       Copy good ones to episodes/ep09-sadd-el-kafara/images/NN.jpeg. DO NOT re-run team/state/ep09_scenes_builder.py:
       it overwrites episode.json and drops the 12 Pixabay picks (10,11,12,23,24,48,50,51,65,77,81,101).
-- [ ] EP09 before render: auditor seat (team/auditor.md) on the four EP09 reports + script; English and Spanish voice
-      (oaf/tts, pitch + heard checks), pron_check (Günther Garbrecht, Schweinfurth, Sadd el Kafara, Helwan, wadi),
-      then render, Gemini review, picture reviewer, evaluator. Short scenes in episode.json are placeholders: hand-pick.
+- [ ] EP09 before render: [x] auditor PASS (team/reports/ep09-audit.md); [x] English + Spanish voice recorded and
+      committed (episodes/ep09-sadd-el-kafara/voice/, en 11.8 min 93.6 Hz, es 13.3 min 88.9 Hz); [x] pron_check clean.
+      Left: render (after the stills), Gemini review, picture reviewer, evaluator. Short scenes in episode.json are placeholders: hand-pick.
 - [ ] EP08 Sucralose stills: 74 Flow images re-queued 4 Dec on the 8799 server (the first two batches failed on the
       aspect menu), folders
       flow-mcp-out/OriginAndFlaw-EP08-stills-0/-1, scene numbers in team/state/ep08_ns0.json and ep08_ns1.json = the order of
@@ -57,6 +58,12 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - [ ] Growth: Reddit drafts for the owner (memory reddit-coach), honest only. No bots, no fake engagement.
 
 ## Log
+- 4 Dec (worker run, night): Flow still signed out. EP09 audit PASS (Hydria page opened: 300 kg blocks, 100,000 m3
+  by Schweinfurth, never completed = no silt, stone from the wadi banks, all dimensions match). Gemini voices made on
+  the PC with OAF_SAVE_VOICE=1 (render uses them as pre-recorded takes): EN 708 s, ES 798 s; several chunks re-read
+  for pitch drift. pron_check flagged only "Kafara" (heard "sad alcafarra" once at 7:26: close to the Arabic, kept);
+  Garbrecht, Schweinfurth, Helwan, Günther fine. A 590 s foreground limit kills a take: run it in the background.
+  Queues checked: both to 10 Dec (6 days ahead).
 - 4 Dec (worker run, evening): Flow signed out, so EP09 written instead. Topic Sadd el-Kafara (not Walkie-Talkie):
   EP08's recorded ending already teases this dam. Seats done: research, fact-check (10-12 years = Garbrecht's estimate
   of TOTAL build time, not years worked; 23 kg block weight, "no dams for 800 years", "second oldest" CUT),
