@@ -3,6 +3,14 @@
 The worker task `origin-flaw-worker` (every 3 hours) takes the FIRST unchecked item, does as much as one run allows,
 ticks what is finished, adds what it learned, commits. Never skip a quality step to go faster.
 
+## Owner's standing words (4 Dec 2026, before leaving)
+- Keep making new videos without stopping.
+- Pick stories almost nobody has covered (scout seat: check YouTube for existing videos on the topic first).
+- No "typical AI style": no generic AI-looking faces or glossy stock look, no robotic script phrases
+  ("In a world where...", "Let's dive in", "fascinating", "delve"), no repeated sentence rhythms. Real, specific,
+  human narration; pictures that match the exact words.
+- Perfection: every still, every render, every Short is checked on a contact sheet before it is scheduled.
+
 ## Queue status (update every run)
 - Scheduled to 10 Dec 22:30 (evening) and 10 Dec 05:00 (morning). Keep at least 5 days ahead.
 
