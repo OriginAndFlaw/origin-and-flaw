@@ -13,3 +13,4 @@ ep05-antikythera 2026-12-02
 ep01-hyatt-regency 2026-12-03 d
 ep01-hyatt-regency 2026-12-03 c
 ep04-teflon 2026-12-04 b
+ep06-tacoma 2026-12-04 
