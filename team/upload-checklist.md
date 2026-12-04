@@ -50,3 +50,9 @@ in YouTube Studio (built-in browser, the owner is signed in) right after each po
   TAGS ARRIVED from Make (235/500): the 1 Dec mapping fix works. Related video + language set on Shorts
   qTMyQ-MhGbA (Gimli b), 2xnupRHhG14 (Roman d), LkiNfQ0-otM (EP05 main), NvZosTgOD5s (Hyatt d). New Shorts still
   arrive with language "Select" and Related "None": the nightly check must keep doing both.
+- 4 Dec (check at 12:00 Qatar, before tonight's 22:30 EP06 Tacoma): new Shorts since 3 Dec: Ii3_Ae6NdV8 "Why Every
+  Engineer Studies This One Nut" (Hyatt extra, posted 4 Dec 00:23 Qatar - the 22:30 run started 2 h late on GitHub's
+  schedule) and jRzC0PDHsuo "How a Fishing Line Put Teflon in Your Kitchen" (Teflon b, 06:36 Qatar, 1.5 h late).
+  Instagram has 10 posts (3 new, all reached). Studio steps NOT done: the built-in browser is signed OUT of Google
+  and Instagram again. Still to do: language + Related video on Ii3_Ae6NdV8 and jRzC0PDHsuo, and everything for
+  tonight's EP06 long video and its Short.
