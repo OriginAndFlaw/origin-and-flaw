@@ -3,3 +3,4 @@ ep04-teflon 2026-12-06 c
 ep06-tacoma 2026-12-07 b
 ep06-tacoma 2026-12-08 c
 ep06-tacoma 2026-12-09 d
+ep07-laufenburg 2026-12-10 c

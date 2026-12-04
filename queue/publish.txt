@@ -3,3 +3,5 @@ ep05-antikythera 2026-12-05 c
 ep04-teflon 2026-12-06 d
 ep05-antikythera 2026-12-07 d
 ep07-laufenburg 2026-12-08
+ep07-laufenburg 2026-12-09 b
+ep07-laufenburg 2026-12-10 d
