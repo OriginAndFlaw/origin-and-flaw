@@ -8,6 +8,7 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
   jobs failed with "Not signed in". The owner signs in to Flow in that Chrome window (npm run login in
   C:/Users/HP/flow-mcp if the window is closed). Then re-send the EP08 stills (scratch json ep08_g0/ep08_g1 or rebuild
   from team/state/ep08_ns0/ns1 + episode.json prompts) on the 8799 server.
+- 4 Dec ~19:00 (worker run): Flow still SIGNED OUT (status on 8787: signedIn false). EP08 and EP09 stills both wait.
 
 ## Owner's standing words (4 Dec 2026, before leaving)
 - Keep making new videos without stopping.
@@ -18,7 +19,7 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - Perfection: every still, every render, every Short is checked on a contact sheet before it is scheduled.
 
 ## Queue status (update every run)
-- Scheduled to 10 Dec 22:30 (evening) and 10 Dec 05:00 (morning). Keep at least 5 days ahead.
+- Scheduled to 10 Dec 22:30 (evening) and 10 Dec 05:00 (morning) (checked 4 Dec evening: 6 days ahead). Keep at least 5 days ahead.
 
 ## Flow note (4 Dec 2026)
 - Flow changed: the aspect ratio is a menu now. flow-mcp/src/flow.ts has the fix (pickAspect), built into dist, but
@@ -29,6 +30,13 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
   Agent mode is broken; generate makes them one by one (~30 s each).
 
 ## Items
+- [ ] EP09 Sadd el-Kafara stills: 90 Flow images (scene numbers in team/state/ep09_ns.json, prompts in
+      episodes/ep09-sadd-el-kafara/episode.json). Folder flow-mcp-out/OriginAndFlaw-EP09-stills. Contact-sheet every one.
+      Copy good ones to episodes/ep09-sadd-el-kafara/images/NN.jpeg. DO NOT re-run team/state/ep09_scenes_builder.py:
+      it overwrites episode.json and drops the 12 Pixabay picks (10,11,12,23,24,48,50,51,65,77,81,101).
+- [ ] EP09 before render: auditor seat (team/auditor.md) on the four EP09 reports + script; English and Spanish voice
+      (oaf/tts, pitch + heard checks), pron_check (Günther Garbrecht, Schweinfurth, Sadd el Kafara, Helwan, wadi),
+      then render, Gemini review, picture reviewer, evaluator. Short scenes in episode.json are placeholders: hand-pick.
 - [ ] EP08 Sucralose stills: 74 Flow images re-queued 4 Dec on the 8799 server (the first two batches failed on the
       aspect menu), folders
       flow-mcp-out/OriginAndFlaw-EP08-stills-0/-1, scene numbers in team/state/ep08_ns0.json and ep08_ns1.json = the order of
@@ -41,9 +49,18 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - [ ] Schedule EP08 long for the next free evening after 10 Dec in queue/publish.txt.
 - [ ] EP08 extra Shorts b/c/d (pattern: EP06/EP07 extra_shorts, ~90-110 words, facts only from the script,
       10 hand-picked scenes each, last line as above). Render "extra", contact-sheet, schedule morning/evening slots.
-- [ ] WHILE FLOW IS BLOCKED: write EP09 (team seats: scout -> researcher -> fact-checker -> psychologist -> script ->
+- [x] WHILE FLOW IS BLOCKED: write EP09 (done 4 Dec, see log below) (team seats: scout -> researcher -> fact-checker -> psychologist -> script ->
       plain language -> Spanish), stock picks on Pixabay; stills wait for Flow.
 - [ ] EP09 onward: run the team (team/TEAM.md) - scout, researcher, fact-checker, psychologist, script, plain
       language, Spanish - then stills (Pixabay first via tools/stock.py, Flow for the rest), cue_check limit 30,
       render, review, schedule. One new long episode a week minimum.
 - [ ] Growth: Reddit drafts for the owner (memory reddit-coach), honest only. No bots, no fake engagement.
+
+## Log
+- 4 Dec (worker run, evening): Flow signed out, so EP09 written instead. Topic Sadd el-Kafara (not Walkie-Talkie):
+  EP08's recorded ending already teases this dam. Seats done: research, fact-check (10-12 years = Garbrecht's estimate
+  of TOTAL build time, not years worked; 23 kg block weight, "no dams for 800 years", "second oldest" CUT),
+  psychology, script (commander, 1,736 words; removed an unsourced "nobody had done before"), plain language,
+  Spanish, Arabic Short. 102 scenes, cue_check 30 -> 0 problems. Pixabay: 30 searched, 12 picked after checking the
+  sheets (rejected: Teotihuacan shown for "pyramid", Monument Valley for "Egypt road", non-Cairo traffic). EP09 teaser
+  points to the Walkie-Talkie building (EP10). Arabic Short last line written fresh (EP08's short_ar.txt is empty).

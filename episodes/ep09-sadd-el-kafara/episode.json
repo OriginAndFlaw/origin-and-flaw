@@ -1,0 +1,940 @@
+{
+  "id": "ep09-sadd-el-kafara",
+  "title": "Why the Oldest Large Dam Failed (It Wasn't the Design)",
+  "alt_titles": [
+    "The World's Oldest Large Dam Never Got Finished",
+    "4,600 Years Ago, a Flood Beat the Oldest Large Dam"
+  ],
+  "description": "About 4,600 years ago, near Helwan in Egypt, builders started a stone dam 113 m long, 14 m high and 98 m thick at the base: Sadd el-Kafara, the oldest large dam whose remains survive. A flash flood broke through its unfinished middle. In the 1980s the engineer Günther Garbrecht surveyed the ruins and found that a finished dam could have passed the flood. The flaw was timing, not design.\n\nSources: G. Garbrecht, 'Wadi Garawi dam', Encyclopedia of the Archaeology of Ancient Egypt (Routledge 1999); Hydria Project; ASDSO (US dam failures).",
+  "tags": [
+    "sadd el kafara",
+    "oldest dam",
+    "oldest large dam",
+    "ancient egypt",
+    "ancient egyptian dam",
+    "wadi garawi",
+    "dam failure",
+    "flash flood",
+    "spillway",
+    "overtopping",
+    "ancient engineering",
+    "engineering history",
+    "old kingdom",
+    "helwan",
+    "origin and flaw"
+  ],
+  "thumbnail": {
+    "scene": 61,
+    "words": "HALF-BUILT. GONE."
+  },
+  "hook_seconds": 20,
+  "intro_chapter": "Half-built, then gone",
+  "scripts": {
+    "en": "script_en.txt",
+    "es": "script_es.txt"
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "tool": "flux",
+      "prompt": "Wide view of a dry rocky desert valley in Egypt at dawn, low stone walls of an ancient half-built dam across it, tiny figures of workers carrying baskets, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "About four thousand six hundred years",
+      "t": "0:00"
+    },
+    {
+      "n": 2,
+      "tool": "flux",
+      "prompt": "Ancient Egyptian workers in plain linen kilts hauling limestone blocks on wooden sledges across sand, dust in the air, seen from behind, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "It was a huge job.",
+      "t": "0:07"
+    },
+    {
+      "n": 3,
+      "tool": "flux",
+      "prompt": "A brown flash flood bursting through the open middle of an unfinished ancient stone dam in a desert valley, spray and rocks, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "It was never finished. A",
+      "t": "0:14"
+    },
+    {
+      "n": 4,
+      "tool": "flux",
+      "prompt": "A 1980s European engineer in a sun hat holding a measuring staff against the ruined stepped limestone wall of an ancient dam in a desert valley, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Thousands of years later, an engineer",
+      "t": "0:18"
+    },
+    {
+      "n": 5,
+      "tool": "flux",
+      "prompt": "Close-up of old engineering survey drawings of a dam cross-section and a pencil on a field table, desert light, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "The design was fine. So",
+      "t": "0:25"
+    },
+    {
+      "n": 6,
+      "tool": "flux",
+      "prompt": "Aerial view of the ruins of an ancient dam in a desert wadi, two surviving stone ends with a wide gap between them, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "This is the story of",
+      "chapter": "The oldest large dam",
+      "t": "0:28"
+    },
+    {
+      "n": 7,
+      "tool": "flux",
+      "prompt": "Low angle of a weathered stepped limestone wall of an ancient ruin rising from desert sand, harsh sunlight, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Of all the large dams",
+      "t": "0:36"
+    },
+    {
+      "n": 8,
+      "tool": "flux",
+      "prompt": "Busy Cairo street traffic in the afternoon haze, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "To find it, you leave",
+      "stock_query": "cairo traffic",
+      "t": "0:42"
+    },
+    {
+      "n": 9,
+      "tool": "flux",
+      "prompt": "A two-lane road leaving a dusty Egyptian town into flat open desert, low hills ahead, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Near the town of Helwan,",
+      "stock_query": "egypt desert road",
+      "t": "0:46"
+    },
+    {
+      "n": 10,
+      "tool": "flux",
+      "prompt": "A dry desert valley floor of sand and scattered stones between low rocky cliffs, no water, midday, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "People there call this kind",
+      "stock_query": "desert canyon dry",
+      "t": "0:51",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2020/04/11/35737-412873764_medium.mp4",
+        "page": "https://pixabay.com/videos/id-35737/",
+        "user": "Tyutyunov",
+        "id": 35737,
+        "duration": 43,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 11,
+      "tool": "flux",
+      "prompt": "Dark storm clouds and rain over bare desert hills, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "But sometimes, after a rare",
+      "stock_query": "desert storm clouds",
+      "t": "1:01",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2025/10/29/312794_medium.mp4",
+        "page": "https://pixabay.com/videos/id-312794/",
+        "user": "doktorkleinmusic",
+        "id": 312794,
+        "duration": 20,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 12,
+      "tool": "flux",
+      "prompt": "Brown muddy flash flood water rushing fast down a rocky desert channel carrying stones, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "It can arrive in minutes,",
+      "stock_query": "flash flood",
+      "t": "1:09",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2018/02/14/14324-256171779_large.mp4",
+        "page": "https://pixabay.com/videos/id-14324/",
+        "user": "silas267",
+        "id": 14324,
+        "duration": 19,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 13,
+      "tool": "flux",
+      "prompt": "The same kind of desert valley floor after a flood, wet mud drying in cracks, sunshine, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Then, a few hours later,",
+      "stock_query": "dry cracked mud",
+      "t": "1:13"
+    },
+    {
+      "n": 14,
+      "tool": "flux",
+      "prompt": "A narrow point in a rocky desert valley where two limestone cliffs come close together, about a hundred metres apart, seen from above, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "About eleven kilometres from Helwan,",
+      "t": "1:17"
+    },
+    {
+      "n": 15,
+      "tool": "flux",
+      "prompt": "Silhouettes of ancient Egyptian labourers at dusk on a desert ridge, faces not visible, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Who were they? We do",
+      "chapter": "Who built it, and why",
+      "t": "1:26"
+    },
+    {
+      "n": 16,
+      "tool": "flux",
+      "prompt": "Archaeologists kneeling and brushing sand at a dig site in the Egyptian desert, trowels and buckets, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Near the dam, archaeologists found",
+      "t": "1:32"
+    },
+    {
+      "n": 17,
+      "tool": "flux",
+      "prompt": "Close-up of broken ancient pottery sherds and small pieces of charcoal laid out on a cloth with a scale bar, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "It held broken pottery, and",
+      "t": "1:36"
+    },
+    {
+      "n": 18,
+      "tool": "flux",
+      "prompt": "A scientist in a laboratory placing a tiny charcoal sample into a glass vial with tweezers, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Lab tests on those pieces",
+      "stock_query": "laboratory scientist sample",
+      "t": "1:40"
+    },
+    {
+      "n": 19,
+      "tool": "flux",
+      "prompt": "The Step Pyramid of Djoser at Saqqara in warm late light, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Historians call this time the",
+      "stock_query": "saqqara pyramid",
+      "t": "1:48"
+    },
+    {
+      "n": 20,
+      "tool": "flux",
+      "prompt": "Many footprints of bare feet in desert sand leading toward a pile of stones, no people, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "And how many workers were",
+      "t": "1:57"
+    },
+    {
+      "n": 21,
+      "tool": "flux",
+      "prompt": "An empty desert work site at sunset with abandoned wooden sledges and ropes, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "So we will not give",
+      "t": "2:03"
+    },
+    {
+      "n": 22,
+      "tool": "flux",
+      "prompt": "Side view of a complete ancient Egyptian earth and stone dam across a desert valley, stepped limestone face, scale shown by small figures, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Now look at the size",
+      "chapter": "A wall like a sandwich",
+      "t": "2:06"
+    },
+    {
+      "n": 23,
+      "tool": "flux",
+      "prompt": "Aerial view of a football pitch from above, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "That is longer than a",
+      "stock_query": "football field aerial",
+      "t": "2:13",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2024/04/17/208387_medium.mp4",
+        "page": "https://pixabay.com/videos/id-208387/",
+        "user": "ThomaLutfpv",
+        "id": 208387,
+        "duration": 25,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 24,
+      "tool": "flux",
+      "prompt": "A four storey stone apartment building seen from street level, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "It was fourteen metres high.",
+      "stock_query": "apartment building facade",
+      "t": "2:15",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2023/07/03/169885-841954089_medium.mp4",
+        "page": "https://pixabay.com/videos/id-169885/",
+        "user": "u_kpydxldj9a",
+        "id": 169885,
+        "duration": 8,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 25,
+      "tool": "flux",
+      "prompt": "Cross-section illustration style photo of a very wide low trapezoid earth dam, much wider at the base than it is tall, desert valley, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "And at the bottom, it",
+      "t": "2:21"
+    },
+    {
+      "n": 26,
+      "tool": "flux",
+      "prompt": "A tiny figure of a man standing on top of the very wide crest of an ancient stone dam, emphasising its great thickness, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Ninety eight metres thick, for",
+      "t": "2:25"
+    },
+    {
+      "n": 27,
+      "tool": "flux",
+      "prompt": "Ancient dam wall in a desert valley with the distant green strip of the Nile valley on the horizon, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "So what was it for?",
+      "t": "2:32"
+    },
+    {
+      "n": 28,
+      "tool": "flux",
+      "prompt": "Mud brick houses of an ancient village beside palm trees near the Nile, morning, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "It would catch floods in",
+      "t": "2:40"
+    },
+    {
+      "n": 29,
+      "tool": "flux",
+      "prompt": "An ancient stone quarry in Egypt, stepped cut faces in pale rock, chisel marks, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Others have suggested it stored",
+      "stock_query": "stone quarry",
+      "t": "2:47"
+    },
+    {
+      "n": 30,
+      "tool": "flux",
+      "prompt": "A desert map with a dam marked far from distant quarries, old paper, compass and ruler, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "He disagreed. He said the",
+      "t": "2:55"
+    },
+    {
+      "n": 31,
+      "tool": "flux",
+      "prompt": "Modern researchers with a drone and GPS pole in a desert valley, backs to the camera, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Right now, a team from",
+      "t": "2:59"
+    },
+    {
+      "n": 32,
+      "tool": "flux",
+      "prompt": "Three layers of a sandwich on a wooden board seen from the side, plain kitchen light, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Here is how it was",
+      "stock_query": "sandwich",
+      "t": "3:08"
+    },
+    {
+      "n": 33,
+      "tool": "flux",
+      "prompt": "Workers packing grey silty sand and gravel into a long trench with wooden rammers, ancient Egypt, dust, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "In the middle was the",
+      "t": "3:13"
+    },
+    {
+      "n": 34,
+      "tool": "flux",
+      "prompt": "Close-up of silty sand mixed with gravel in a worker's hands, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "The builders made it from",
+      "stock_query": "sand gravel close up",
+      "t": "3:19"
+    },
+    {
+      "n": 35,
+      "tool": "flux",
+      "prompt": "Water standing still on top of tightly packed wet earth, not soaking in, close-up, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Packed tight, a core like",
+      "t": "3:28"
+    },
+    {
+      "n": 36,
+      "tool": "flux",
+      "prompt": "Ancient Egyptian workers tipping baskets of broken rock onto a growing loose rock pile, dust clouds, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "On both sides of the",
+      "t": "3:32"
+    },
+    {
+      "n": 37,
+      "tool": "flux",
+      "prompt": "Close-up of a loose pile of broken limestone rocks with dark empty gaps between them, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "No mortar was used to",
+      "stock_query": "rubble rocks",
+      "t": "3:39"
+    },
+    {
+      "n": 38,
+      "tool": "flux",
+      "prompt": "Workers placing a large cut limestone block onto a stepped wall with wooden levers, ancient Egypt, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "And on the outside, they",
+      "t": "3:45"
+    },
+    {
+      "n": 39,
+      "tool": "flux",
+      "prompt": "A single rough-cut rectangular limestone block resting on sand next to a wooden measuring rod, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Each block was about eighty",
+      "stock_query": "limestone block",
+      "t": "3:50"
+    },
+    {
+      "n": 40,
+      "tool": "flux",
+      "prompt": "Four men straining to lever one heavy limestone block with wooden poles, sweat, sunlight, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Each one weighed roughly three",
+      "t": "3:55"
+    },
+    {
+      "n": 41,
+      "tool": "flux",
+      "prompt": "A long stepped limestone wall like a giant staircase, neat 30 cm steps, ancient dam face, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "The blocks were set in",
+      "t": "3:58"
+    },
+    {
+      "n": 42,
+      "tool": "flux",
+      "prompt": "Neat stepped stone face of an ancient dam, then behind it a messy heap of loose rocks, split view from above, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "From the outside, it looked",
+      "t": "4:04"
+    },
+    {
+      "n": 43,
+      "tool": "flux",
+      "prompt": "Huge heaps of broken rock and rubble on a desert construction site, small workers for scale, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "One estimate says the builders",
+      "t": "4:13"
+    },
+    {
+      "n": 44,
+      "tool": "flux",
+      "prompt": "A one metre wooden box frame standing on sand, empty, simple, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "A cubic metre is a",
+      "t": "4:19"
+    },
+    {
+      "n": 45,
+      "tool": "flux",
+      "prompt": "Rocky valley walls with fresh pale quarry scars right beside an unfinished dam, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "And they did not carry",
+      "t": "4:25"
+    },
+    {
+      "n": 46,
+      "tool": "flux",
+      "prompt": "A calm lake held behind an ancient stone dam in a desert valley, imagined, still water reflecting cliffs, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "If the dam had been",
+      "chapter": "The missing spillway",
+      "t": "4:32"
+    },
+    {
+      "n": 47,
+      "tool": "flux",
+      "prompt": "The imagined reservoir filled to the brim behind the ancient stone dam, water almost touching the top, desert cliffs around, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "six hundred and twenty thousand",
+      "t": "4:41"
+    },
+    {
+      "n": 48,
+      "tool": "flux",
+      "prompt": "Aerial view of an Olympic swimming pool with lane ropes, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "That is enough to fill",
+      "stock_query": "olympic swimming pool aerial",
+      "t": "4:44",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2021/06/17/78059-564490562_medium.mp4",
+        "page": "https://pixabay.com/videos/id-78059/",
+        "user": "xat-ch",
+        "id": 78059,
+        "duration": 23,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 49,
+      "tool": "flux",
+      "prompt": "The crest of an ancient dam ruin with no gap or channel, just solid stone ends, desert, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "But one thing has never",
+      "t": "4:48"
+    },
+    {
+      "n": 50,
+      "tool": "flux",
+      "prompt": "A modern concrete dam spillway with water pouring down it, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "A spillway is a safe",
+      "stock_query": "dam spillway",
+      "t": "4:57",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2021/09/27/89833-616463631_medium.mp4",
+        "page": "https://pixabay.com/videos/id-89833/",
+        "user": "Amirirani",
+        "id": 89833,
+        "duration": 32,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 51,
+      "tool": "flux",
+      "prompt": "Water overflowing a modern dam's spillway into the river below, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "When a lake behind a",
+      "stock_query": "dam water overflow",
+      "t": "5:01",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2023/07/21/172575-847860504_large.mp4",
+        "page": "https://pixabay.com/videos/id-172575/",
+        "user": "AHAHase",
+        "id": 172575,
+        "duration": 12,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 52,
+      "tool": "flux",
+      "prompt": "An old textbook page with a dam drawing, open on a desk, soft light, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Modern dams have them. Many",
+      "t": "5:10"
+    },
+    {
+      "n": 53,
+      "tool": "flux",
+      "prompt": "Close-up of the ruined dam's broken centre, scattered stones in the sand, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Keep that idea in mind",
+      "t": "5:19"
+    },
+    {
+      "n": 54,
+      "tool": "flux",
+      "prompt": "Bird's-eye view of an ancient half-built dam with two walls growing from both valley sides toward the middle, workers like ants, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Picture the work site. Year",
+      "chapter": "The flood",
+      "t": "5:23"
+    },
+    {
+      "n": 55,
+      "tool": "flux",
+      "prompt": "A dry channel in the middle of a desert valley running straight through the gap of an unfinished stone dam, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "But a dam across a",
+      "t": "5:31"
+    },
+    {
+      "n": 56,
+      "tool": "flux",
+      "prompt": "A modern river diversion tunnel entrance at a dam construction site with water flowing in, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Today, builders solve this before",
+      "stock_query": "river diversion tunnel",
+      "t": "5:40"
+    },
+    {
+      "n": 57,
+      "tool": "flux",
+      "prompt": "Construction cranes and machines closing the gap of a modern dam, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "This is called diversion, because",
+      "stock_query": "dam construction",
+      "t": "5:49"
+    },
+    {
+      "n": 58,
+      "tool": "flux",
+      "prompt": "Dark storm clouds gathering over the hills above an unfinished ancient dam, workers looking up, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "At Sadd el Kafara, no",
+      "t": "5:58"
+    },
+    {
+      "n": 59,
+      "tool": "flux",
+      "prompt": "Ruins of the ancient dam in late light, long shadows, silent, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "We do not know the",
+      "t": "6:04"
+    },
+    {
+      "n": 60,
+      "tool": "flux",
+      "prompt": "Two tall finished ends of an ancient stone dam on each side of a valley, the middle still low and open, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "The two ends of the",
+      "t": "6:12"
+    },
+    {
+      "n": 61,
+      "tool": "flux",
+      "prompt": "The low unfinished middle of an ancient dam: exposed grey earth core with no stone facing, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Part of the rock fill",
+      "t": "6:20"
+    },
+    {
+      "n": 62,
+      "tool": "flux",
+      "prompt": "A brown flash flood wave rushing down a desert valley toward an unfinished stone dam, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "A flash flood came down",
+      "t": "6:26"
+    },
+    {
+      "n": 63,
+      "tool": "flux",
+      "prompt": "Flood water pouring over the low middle of an unfinished ancient dam, white water, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Then it found the low",
+      "t": "6:32"
+    },
+    {
+      "n": 64,
+      "tool": "flux",
+      "prompt": "Still water resting calmly against packed earth, close-up, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Remember the core, the packed",
+      "t": "6:37"
+    },
+    {
+      "n": 65,
+      "tool": "flux",
+      "prompt": "Fast water running over sand and gravel and carrying it away, close-up, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "It is very bad against",
+      "stock_query": "water erosion sand",
+      "t": "6:43",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2025/03/02/261872_medium.mp4",
+        "page": "https://pixabay.com/videos/id-261872/",
+        "user": "BlenderTimer",
+        "id": 261872,
+        "duration": 12,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 66,
+      "tool": "flux",
+      "prompt": "The earth core of an ancient dam washing out under a torrent, mud and gravel flying, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "With no finished stone skin",
+      "t": "6:51"
+    },
+    {
+      "n": 67,
+      "tool": "flux",
+      "prompt": "Loose rocks tumbling into the brown flood water, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "The loose rock around it",
+      "t": "6:57"
+    },
+    {
+      "n": 68,
+      "tool": "flux",
+      "prompt": "After the flood, a wide breach in the middle of the ancient dam, wet rocks, mud, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "And the centre of the",
+      "t": "7:00"
+    },
+    {
+      "n": 69,
+      "tool": "flux",
+      "prompt": "A cut trench through old lake-bottom mud showing many thin layers of silt, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "How do we know it",
+      "stock_query": "sediment layers",
+      "t": "7:03"
+    },
+    {
+      "n": 70,
+      "tool": "flux",
+      "prompt": "A dry sandy valley floor behind the ruined dam with no layers of mud, archaeologist pointing, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Behind Sadd el Kafara, no",
+      "t": "7:14"
+    },
+    {
+      "n": 71,
+      "tool": "flux",
+      "prompt": "The ruined dam abandoned under a blazing sun, no people, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "As far as we know,",
+      "t": "7:22"
+    },
+    {
+      "n": 72,
+      "tool": "flux",
+      "prompt": "Time passing over desert ruins: sand blowing across the broken dam, night sky, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "For more than four thousand",
+      "chapter": "The man who did the maths",
+      "t": "7:25"
+    },
+    {
+      "n": 73,
+      "tool": "flux",
+      "prompt": "A 19th century European explorer with a beard and notebook on a camel in an Egyptian desert valley, sepia mood, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Then, in eighteen eighty five,",
+      "t": "7:29"
+    },
+    {
+      "n": 74,
+      "tool": "flux",
+      "prompt": "A 1980s survey team with a theodolite on a tripod beside ancient stone ruins in the desert, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "More studies followed. But the",
+      "t": "7:36"
+    },
+    {
+      "n": 75,
+      "tool": "flux",
+      "prompt": "Old German engineering books and slide rule on a wooden desk, 1980s office, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "One of them was Günther",
+      "t": "7:45"
+    },
+    {
+      "n": 76,
+      "tool": "flux",
+      "prompt": "An engineer's notebook with hand-drawn sketch of a complete dam and flood arrows, pencil, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Garbrecht asked a different question.",
+      "t": "7:52"
+    },
+    {
+      "n": 77,
+      "tool": "flux",
+      "prompt": "Water flowing gently down a long stone staircase in steps, foaming at each step, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Remember the stepped stone face,",
+      "stock_query": "water stairs cascade",
+      "t": "8:02",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2020/09/06/49233-459223268_large.mp4",
+        "page": "https://pixabay.com/videos/id-49233/",
+        "user": "RoyBuri",
+        "id": 49233,
+        "duration": 58,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 78,
+      "tool": "flux",
+      "prompt": "A flood pouring over the stepped face of a complete ancient dam, water slowed into foam on every step, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "A finished dam could let",
+      "t": "8:08"
+    },
+    {
+      "n": 79,
+      "tool": "flux",
+      "prompt": "Water spreading around the end of a dam across flat desert terraces, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "More water could flow around",
+      "t": "8:15"
+    },
+    {
+      "n": 80,
+      "tool": "flux",
+      "prompt": "Hand-written calculations on graph paper with a pencil and an old calculator, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Together, he found, a finished",
+      "t": "8:21"
+    },
+    {
+      "n": 81,
+      "tool": "flux",
+      "prompt": "A huge volume of rushing river water, powerful, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "That is about three hundred",
+      "stock_query": "river rapids",
+      "t": "8:28",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2019/11/04/28707-371213524_medium.mp4",
+        "page": "https://pixabay.com/videos/id-28707/",
+        "user": "NorthBoundDrones",
+        "id": 28707,
+        "duration": 6,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 82,
+      "tool": "flux",
+      "prompt": "Typewritten engineering report page with a stamp, on a desk, close-up, unreadable text, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "His conclusion was simple. It",
+      "t": "8:32"
+    },
+    {
+      "n": 83,
+      "tool": "flux",
+      "prompt": "A massive thick ancient wall, close-up of its huge stones, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "In plain words, they had",
+      "t": "8:40"
+    },
+    {
+      "n": 84,
+      "tool": "flux",
+      "prompt": "The ancient dam ruins with the sun breaking through clouds, wide, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "So the famous flaw, the",
+      "chapter": "Not wrong, just early",
+      "t": "8:45"
+    },
+    {
+      "n": 85,
+      "tool": "flux",
+      "prompt": "A flash flood in a desert valley under a sudden storm, nature's force, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "It was caused by a",
+      "t": "8:55"
+    },
+    {
+      "n": 86,
+      "tool": "flux",
+      "prompt": "An unfinished ancient dam under a calm sky moments before a storm, workers at work, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "The builders were not wrong.",
+      "t": "9:00"
+    },
+    {
+      "n": 87,
+      "tool": "flux",
+      "prompt": "Stepped limestone blocks of the dam ruin in golden evening light, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "If you like stories where",
+      "t": "9:07"
+    },
+    {
+      "n": 88,
+      "tool": "flux",
+      "prompt": "A modern dam under construction with a half-built wall, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "So the real lesson of",
+      "stock_query": "dam construction site",
+      "t": "9:14"
+    },
+    {
+      "n": 89,
+      "tool": "flux",
+      "prompt": "Water squeezing through a single narrow gap in a wall, powerful jet, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Half a wall can be",
+      "t": "9:23"
+    },
+    {
+      "n": 90,
+      "tool": "flux",
+      "prompt": "Water overtopping a modern earth dam, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "That lesson never went away.",
+      "stock_query": "dam overflow",
+      "t": "9:33"
+    },
+    {
+      "n": 91,
+      "tool": "flux",
+      "prompt": "An old damaged earth dam with a breach and a drained reservoir, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "In the United States, about",
+      "stock_query": "dam breach",
+      "t": "9:43"
+    },
+    {
+      "n": 92,
+      "tool": "flux",
+      "prompt": "A river diverted through a concrete channel around a construction site, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "And today, leading the river",
+      "stock_query": "river channel construction",
+      "t": "9:48"
+    },
+    {
+      "n": 93,
+      "tool": "flux",
+      "prompt": "Flash flood water running through a desert village street, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "The danger in the valley",
+      "stock_query": "flash flood village",
+      "t": "9:56"
+    },
+    {
+      "n": 94,
+      "tool": "flux",
+      "prompt": "Storm clouds over a desert valley today, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "The floods this dam was",
+      "t": "10:06"
+    },
+    {
+      "n": 95,
+      "tool": "flux",
+      "prompt": "The surviving north end of the ancient dam with many rows of stepped limestone still in place, today, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Today, the ruins still stand",
+      "t": "10:10"
+    },
+    {
+      "n": 96,
+      "tool": "flux",
+      "prompt": "Wide view of the 50 metre gap between the two surviving ends of the ancient dam, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Between the two ends is",
+      "t": "10:20"
+    },
+    {
+      "n": 97,
+      "tool": "flux",
+      "prompt": "View from inside the breach of the ancient dam looking up at the broken walls on each side, sunset, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Stand in that gap, and",
+      "t": "10:28"
+    },
+    {
+      "n": 98,
+      "tool": "flux",
+      "prompt": "An ancient Egyptian overseer looking at a desert valley and storm clouds, back to camera, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Here is my question for",
+      "t": "10:36"
+    },
+    {
+      "n": 99,
+      "tool": "flux",
+      "prompt": "Workers digging a long channel in the desert beside an unfinished dam, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Dig a channel to send",
+      "t": "10:43"
+    },
+    {
+      "n": 100,
+      "tool": "flux",
+      "prompt": "The ruined ancient dam at dusk, wide and quiet, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Tell me in the comments.",
+      "t": "10:53"
+    },
+    {
+      "n": 101,
+      "tool": "flux",
+      "prompt": "A modern glass skyscraper with a curved concave face in London, sun glare, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "Next time, we leave the",
+      "stock_query": "london skyscraper glass",
+      "t": "10:55",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2024/09/13/231166_medium.mp4",
+        "page": "https://pixabay.com/videos/id-231166/",
+        "user": "TungArt7",
+        "id": 231166,
+        "duration": 15,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 102,
+      "tool": "flux",
+      "prompt": "Close-up of a melted plastic car wing mirror on a sunny street, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
+      "cue": "And part of a parked",
+      "t": "11:05"
+    }
+  ],
+  "short": {
+    "title": "The Oldest Large Dam Was Never Finished #shorts",
+    "en": "short_en.txt",
+    "ar": "short_ar.txt",
+    "scenes": [
+      {
+        "tool": "flux",
+        "use": 1
+      },
+      {
+        "tool": "flux",
+        "use": 14
+      },
+      {
+        "tool": "flux",
+        "use": 22
+      },
+      {
+        "tool": "flux",
+        "use": 33
+      },
+      {
+        "tool": "flux",
+        "use": 38
+      },
+      {
+        "tool": "flux",
+        "use": 41
+      },
+      {
+        "tool": "flux",
+        "use": 53
+      },
+      {
+        "tool": "flux",
+        "use": 61
+      },
+      {
+        "tool": "flux",
+        "use": 63
+      },
+      {
+        "tool": "flux",
+        "use": 67
+      },
+      {
+        "tool": "flux",
+        "use": 78
+      },
+      {
+        "tool": "flux",
+        "use": 92
+      }
+    ]
+  }
+}
