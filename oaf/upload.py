@@ -47,6 +47,24 @@ def ig_caption(ep: dict, title: str) -> str:
             f"Made with AI visuals and narration.\n\n{' '.join(tagset[:5])}")[:2100]
 
 
+SUB_LINK = "https://www.youtube.com/@OriginAndFlaw?sub_confirmation=1"
+
+
+def fb_caption(ep: dict, title: str) -> str:
+    """Facebook Reel caption: links are clickable there, so it invites the viewer to the full film on YouTube and says
+    what they get (owner, 4 Dec: every Facebook reel carries the YouTube invitation and its benefit)."""
+    clean = re.sub(r"\s*#\w+", "", title).strip()
+    topic = ep.get("ig_topic") or IG_TOPIC.get(ep.get("id", ""), "")
+    ig = ig_caption(ep, title)
+    tags = ig.rsplit("\n\n", 1)[-1]
+    return (f"{clean}\n\n"
+            f"This was the short version. The full documentary on {topic or 'this story'} is free on YouTube: "
+            f"the whole story, the evidence and the flaw nobody talks about, explained in about ten minutes.\n"
+            f"Watch and subscribe: {SUB_LINK}\n\n"
+            "One invention, one hidden flaw, every week. Subscribe so you never miss the next one.\n\n"
+            f"Made with AI visuals and narration.\n\n{tags}")[:2100]
+
+
 def yt_client():
     from google.oauth2.credentials import Credentials
     from googleapiclient.discovery import build
@@ -153,7 +171,7 @@ def main() -> None:
             if c["kind"] == "short" and ig:  # the same Short as an Instagram Reel (@originandflaw); never fatal
                 cap = ig_caption(ep, c["title"])
                 try:
-                    ri = requests.post(ig, json={**payload, "caption": cap[:2100]}, timeout=60)
+                    ri = requests.post(ig, json={**payload, "caption": cap[:2100], "fb_caption": fb_caption(ep, c["title"])}, timeout=60)
                     log(f"Instagram webhook answered {ri.status_code}")
                 except requests.RequestException as e:
                     log(f"Instagram webhook failed (YouTube upload is unaffected): {e}")
