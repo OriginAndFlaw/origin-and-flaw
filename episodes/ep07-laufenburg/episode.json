@@ -997,5 +997,148 @@
         "use": 50
       }
     ]
-  }
+  },
+  "extra_shorts": [
+    {
+      "id": "b",
+      "title": "Switzerland Measures Every Mountain From One Rock #shorts",
+      "en": "short_b_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 4
+        },
+        {
+          "tool": "flux",
+          "use": 122
+        },
+        {
+          "tool": "flux",
+          "use": 62
+        },
+        {
+          "tool": "flux",
+          "use": 17
+        },
+        {
+          "tool": "flux",
+          "use": 123
+        },
+        {
+          "tool": "flux",
+          "use": 56
+        },
+        {
+          "tool": "flux",
+          "use": 24
+        },
+        {
+          "tool": "flux",
+          "use": 132
+        },
+        {
+          "tool": "flux",
+          "use": 3
+        },
+        {
+          "tool": "flux",
+          "use": 50
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "title": "A Town Threw a Carnival for Its 54 cm Bridge Mistake #shorts",
+      "en": "short_c_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 134
+        },
+        {
+          "tool": "flux",
+          "use": 125
+        },
+        {
+          "tool": "flux",
+          "use": 34
+        },
+        {
+          "tool": "flux",
+          "use": 51
+        },
+        {
+          "tool": "flux",
+          "use": 52
+        },
+        {
+          "tool": "flux",
+          "use": 133
+        },
+        {
+          "tool": "flux",
+          "use": 53
+        },
+        {
+          "tool": "flux",
+          "use": 54
+        },
+        {
+          "tool": "flux",
+          "use": 55
+        },
+        {
+          "tool": "flux",
+          "use": 130
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "title": "One Wrong Unit Lost a Spacecraft #shorts",
+      "en": "short_d_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 58
+        },
+        {
+          "tool": "flux",
+          "use": 135
+        },
+        {
+          "tool": "flux",
+          "use": 61
+        },
+        {
+          "tool": "flux",
+          "use": 60
+        },
+        {
+          "tool": "flux",
+          "use": 136
+        },
+        {
+          "tool": "flux",
+          "use": 24
+        },
+        {
+          "tool": "flux",
+          "use": 132
+        },
+        {
+          "tool": "flux",
+          "use": 56
+        },
+        {
+          "tool": "flux",
+          "use": 62
+        },
+        {
+          "tool": "flux",
+          "use": 50
+        }
+      ]
+    }
+  ]
 }

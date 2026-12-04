@@ -1,0 +1,6 @@
+One wrong unit can cost you a spacecraft.
+In nineteen ninety nine, NASA lost the Mars Climate Orbiter. Software on the ground gave a number in an American unit, pound force seconds, where the spacecraft expected metric.
+In nineteen eighty three, an Air Canada jet ran out of fuel in the air. Its fuel was worked out in pounds instead of kilograms.
+And on the Rhine, two countries measured height from two different seas.
+The same kind of mistake. Very different endings.
+The full story is on YouTube. Search Origin and Flaw.
