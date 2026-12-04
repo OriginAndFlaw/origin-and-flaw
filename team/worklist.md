@@ -3,6 +3,12 @@
 The worker task `origin-flaw-worker` (every 3 hours) takes the FIRST unchecked item, does as much as one run allows,
 ticks what is finished, adds what it learned, commits. Never skip a quality step to go faster.
 
+## Needs the owner
+- 4 Dec ~16:00: the Flow Chrome window (CDP 9333) is SIGNED OUT of Google (flow.google.com/about). All 74 EP08 still
+  jobs failed with "Not signed in". The owner signs in to Flow in that Chrome window (npm run login in
+  C:/Users/HP/flow-mcp if the window is closed). Then re-send the EP08 stills (scratch json ep08_g0/ep08_g1 or rebuild
+  from team/state/ep08_ns0/ns1 + episode.json prompts) on the 8799 server.
+
 ## Owner's standing words (4 Dec 2026, before leaving)
 - Keep making new videos without stopping.
 - Pick stories almost nobody has covered (scout seat: check YouTube for existing videos on the topic first).
@@ -35,6 +41,8 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - [ ] Schedule EP08 long for the next free evening after 10 Dec in queue/publish.txt.
 - [ ] EP08 extra Shorts b/c/d (pattern: EP06/EP07 extra_shorts, ~90-110 words, facts only from the script,
       10 hand-picked scenes each, last line as above). Render "extra", contact-sheet, schedule morning/evening slots.
+- [ ] WHILE FLOW IS BLOCKED: write EP09 (team seats: scout -> researcher -> fact-checker -> psychologist -> script ->
+      plain language -> Spanish), stock picks on Pixabay; stills wait for Flow.
 - [ ] EP09 onward: run the team (team/TEAM.md) - scout, researcher, fact-checker, psychologist, script, plain
       language, Spanish - then stills (Pixabay first via tools/stock.py, Flow for the rest), cue_check limit 30,
       render, review, schedule. One new long episode a week minimum.
