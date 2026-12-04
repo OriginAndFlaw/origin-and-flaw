@@ -1139,6 +1139,100 @@
           "use": 50
         }
       ]
+    },
+    {
+      "id": "e",
+      "title": "A Jester Gave the Mayor a Ladder 54 cm Too Short #shorts",
+      "en": "short_e_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 53
+        },
+        {
+          "tool": "flux",
+          "use": 54
+        },
+        {
+          "tool": "flux",
+          "use": 52
+        },
+        {
+          "tool": "flux",
+          "use": 133
+        },
+        {
+          "tool": "flux",
+          "use": 4
+        },
+        {
+          "tool": "flux",
+          "use": 33
+        },
+        {
+          "tool": "flux",
+          "use": 125
+        },
+        {
+          "tool": "flux",
+          "use": 45
+        },
+        {
+          "tool": "flux",
+          "use": 130
+        },
+        {
+          "tool": "flux",
+          "use": 51
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "title": "Two Countries, Two Sea Levels, 27 cm Apart #shorts",
+      "en": "short_f_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 26
+        },
+        {
+          "tool": "flux",
+          "use": 27
+        },
+        {
+          "tool": "flux",
+          "use": 16
+        },
+        {
+          "tool": "flux",
+          "use": 18
+        },
+        {
+          "tool": "flux",
+          "use": 15
+        },
+        {
+          "tool": "flux",
+          "use": 21
+        },
+        {
+          "tool": "flux",
+          "use": 24
+        },
+        {
+          "tool": "flux",
+          "use": 25
+        },
+        {
+          "tool": "flux",
+          "use": 64
+        },
+        {
+          "tool": "flux",
+          "use": 138
+        }
+      ]
     }
   ]
 }
