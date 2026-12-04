@@ -10,6 +10,7 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
   from team/state/ep08_ns0/ns1 + episode.json prompts) on the 8799 server.
 - 4 Dec ~19:00 (worker run): Flow still SIGNED OUT (status on 8787: signedIn false). EP08 and EP09 stills both wait.
 - 4 Dec ~19:30 (worker run): still SIGNED OUT. Nothing more can move on EP08/EP09 until the owner signs in.
+- 4 Dec ~21:30 (worker run): still SIGNED OUT (8787 status signedIn false).
 
 ## Owner's standing words (4 Dec 2026, before leaving)
 - Keep making new videos without stopping.
@@ -20,7 +21,7 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - Perfection: every still, every render, every Short is checked on a contact sheet before it is scheduled.
 
 ## Queue status (update every run)
-- Scheduled to 10 Dec 22:30 (evening) and 10 Dec 05:00 (morning) (checked 4 Dec night: 6 days ahead). Keep at least 5 days ahead.
+- Scheduled to 10 Dec 22:30 (evening) and 10 Dec 05:00 (morning) (checked 4 Dec 21:30: 6 days ahead). Keep at least 5 days ahead.
 
 ## Flow note (4 Dec 2026)
 - Flow changed: the aspect ratio is a menu now. flow-mcp/src/flow.ts has the fix (pickAspect), built into dist, but
@@ -55,9 +56,17 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - [ ] EP09 onward: run the team (team/TEAM.md) - scout, researcher, fact-checker, psychologist, script, plain
       language, Spanish - then stills (Pixabay first via tools/stock.py, Flow for the rest), cue_check limit 30,
       render, review, schedule. One new long episode a week minimum.
+- [ ] EP10 Walkie-Talkie (20 Fenchurch St; EP09 teaser points here): [x] research (team/reports/ep10-research.md);
+      [x] fact-check (team/reports/ep10-factcheck.md, see its "Must not say"). Next: psychologist, script, plain
+      language, Spanish, auditor, scenes + Pixabay, voices.
 - [ ] Growth: Reddit drafts for the owner (memory reddit-coach), honest only. No bots, no fake engagement.
 
 ## Log
+- 4 Dec (worker run, 21:30): Flow still signed out, so EP10 started. Research + independent fact-check done.
+  Must not say: "29 Aug 2013" (only "a Thursday, late Aug 2013"), 91.8/117/110 C for London (110 C was a Vdara
+  scale model), "every year for X weeks" (2-3 weeks was the 2013 forecast), that Vinoly admitted cutting louvres,
+  an exact fix cost (only "expected under GBP 10m"), cars plural (one car + one van), that it nearly killed anyone.
+  Queues: both to 10 Dec.
 - 4 Dec (worker run, night): Flow still signed out. EP09 audit PASS (Hydria page opened: 300 kg blocks, 100,000 m3
   by Schweinfurth, never completed = no silt, stone from the wadi banks, all dimensions match). Gemini voices made on
   the PC with OAF_SAVE_VOICE=1 (render uses them as pre-recorded takes): EN 708 s, ES 798 s; several chunks re-read
