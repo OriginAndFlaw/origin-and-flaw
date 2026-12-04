@@ -56,3 +56,12 @@ in YouTube Studio (built-in browser, the owner is signed in) right after each po
   Instagram has 10 posts (3 new, all reached). Studio steps NOT done: the built-in browser is signed OUT of Google
   and Instagram again. Still to do: language + Related video on Ii3_Ae6NdV8 and jRzC0PDHsuo, and everything for
   tonight's EP06 long video and its Short.
+- 4 Dec (nightly check, 22:50-23:10 Qatar): EP06 Tacoma long osT_hmi-9Ag (10:30) + its Short BFBGXvOHNDA (0:27)
+  posted 22:31 Qatar, both public. Long: video + title language English set (both were "Select"), AI label Yes
+  (already), added to "Engineering Disasters Explained", English CC from release long_en.srt (239 cues, script
+  spelling, first line "In the summer of nineteen forty") published, end screen subscribe + best-for-viewer (last 20 s).
+  Tags arrived (259/500). Short BFBGXvOHNDA: language English, Related video = osT_hmi-9Ag. Ii3_Ae6NdV8 and
+  jRzC0PDHsuo were already done (English, Related = their long episodes). NOT done: pinned question comments on
+  osT_hmi-9Ag and BFBGXvOHNDA - the watch page's comment section never loads while the Browser pane is hidden
+  (scheduled run, no window). Instagram 13 posts (Tacoma reel reached; no comments, no DMs); Facebook page Tacoma
+  reel posted 22:31, no viewer comments. Analytics: 19 subscribers, 28.3 watch hours in the last 28 days.
