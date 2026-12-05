@@ -124,3 +124,12 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
   Spanish, Arabic Short. 102 scenes, cue_check 30 -> 0 problems. Pixabay: 30 searched, 12 picked after checking the
   sheets (rejected: Teotihuacan shown for "pyramid", Monument Valley for "Egypt road", non-Cairo traffic). EP09 teaser
   points to the Walkie-Talkie building (EP10). Arabic Short last line written fresh (EP08's short_ar.txt is empty).
+
+## Dubs in 4 languages (owner OK, 5 Dec 2026)
+- config dubs = es, hi, pt, ar (Chirp Charon in every language). Translation: tools/translate_scripts.py now uses free
+  Gemini (billing-free key) first; the plain Google translator turned spoken years ("twenty sixteen") into ages.
+- EP08: script_hi/pt/ar made with Gemini 5 Dec. NEXT (after 11:00 Qatar, when the free Gemini limit resets):
+  1. python -X utf8 tools/translation_check.py ep08-sucralose hi pt ar es  -> fix the lines it lists.
+  2. The older Spanish scripts (EP05-EP07, plain translator) likely have the same year mistakes: check before use.
+  3. Render the tracks locally: OAF_SAVE_VOICE=1 python -m oaf.render --episode ep08-sucralose --only arabic,dubs
+  4. Test adding one track in YouTube Studio (Languages -> Add audio) on a still-scheduled video first.

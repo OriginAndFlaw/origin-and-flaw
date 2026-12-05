@@ -41,6 +41,8 @@ voice:
     en: en-US-Chirp3-HD-Charon
     ar: ar-XA-Chirp3-HD-Charon
     es: es-US-Chirp3-HD-Charon
+    hi: hi-IN-Chirp3-HD-Charon
+    pt: pt-BR-Chirp3-HD-Charon
     speaking_rate: 0.94
   trim_silence: true   # shorten long pauses
   trim_tool: ffmpeg    # ffmpeg (tested) | auto-editor (squeezed speech in tests)
@@ -85,7 +87,7 @@ research:
 
 # Extra audio tracks for YouTube's multi-language audio (uploaded in Studio): audio_track_<lang>.m4a.
 # Scripts: script_<lang>.txt in the episode folder (tools/translate_scripts.py makes them; Arabic by hand).
-dubs: [es]          # English + Spanish (owner, 26 Nov): the best second language for reach and CPM
+dubs: [es, hi, pt, ar]   # owner 5 Dec 2026: Spanish, Hindi, Portuguese, Arabic audio tracks (Chirp, same Charon narrator)
 
 quality:
   min_long_seconds: 480   # owner's rule: every long video over 8 minutes (render stops if shorter)
