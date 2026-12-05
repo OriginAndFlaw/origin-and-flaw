@@ -15,8 +15,8 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - Perfection: every still, every render, every Short is checked on a contact sheet before it is scheduled.
 
 ## Queue status (update every run)
-- Scheduled to 12 Dec 22:30 (evening, EP08 long) and 11 Dec 05:00 (morning) (checked 5 Dec 13:30). Next: EP08 extra
-  Shorts b/c/d for the mornings from 12 Dec and evenings from 13 Dec. Keep at least 5 days ahead.
+- Scheduled to 13 Dec 22:30 (evening) and 13 Dec 05:00 (morning) (checked 5 Dec 15:50). Next: EP09 long for the
+  next free evening after its render + reviews, and its Shorts. Keep at least 5 days ahead.
 
 ## Flow note (4 Dec 2026)
 - Flow changed: the aspect ratio is a menu now. flow-mcp/src/flow.ts has the fix (pickAspect), built into dist, but
@@ -27,13 +27,13 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
   Agent mode is broken; generate makes them one by one (~30 s each).
 
 ## Items
-- [ ] EP09 Sadd el-Kafara stills: 90 Flow images (scene numbers in team/state/ep09_ns.json, prompts in
+- [x] EP09 Sadd el-Kafara stills (done 5 Dec 15:50: 90/90 checked on contact sheets, in images/): 90 Flow images (scene numbers in team/state/ep09_ns.json, prompts in
       episodes/ep09-sadd-el-kafara/episode.json). Folder flow-mcp-out/OriginAndFlaw-EP09-stills. Contact-sheet every one.
       Copy good ones to episodes/ep09-sadd-el-kafara/images/NN.jpeg. DO NOT re-run team/state/ep09_scenes_builder.py:
       it overwrites episode.json and drops the 12 Pixabay picks (10,11,12,23,24,48,50,51,65,77,81,101).
 - [ ] EP09 before render: [x] auditor PASS (team/reports/ep09-audit.md); [x] English + Spanish voice recorded and
       committed (episodes/ep09-sadd-el-kafara/voice/, en 11.8 min 93.6 Hz, es 13.3 min 88.9 Hz); [x] pron_check clean.
-      Left: render (after the stills), Gemini review, picture reviewer, evaluator. Short scenes in episode.json are placeholders: hand-pick.
+      Left: render (started 5 Dec 15:50), Gemini review, picture reviewer, evaluator. Short scenes hand-picked 5 Dec (1,2,41,26,62,49,66,74,78,68,95): check after render.
 - [x] EP08 Sucralose stills (done 5 Dec: 74/74 in images/, checked; 5 were the owner's iPhone HEIC uploads -> deleted,
       flow-mcp now rejects HEIC results): 74 Flow images re-queued 4 Dec on the 8799 server (the first two batches failed on the
       aspect menu), folders
@@ -45,7 +45,7 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
       the long video every 8 s, hand-pick ~10 matching pictures for the main Short (episode.json short.scenes) and
       re-render the Short; Short must end "The full story is on YouTube. Search Origin and Flaw."
 - [x] Schedule EP08 long for the next free evening after 10 Dec in queue/publish.txt (12 Dec 22:30, with its main Short).
-- [ ] EP08 extra Shorts b/c/d (pattern: EP06/EP07 extra_shorts, ~90-110 words, facts only from the script,
+- [x] EP08 extra Shorts b/c/d (done 5 Dec: rendered, sheets clean, queued: morning 12 Dec b, evening 13 Dec c, morning 13 Dec d) (pattern: EP06/EP07 extra_shorts, ~90-110 words, facts only from the script,
       10 hand-picked scenes each, last line as above). Render "extra", contact-sheet, schedule morning/evening slots.
 - [x] WHILE FLOW IS BLOCKED: write EP09 (done 4 Dec, see log below) (team seats: scout -> researcher -> fact-checker -> psychologist -> script ->
       plain language -> Spanish), stock picks on Pixabay; stills wait for Flow.
@@ -65,6 +65,11 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - [ ] Growth: Reddit drafts for the owner (memory reddit-coach), honest only. No bots, no fake engagement.
 
 ## Log
+- 5 Dec (worker run, 15:30): EP09 stills: 88 of 90 had come in; all on numbered contact sheets, no wrong tiles (no ID
+  cards or personal photos). Redone: 4 (from behind), 21 and 61 (download had failed); 22 redone by mistake (I misread
+  the ns map: stills-0 scene-18 = scene 21, not 22) - the new 22 is also good. 90/90 in images/. Short scenes hand-picked
+  in word order. EP09 render started (long,arabic,dubs,short,thumb). EP08 extra Shorts b (test/taste), c (5 vs 15 mg/kg),
+  d (Diet Pepsi + approval road) written from the script only, rendered (35-36 s), 1-per-3 s sheets clean, queued.
 - 5 Dec (worker run, 12:30): Flow signed in. EP08 render (all parts) succeeded: qa all OK (9.82 min, -14.6 LUFS,
   es track matches); long contact sheet every 8 s clean, no wrong tiles. Main Short had placeholder scenes (world map
   for 12 s, EP09's flood picture under "a young researcher") and ended "The full story is in the video": re-picked 11
