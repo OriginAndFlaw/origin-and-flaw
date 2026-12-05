@@ -4,7 +4,10 @@ The worker task `origin-flaw-worker` (every 3 hours) takes the FIRST unchecked i
 ticks what is finished, adds what it learned, commits. Never skip a quality step to go faster.
 
 ## Needs the owner
-- (none) Flow signed in again 5 Dec.
+- (5 Dec 18:40) The Gemini review cannot run: the key in ~/.flow-mcp/gemini-key-oaf belongs to the PAID project
+  (Gemini API was switched off there on 5 Dec, Google answers 403 SERVICE_DISABLED). Please make a new AI Studio key in
+  the FREE project "OAF Gemini Free" (oaf-gemini-free, billing off) and save it in ~/.flow-mcp/gemini-key-oaf yourself.
+  Do NOT switch the API back on in the paid project. Until then EP09 waits (queue is full to 13 Dec anyway).
 
 ## Owner's standing words (4 Dec 2026, before leaving)
 - Keep making new videos without stopping.
@@ -33,7 +36,9 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
       it overwrites episode.json and drops the 12 Pixabay picks (10,11,12,23,24,48,50,51,65,77,81,101).
 - [ ] EP09 before render: [x] auditor PASS (team/reports/ep09-audit.md); [x] English + Spanish voice recorded and
       committed (episodes/ep09-sadd-el-kafara/voice/, en 11.8 min 93.6 Hz, es 13.3 min 88.9 Hz); [x] pron_check clean.
-      Left: render (started 5 Dec 15:50), Gemini review, picture reviewer, evaluator. Short scenes hand-picked 5 Dec (1,2,41,26,62,49,66,74,78,68,95): check after render.
+      [x] render (5 Dec: qa all OK, 11.8 min, -15.0 LUFS, es 708 s = video); [x] picture reviewer (long sheet every 8 s
+      and Short every 3 s: no wrong tiles, pictures match words; nit: 2:33 "four storey building" shows ~7 floors).
+      Left: Gemini review (BLOCKED, see Needs the owner), evaluator, then schedule 14 Dec evening.
 - [x] EP08 Sucralose stills (done 5 Dec: 74/74 in images/, checked; 5 were the owner's iPhone HEIC uploads -> deleted,
       flow-mcp now rejects HEIC results): 74 Flow images re-queued 4 Dec on the 8799 server (the first two batches failed on the
       aspect menu), folders
