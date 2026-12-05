@@ -15,8 +15,8 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - Perfection: every still, every render, every Short is checked on a contact sheet before it is scheduled.
 
 ## Queue status (update every run)
-- Scheduled to 11 Dec 22:30 (evening) and 11 Dec 05:00 (morning) (checked 5 Dec 09:30: 6 days ahead). After 11 Dec
-  nothing is ready until EP08/EP09 are rendered, and that needs Flow stills: the owner's sign-in is now urgent. Keep at least 5 days ahead.
+- Scheduled to 12 Dec 22:30 (evening, EP08 long) and 11 Dec 05:00 (morning) (checked 5 Dec 13:30). Next: EP08 extra
+  Shorts b/c/d for the mornings from 12 Dec and evenings from 13 Dec. Keep at least 5 days ahead.
 
 ## Flow note (4 Dec 2026)
 - Flow changed: the aspect ratio is a menu now. flow-mcp/src/flow.ts has the fix (pickAspect), built into dist, but
@@ -41,10 +41,10 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
       scenes without stock and without images in episodes/ep08-sucralose/episode.json). Check EVERY image on a numbered
       contact sheet (wrong tiles from the account: ID cards, certificates, personal photos -> delete at once, redo).
       Copy good ones to episodes/ep08-sucralose/images/NN.jpeg. Hook scenes 1-4 have no clips: stills are fine.
-- [ ] EP08 render: queue/next.txt "ep08-sucralose no long,arabic,dubs,short,thumb <ts>". Check qa.txt, contact sheet of
+- [x] EP08 render (done 5 Dec: qa all OK, 9.8 min, long sheet every 8 s clean, Short re-picked twice and checked): queue/next.txt "ep08-sucralose no long,arabic,dubs,short,thumb <ts>". Check qa.txt, contact sheet of
       the long video every 8 s, hand-pick ~10 matching pictures for the main Short (episode.json short.scenes) and
       re-render the Short; Short must end "The full story is on YouTube. Search Origin and Flaw."
-- [ ] Schedule EP08 long for the next free evening after 10 Dec in queue/publish.txt.
+- [x] Schedule EP08 long for the next free evening after 10 Dec in queue/publish.txt (12 Dec 22:30, with its main Short).
 - [ ] EP08 extra Shorts b/c/d (pattern: EP06/EP07 extra_shorts, ~90-110 words, facts only from the script,
       10 hand-picked scenes each, last line as above). Render "extra", contact-sheet, schedule morning/evening slots.
 - [x] WHILE FLOW IS BLOCKED: write EP09 (done 4 Dec, see log below) (team seats: scout -> researcher -> fact-checker -> psychologist -> script ->
@@ -65,6 +65,16 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - [ ] Growth: Reddit drafts for the owner (memory reddit-coach), honest only. No bots, no fake engagement.
 
 ## Log
+- 5 Dec (worker run, 12:30): Flow signed in. EP08 render (all parts) succeeded: qa all OK (9.82 min, -14.6 LUFS,
+  es track matches); long contact sheet every 8 s clean, no wrong tiles. Main Short had placeholder scenes (world map
+  for 12 s, EP09's flood picture under "a young researcher") and ended "The full story is in the video": re-picked 11
+  scenes and set the YouTube closing line. build_short gives every scene the same length, so the order was matched to
+  word positions (~10 words a slot): 33,34,129,37,36,127,128,21,22,14,6; re-rendered and checked (39 s). EP08 long
+  scheduled 12 Dec. EP09: 90 stills queued on the 8799 server (two jobs of 45, folders EP09-stills-0/-1, scene numbers
+  in team/state/ep09_ns0.json / ep09_ns1.json); slow (~4 min each), 13 done and checked by 13:30: all fine except
+  stills-0 scene-04 (= scene 4: a man's face straight on, against the from-behind rule) -> redo it.
+  The 8799 server's token is in a session scratchpad (fmhome), not ~/.flow-mcp-8799: find it with
+  `find /c/Users/HP/AppData/Local/Temp -name token -path '*fmhome*'`.
 - 5 Dec (worker run, 09:30): Flow still signed out. EP10: Imperial spot-check PASS from the right page (188733 was
   the wrong one; 190748 = 2 Apr 2019 release): 15x, rooftops, clouds, Rein quote, 22 Nov 2018 all confirmed; "on
   many days" -> "for much of the day" (EN+ES, the study modelled one day). 94 scenes written (real people only from
