@@ -70,6 +70,11 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - [ ] Growth: Reddit drafts for the owner (memory reddit-coach), honest only. No bots, no fake engagement.
 
 ## Log
+- 5 Dec (worker run, 18:30): EP09 render checked (qa all OK; long sheet every 8 s + Short every 3 s clean). Gemini
+  review blocked (key's project has the API off -> Needs the owner). Flow: the two standalone servers (8787 old code from
+  4 Dec, 8799 with a lost token) stopped; ONE standalone `node dist/studio.js` on 8787 with the 5 Dec build now. EP10: 83
+  stills queued (folders OriginAndFlaw-EP10-stills-0/-1, maps team/state/ep10_ns0.json / ep10_ns1.json), ~2 min each.
+  First 16 (scenes 1-18) contact-sheeted: all match, no wrong tiles; copied to images/. Next run: check and copy the rest.
 - 5 Dec (worker run, 15:30): EP09 stills: 88 of 90 had come in; all on numbered contact sheets, no wrong tiles (no ID
   cards or personal photos). Redone: 4 (from behind), 21 and 61 (download had failed); 22 redone by mistake (I misread
   the ns map: stills-0 scene-18 = scene 21, not 22) - the new 22 is also good. 90/90 in images/. Short scenes hand-picked
