@@ -12,6 +12,7 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - 4 Dec ~19:30 (worker run): still SIGNED OUT. Nothing more can move on EP08/EP09 until the owner signs in.
 - 4 Dec ~21:30 (worker run): still SIGNED OUT (8787 status signedIn false).
 - 5 Dec ~03:30 (worker run): still SIGNED OUT. The 8799 test server is not running either (no token).
+- 5 Dec ~06:30 (worker run): still SIGNED OUT (8787 signedIn false; 8799 token mismatch / not running).
 
 ## Owner's standing words (4 Dec 2026, before leaving)
 - Keep making new videos without stopping.
@@ -22,7 +23,7 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - Perfection: every still, every render, every Short is checked on a contact sheet before it is scheduled.
 
 ## Queue status (update every run)
-- Scheduled to 11 Dec 22:30 (evening) and 11 Dec 05:00 (morning) (checked 5 Dec 03:30: 6 days ahead). Keep at least 5 days ahead.
+- Scheduled to 11 Dec 22:30 (evening) and 11 Dec 05:00 (morning) (checked 5 Dec 06:30: 6 days ahead). Keep at least 5 days ahead.
 
 ## Flow note (4 Dec 2026)
 - Flow changed: the aspect ratio is a menu now. flow-mcp/src/flow.ts has the fix (pickAspect), built into dist, but
@@ -60,10 +61,16 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - [ ] EP10 Walkie-Talkie (20 Fenchurch St; EP09 teaser points here): [x] research (team/reports/ep10-research.md);
       [x] fact-check (team/reports/ep10-factcheck.md, see its "Must not say"); [x] psychologist
       (team/reports/ep10-psychology.md); [x] English script + Short (episodes/ep10-walkie-talkie/, 1,555 words; teaser
-      = Hubble mirror, EP11). Next: plain language, Spanish, Arabic Short, auditor, scenes + Pixabay, voices.
+      = Hubble mirror, EP11). [x] plain language (team/reports/ep10-plainlanguage.md); [x] Spanish
+      (script_es.txt); [x] Arabic Short (short_ar.txt); [x] auditor PASS on edits (team/reports/ep10-audit.md), but its
+      source spot-check (Imperial 2018 study) is still open: 403 from imperial.ac.uk. Next: that spot-check, scenes +
+      Pixabay, voices.
 - [ ] Growth: Reddit drafts for the owner (memory reddit-coach), honest only. No bots, no fake engagement.
 
 ## Log
+- 5 Dec (worker run, 06:30): Flow still signed out. EP10 plain-language pass (11 small edits), Spanish script,
+  Arabic Short, audit PASS on the edits. Imperial College page refused the fetcher (403), so the source spot-check
+  waits. Queues: both to 11 Dec.
 - 5 Dec (worker run, 03:30): Flow still signed out. EP10 psychology + English script (1,555 words) + Short
   written from the fact-checked list only. Removed while checking: car colour, "pan", rent, "most visited",
   "staff called it" (none sourced). Louvres kept only as "the Guardian reported". Teaser commits EP11 = Hubble's
