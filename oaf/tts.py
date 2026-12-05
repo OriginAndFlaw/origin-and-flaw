@@ -38,6 +38,31 @@ def _chirp_key() -> str:
     return f.read_text(encoding="utf-8-sig") if f.exists() else ""
 
 
+# Owner 5 Dec 2026: the voice bill must stay at 0. Cloud TTS gives ~1,000,000 Chirp 3 HD characters a month free per
+# billing account, shared with The Time's Shadow (its own cap: 800,000). This channel may use 180,000 (~7 full
+# episodes); past that, the month's remaining takes are read by edge-tts (free). The count lives in the repo
+# (budget/chirp-YYYY-MM.txt) so GitHub renders and local renders add up in one place.
+CHIRP_MONTH_CAP = 180_000
+_LEDGER_DIR = Path(__file__).resolve().parent.parent / "budget"
+
+
+def _chirp_ledger() -> Path:
+    import time
+    return _LEDGER_DIR / f"chirp-{time.strftime('%Y-%m', time.gmtime())}.txt"
+
+
+def chirp_used() -> int:
+    try:
+        return int(_chirp_ledger().read_text().strip() or 0)
+    except (OSError, ValueError):
+        return 0
+
+
+def _chirp_add(n: int) -> None:
+    _LEDGER_DIR.mkdir(exist_ok=True)
+    _chirp_ledger().write_text(str(chirp_used() + n))
+
+
 def _chirp(text: str, voice: str, rate: float, out: Path) -> None:
     """Google Cloud TTS REST with a service-account key (GOOGLE_TTS_KEY_JSON). Chunks at ~4,500 bytes."""
     from google.oauth2 import service_account
@@ -281,9 +306,13 @@ def narrate(text: str, lang: str, cfg: dict, out_wav: Path) -> Path:
             # take, so one episode never mixes two engines. edge-tts only when there is no Cloud TTS key either.
             engine = "chirp" if _chirp_key() and lang in vc.get("chirp", {}) else "edge"
             log(f"Gemini voice not available ({str(e)[:80]}): reading {lang} with {engine}")
+    if engine == "chirp" and chirp_used() + len(text) > CHIRP_MONTH_CAP:
+        log(f"Chirp monthly cap: {chirp_used()} of {CHIRP_MONTH_CAP} characters used this month: reading {lang} with edge-tts so the card is never billed")
+        engine = "edge"
     if engine == "chirp":
         raw = raw.with_suffix(".wav")
         _chirp(text, vc["chirp"][lang], vc["chirp"]["speaking_rate"], raw)
+        _chirp_add(len(text))
     elif engine == "edge":
         raw = raw.with_suffix(".mp3")
         asyncio.run(_edge(text, vc["edge"][lang], vc["edge"]["rate"], raw))

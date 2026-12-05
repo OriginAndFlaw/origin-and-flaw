@@ -60,7 +60,8 @@ jobs:
       - name: Quality check (a FAIL stops the release, so the video can never be posted)
         if: ${{ contains(env.ONLY, 'long') }}
         run: python -m oaf.qa --episode "$EPISODE"
-      - name: Keep the stills and the Fal.ai spend record
+      - name: Keep the stills and the Fal.ai + Chirp spend records
+        if: ${{ always() }}
         run: |
           git config user.name "oaf-bot"
           git config user.email "oaf-bot@users.noreply.github.com"
