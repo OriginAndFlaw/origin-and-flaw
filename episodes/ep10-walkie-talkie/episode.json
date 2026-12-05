@@ -438,8 +438,16 @@
       "tool": "flux",
       "prompt": "Empty sunbeds by a pool under a harsh band of reflected sunlight, heat haze, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
       "cue": "One guest said the heat",
-      "stock_query": "pool sunbeds",
-      "t": "4:38"
+      "stock_query": "hotel pool sun loungers",
+      "t": "4:38",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2024/02/29/202392-918066367_medium.mp4",
+        "page": "https://pixabay.com/videos/id-202392/",
+        "user": "BernardMedia-DR",
+        "id": 202392,
+        "duration": 9,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 49,
@@ -645,7 +653,16 @@
       "tool": "flux",
       "prompt": "A printed scientific journal article on a desk, charts visible, text blurred, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
       "cue": "They published their study in",
-      "t": "7:43"
+      "t": "7:43",
+      "stock_query": "reading research paper",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2024/05/18/212508_large.mp4",
+        "page": "https://pixabay.com/videos/id-212508/",
+        "user": "MaxMedyk",
+        "id": 212508,
+        "duration": 36,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 75,
@@ -699,7 +716,16 @@
       "tool": "flux",
       "prompt": "A lone pedestrian crossing a London street under a break in grey clouds, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
       "cue": "Professor Rein put it in",
-      "t": "8:17"
+      "t": "8:17",
+      "stock_query": "london street pedestrians cloudy",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2024/07/14/221180_medium.mp4",
+        "page": "https://pixabay.com/videos/id-221180/",
+        "user": "KreativPixel",
+        "id": 221180,
+        "duration": 15,
+        "licence": "Pixabay Content License"
+      }
     },
     {
       "n": 80,
