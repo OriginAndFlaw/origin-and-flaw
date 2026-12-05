@@ -13,6 +13,8 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - 4 Dec ~21:30 (worker run): still SIGNED OUT (8787 status signedIn false).
 - 5 Dec ~03:30 (worker run): still SIGNED OUT. The 8799 test server is not running either (no token).
 - 5 Dec ~06:30 (worker run): still SIGNED OUT (8787 signedIn false; 8799 token mismatch / not running).
+- 5 Dec ~09:30 (worker run): still SIGNED OUT (8787 status: flow.google.com/about, signedIn false). EP08, EP09 and now
+  EP10 stills (83) all wait for the owner's sign-in.
 
 ## Owner's standing words (4 Dec 2026, before leaving)
 - Keep making new videos without stopping.
@@ -23,7 +25,8 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - Perfection: every still, every render, every Short is checked on a contact sheet before it is scheduled.
 
 ## Queue status (update every run)
-- Scheduled to 11 Dec 22:30 (evening) and 11 Dec 05:00 (morning) (checked 5 Dec 06:30: 6 days ahead). Keep at least 5 days ahead.
+- Scheduled to 11 Dec 22:30 (evening) and 11 Dec 05:00 (morning) (checked 5 Dec 09:30: 6 days ahead). After 11 Dec
+  nothing is ready until EP08/EP09 are rendered, and that needs Flow stills: the owner's sign-in is now urgent. Keep at least 5 days ahead.
 
 ## Flow note (4 Dec 2026)
 - Flow changed: the aspect ratio is a menu now. flow-mcp/src/flow.ts has the fix (pickAspect), built into dist, but
@@ -63,11 +66,18 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
       (team/reports/ep10-psychology.md); [x] English script + Short (episodes/ep10-walkie-talkie/, 1,555 words; teaser
       = Hubble mirror, EP11). [x] plain language (team/reports/ep10-plainlanguage.md); [x] Spanish
       (script_es.txt); [x] Arabic Short (short_ar.txt); [x] auditor PASS on edits (team/reports/ep10-audit.md), but its
-      source spot-check (Imperial 2018 study) is still open: 403 from imperial.ac.uk. Next: that spot-check, scenes +
-      Pixabay, voices.
+      [x] source spot-check (Imperial release 2 Apr 2019, news/190748: PASS, one fix "for much of the day");
+      [x] scenes: 94 (team/state/ep10_scenes_builder.py; re-running it drops stock picks), cue_check 30 -> 0;
+      [x] Pixabay: 31 searched, 11 picked (6,10,23,26,30,40,49,67,77,78,80), rest go to Flow (83 stills).
+      Next: voices EN + ES (see log), then stills when Flow is signed in, render, reviews.
 - [ ] Growth: Reddit drafts for the owner (memory reddit-coach), honest only. No bots, no fake engagement.
 
 ## Log
+- 5 Dec (worker run, 09:30): Flow still signed out. EP10: Imperial spot-check PASS from the right page (188733 was
+  the wrong one; 190748 = 2 Apr 2019 release): 15x, rooftops, clouds, Rein quote, 22 Nov 2018 all confirmed; "on
+  many days" -> "for much of the day" (EN+ES, the study modelled one day). 94 scenes written (real people only from
+  behind, no logos), Short scenes hand-matched to its lines. Pixabay sheets checked: rejected Empire State/NYC towers,
+  London Eye for the tower, generic pools for the Vdara, abstract "blinds". Picked 11.
 - 5 Dec (worker run, 06:30): Flow still signed out. EP10 plain-language pass (11 small edits), Spanish script,
   Arabic Short, audit PASS on the edits. Imperial College page refused the fetcher (403), so the source spot-check
   waits. Queues: both to 11 Dec.

@@ -1,0 +1,131 @@
+# EP10 scene list builder. Written 5 Dec 2026. Re-running it OVERWRITES episode.json (stock picks and images
+# recorded there later would be lost): only run it before stock picks are added.
+import json, re
+ROOT = r"C:/Users/HP/origin-and-flaw/episodes/ep10-walkie-talkie/"
+ST = ", moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos"
+S = [
+("One Thursday at the end", "A sunny narrow street in the City of London at midday, old stone buildings and a modern glass tower rising above, a few parked cars", None, None),
+("It was a Jaguar. He", "A dark green British luxury saloon car parked at the kerb of a sunny City of London street, no badge visible, seen from the side", None, None),
+("When he came back, parts", "Close-up of a car wing mirror whose black plastic housing has melted and sagged out of shape, sunny street", None, None),
+("So had the Jaguar badge.", "Close-up of a car bonnet ornament badge partly melted and drooping, plastic distorted, sunlight, no readable brand", None, None),
+("Nobody had touched it. There", "A bright concentrated patch of reflected sunlight falling across a street and a parked car, glare from a tall glass building opposite", None, None),
+("So why did this building", "A cluster of ordinary glass office towers in a city, reflections calm, blue sky", "glass skyscrapers", None),
+("This is the story of", "A tall London skyscraper that widens towards the top with a curved glass face, seen from below against the sky", "walkie talkie london", "The Walkie Scorchie"),
+("That summer, the newspapers gave", "A stack of folded British newspapers on a news stand in summer sun, headlines blurred and unreadable", "newspapers stack", None),
+("The man with the Jaguar", "A man in his forties in work clothes, seen from behind, looking down at the damaged side of his parked car on a city street", None, None),
+("He had parked on Eastcheap,", "A busy narrow London street with buses and taxis, old shop fronts, a large glass tower looming behind", "london street traffic", None),
+("He told a newspaper what", "Close-up of a bent metal car body panel and a softened, warped plastic trim strip", None, None),
+("He was not the first.", "A white work van parked on a sunny London street, a toolbox on the pavement beside it", "white van street", None),
+("His Vauxhall van was damaged", "Close-up of warped plastic on the side of a white van, sunlight glare", None, None),
+("Then the shops started to", "A row of small shop fronts on a London street in bright afternoon sun, awnings, a barber's pole", "london shop fronts", None),
+("At a barber's shop on", "A coir doormat in front of a shop door with a thin wisp of smoke rising from it in a beam of light", None, None),
+("Tiles cracked at a cafe.", "Close-up of cracked floor tiles at a cafe entrance in hot sunlight", "cracked tiles", None),
+("Paint bubbled up on shop", "Close-up of blistered, bubbled paint on a wooden shop front", "peeling paint", None),
+("A reporter from the newspaper", "A hand holding a digital thermometer up in harsh sunlight on a city pavement", None, None),
+("Near the shop fronts, at", "Close-up of a digital thermometer display showing 69 degrees in bright sun", None, None),
+("The BBC reported readings of", "Shimmering heat haze over a sunlit city pavement", "heat haze", None),
+("And a reporter fried an", "An egg frying in a small black pan placed on a sunlit London pavement", None, None),
+("To see why, you have", "Looking straight up the curved glass face of a tall tower that leans outwards towards the top", None, "A spoon made of glass"),
+("The Walkie Talkie is one", "The London skyline with a distinctive top-heavy glass skyscraper among the towers of the City", "london skyline city", None),
+("It was designed by Rafael", "An architect's hand sketching the outline of a top-heavy tower on tracing paper, pencil, desk lamp", None, None),
+("It was approved in two", "A formal public hearing room with rows of chairs and a long table, papers, viewed from the back", None, None),
+("Most towers are straight boxes.", "Two simple rectangular glass office towers side by side, straight walls", "office tower", None),
+("It gets wider as it", "Side view of a skyscraper that gets wider floor by floor as it rises, top floors overhanging the base", None, None),
+("That was the point. More", "View from a high office window over London, the River Thames below", "london view from above", None),
+("But that shape has a", "The south face of a tall glass tower seen from a street below, the glass visibly curving inwards from top to bottom", None, None),
+("From top to bottom, the", "Close-up of a polished silver spoon reflecting light from its concave inside", "spoon", None),
+("Here is why that matters.", "A flat hand mirror held in sunshine, light scattering off it", "hand mirror", None),
+("Hold a curved mirror, curved", "A concave mirror gathering sunlight into a bright point on a sheet of paper", None, None),
+("A shaving mirror does this.", "A round magnifying shaving mirror on a bathroom shelf", "shaving mirror", None),
+("So does a solar cooker.", "A parabolic solar cooker with a pot at its centre, outdoors in sun", "solar cooker", None),
+("Now make that mirror one", "A huge curved wall of glass on a skyscraper blazing with reflected sun", None, None),
+("Most of the year, the", "A glass tower reflecting light harmlessly up into a blue sky", None, None),
+("But at certain times, with", "A narrow strip of intense reflected light falling across a London street from a curved glass tower, late summer sun", None, None),
+('And in late August twenty', 'A narrow London street in late August sun with one bright band of reflected light lying across the road', None, None),
+("The developers, Land Securities and", "A plain corporate press statement sheet on a desk, text blurred, a coffee cup", None, None),
+("They said the beam lasted", "A clock on a city building in afternoon sun", "street clock", None),
+("They also moved fast. The", "Parking bays on a London street closed off with orange traffic cones and barriers", "traffic cones street", None),
+("A temporary screen went up", "Workers fitting a temporary black mesh screen to the lower part of a tall glass building, scaffold", None, None),
+("So, a curved building, a", "A curved glass tower, a low sun and a clear sky, wide view", None, None),
+('Because this architect had seen', "An architect's hands holding two sets of drawings side by side, one of a curved hotel tower, one of a curved office tower, desk lamp", None, None),
+("Three years earlier, in September", "A luxury hotel pool in Las Vegas with sunbeds, a tall curved glass hotel tower wrapping around it", "las vegas hotel pool", "It had happened before"),
+("The hotel was called Vdara.", "A tall curved glass hotel tower in Las Vegas seen from its pool deck, palm trees, afternoon sun", None, None),
+('And on sunny afternoons, it', 'Bright gathered sunlight burning onto poolside sunbeds and towels, harsh glare from a curved glass wall above', None, None),
+("One guest said the heat", "Empty sunbeds by a pool under a harsh band of reflected sunlight, heat haze", "pool sunbeds", None),
+("People started calling it the", "The Las Vegas Strip skyline in the desert sun", "las vegas strip", None),
+("That brings us to a", "A phone screen showing a social media post with a big temperature number, blurred text", None, "The 110 degree myth"),
+('It is often quoted as', 'Close-up of a digital thermometer showing 110 degrees, blurred background', None, None),
+("In twenty twelve, two German", "Two scientists in a lab looking at a small white architectural model of a curved hotel under a bright lamp", None, None),
+("They used it to study", "A small curved model building focusing light from a lamp onto a sensor on a table, lab", None, None),
+('That model is where the', 'A small white architectural model of a curved hotel on a lab bench with a ruler beside it to show its tiny size', None, None),
+("Back in London, Rafael Viñoly", "A microphone and a voice recorder on a table in a quiet office interview, no people visible", None, None),
+('He told one reporter, quote,', "A reporter's notebook and pen on a cafe table, handwriting blurred and unreadable", None, None),
+("He also blamed the way", "A long meeting table covered with many separate sets of building drawings and reports, empty chairs", None, None),
+('In other words, too many', 'Many people in suits each looking at a different screen in an open office, seen from behind, nobody talking', None, None),
+("There was one more claim.", "An architectural elevation drawing of a curved tower face with horizontal sun shades, old print", None, None),
+('Viñoly never said that in', "An empty chair at an architect's drafting table, rolled drawings, soft window light", None, None),
+('Did anyone check what the', 'A person on a London pavement looking up at a curved glass tower face, seen from behind', None, None),
+("The permanent fix was announced", "Rows of horizontal aluminium fins fixed across the curved glass face of a tall tower", None, "The fix, and the prize"),
+('Engineers call them a brise', 'Close-up of the brackets holding horizontal aluminium sun-breaker fins on a glass facade', None, None),
+("The fins block the sun", "Close-up of horizontal metal sun-shade fins casting strong shadows across glass", "sun shade louvres", None),
+("They were made by Permasteelisa,", "Workers on a building facade installing aluminium fins from a cradle high above the city", None, None),
+('If you look at the', 'Horizontal window blinds with sunlight coming through the slats', 'window blinds', None),
+("In January twenty fifteen, a", "A large indoor garden with plants and glass walls at the top of a skyscraper, London view", "sky garden london", None),
+("And in September twenty fifteen,", "A dented old trophy cup on a plain table, dramatic light", None, None),
+("Two years later, in July", "The City of London skyline at dusk, office lights on", "london city night", None),
+('So the mistake did not', 'A top-heavy glass tower shining in morning sun above busy City of London streets', None, None),
+("But there is one part", "An empty London street under grey cloud, calm", None, "Saved by clouds"),
+("Scientists at Imperial College London", "A university computer lab with a 3D model of a city block and light rays on a screen, researcher seen from behind", None, None),
+("A team led by Professor", "A researcher seen from behind at a screen showing a 3D model of a tall tower and the path of the sun", None, None),
+('They published their study in', 'A printed scientific journal article on a desk, charts visible, text blurred', None, None),
+("What they found was surprising.", "A computer simulation map of a city block with a bright red hot spot of focused sunlight", None, None),
+("But here is the twist.", "Sunlit rooftops of old London buildings seen from above", "london rooftops", None),
+("Where people walked, it was", "People walking on a London pavement in soft daylight", "london pedestrians", None),
+("London's famous grey weather was,", "Thick grey clouds rolling over London towers", "london clouds", None),
+("Professor Rein put it in", "A lone pedestrian crossing a London street under a break in grey clouds", None, None),
+("Sheer luck. Not the design.", "Clouds passing in front of the sun over a city", "clouds sun", None),
+("If you like the part", "The curved glass tower against the sky at golden hour", None, None),
+("So what is the real", "Looking up at many shiny glass towers in a financial district", "glass towers looking up", "The real flaw"),
+("A face curved inward acts", "A magnifying glass focusing sunlight into a single bright point", "magnifying glass sun", None),
+("Nobody set out to build", "A giant magnifying glass held over a miniature model of a city street, dramatic sunlight", None, None),
+("Each decision made sense on", "Separate neat building drawings laid side by side on a long table, each tidy on its own", None, None),
+('Put together, they made a', 'A narrow beam of focused sunlight from a curved glass building striking a street below', None, None),
+("That is why the Vdara", "A curved glass hotel tower in a desert city at sunset", None, None),
+('With the same kind of', 'Split view: a curved glass hotel tower in desert sun on the left, a curved glass office tower under grey London sky on the right', None, None),
+("Today, the fins are still", "The top-heavy London tower today with rows of horizontal fins on its south face, sunny", None, None),
+("Here is my question for", "An architect's empty desk at night with drawings of a curved tower and a desk lamp", None, None),
+('Or is this the kind', 'Architectural drawings on a table with a patch of sunlight slowly crossing them', None, None),
+('Tell me in the comments.', 'The top-heavy London tower at dusk with its fins, quiet street below', None, None),
+("Next time, we leave the", "A space telescope orbiting high above the Earth", None, None),
+("And its main mirror was", "Close-up of a huge polished telescope mirror in a clean room, engineers in white suits seen from behind", None, None),
+]
+scenes = []
+for i, (cue, prompt, sq, ch) in enumerate(S, 1):
+    d = {"n": i, "tool": "flux", "prompt": prompt + ST, "cue": cue}
+    if sq: d["stock_query"] = sq
+    if ch: d["chapter"] = ch
+    scenes.append(d)
+norm = lambda w: re.sub(r"[^a-z0-9']", "", w.lower())
+W = [x for x in (norm(w) for w in open(ROOT + "script_en.txt", encoding="utf8").read().split()) if x]
+last = -1
+for d in scenes:
+    c = [x for x in (norm(w) for w in d["cue"].split()) if x]
+    i = next(i for i in range(last + 1, len(W)) if W[i:i + len(c)] == c); last = i
+    sec = round(i / 2.6); d["t"] = f"{sec//60}:{sec%60:02d}"
+SHORT = ["One Thursday at the end", "It was a Jaguar. He", "When he came back, parts", "This is the story of", "But that shape has a", "A shaving mirror does this.", "But at certain times, with", "And in late August twenty", "Scientists at Imperial College London", "But here is the twist.", "London's famous grey weather was,", "Professor Rein put it in"]
+ep = {
+ "id": "ep10-walkie-talkie",
+ "title": "The London Tower That Melted a Car (And the Warning Nobody Heeded)",
+ "alt_titles": ["Why a London Skyscraper Melted Cars", "The Walkie Talkie: A Building That Focused the Sun"],
+ "description": "In late August 2013, sunlight reflected off the curved south face of 20 Fenchurch Street, London's 'Walkie Talkie', melted parts of a parked Jaguar on Eastcheap. Three years earlier the same architect's Vdara hotel in Las Vegas had focused sunlight onto its pool. Horizontal aluminium fins fixed the tower in 2014. In 2018 an Imperial College study found the beam was strongest on rooftops, and clouds weakened it: 'By sheer luck, the beam didn't cause anyone serious harm.'\n\nSources: Imperial College London news, 2 Apr 2019 (Zhu, Jahn & Rein, J. Building Performance Simulation, 22 Nov 2018); BBC; The Guardian; City A.M.",
+ "tags": ["walkie talkie building", "20 fenchurch street", "walkie scorchie", "melted car", "london skyscraper", "concave glass", "solar convergence", "vdara death ray", "rafael vinoly", "sky garden", "carbuncle cup", "architecture mistakes", "engineering history", "engineering failure", "origin and flaw"],
+ "thumbnail": {"scene": 3, "words": "IT MELTED A CAR"},
+ "hook_seconds": 20,
+ "intro_chapter": "A car on Eastcheap",
+ "scripts": {"en": "script_en.txt", "es": "script_es.txt"},
+ "scenes": scenes,
+ "short": {"title": "This London Skyscraper Melted a Car #shorts", "en": "short_en.txt", "ar": "short_ar.txt",
+           "scenes": [{"tool": "flux", "use": next(d["n"] for d in scenes if d["cue"] == c)} for c in SHORT]},
+}
+json.dump(ep, open(ROOT + "episode.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
+print(len(scenes), "scenes")

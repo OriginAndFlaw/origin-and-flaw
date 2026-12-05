@@ -1,0 +1,877 @@
+{
+  "id": "ep10-walkie-talkie",
+  "title": "The London Tower That Melted a Car (And the Warning Nobody Heeded)",
+  "alt_titles": [
+    "Why a London Skyscraper Melted Cars",
+    "The Walkie Talkie: A Building That Focused the Sun"
+  ],
+  "description": "In late August 2013, sunlight reflected off the curved south face of 20 Fenchurch Street, London's 'Walkie Talkie', melted parts of a parked Jaguar on Eastcheap. Three years earlier the same architect's Vdara hotel in Las Vegas had focused sunlight onto its pool. Horizontal aluminium fins fixed the tower in 2014. In 2018 an Imperial College study found the beam was strongest on rooftops, and clouds weakened it: 'By sheer luck, the beam didn't cause anyone serious harm.'\n\nSources: Imperial College London news, 2 Apr 2019 (Zhu, Jahn & Rein, J. Building Performance Simulation, 22 Nov 2018); BBC; The Guardian; City A.M.",
+  "tags": [
+    "walkie talkie building",
+    "20 fenchurch street",
+    "walkie scorchie",
+    "melted car",
+    "london skyscraper",
+    "concave glass",
+    "solar convergence",
+    "vdara death ray",
+    "rafael vinoly",
+    "sky garden",
+    "carbuncle cup",
+    "architecture mistakes",
+    "engineering history",
+    "engineering failure",
+    "origin and flaw"
+  ],
+  "thumbnail": {
+    "scene": 3,
+    "words": "IT MELTED A CAR"
+  },
+  "hook_seconds": 20,
+  "intro_chapter": "A car on Eastcheap",
+  "scripts": {
+    "en": "script_en.txt",
+    "es": "script_es.txt"
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "tool": "flux",
+      "prompt": "A sunny narrow street in the City of London at midday, old stone buildings and a modern glass tower rising above, a few parked cars, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "One Thursday at the end",
+      "t": "0:00"
+    },
+    {
+      "n": 2,
+      "tool": "flux",
+      "prompt": "A dark green British luxury saloon car parked at the kerb of a sunny City of London street, no badge visible, seen from the side, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "It was a Jaguar. He",
+      "t": "0:08"
+    },
+    {
+      "n": 3,
+      "tool": "flux",
+      "prompt": "Close-up of a car wing mirror whose black plastic housing has melted and sagged out of shape, sunny street, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "When he came back, parts",
+      "t": "0:14"
+    },
+    {
+      "n": 4,
+      "tool": "flux",
+      "prompt": "Close-up of a car bonnet ornament badge partly melted and drooping, plastic distorted, sunlight, no readable brand, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "So had the Jaguar badge.",
+      "t": "0:21"
+    },
+    {
+      "n": 5,
+      "tool": "flux",
+      "prompt": "A bright concentrated patch of reflected sunlight falling across a street and a parked car, glare from a tall glass building opposite, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Nobody had touched it. There",
+      "t": "0:23"
+    },
+    {
+      "n": 6,
+      "tool": "flux",
+      "prompt": "A cluster of ordinary glass office towers in a city, reflections calm, blue sky, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "So why did this building",
+      "stock_query": "glass skyscrapers",
+      "t": "0:30",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2020/07/30/45985-447087689_large.mp4",
+        "page": "https://pixabay.com/videos/id-45985/",
+        "user": "Silaeff",
+        "id": 45985,
+        "duration": 7,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 7,
+      "tool": "flux",
+      "prompt": "A tall London skyscraper that widens towards the top with a curved glass face, seen from below against the sky, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "This is the story of",
+      "stock_query": "walkie talkie london",
+      "chapter": "The Walkie Scorchie",
+      "t": "0:37"
+    },
+    {
+      "n": 8,
+      "tool": "flux",
+      "prompt": "A stack of folded British newspapers on a news stand in summer sun, headlines blurred and unreadable, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "That summer, the newspapers gave",
+      "stock_query": "newspapers stack",
+      "t": "0:43"
+    },
+    {
+      "n": 9,
+      "tool": "flux",
+      "prompt": "A man in his forties in work clothes, seen from behind, looking down at the damaged side of his parked car on a city street, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "The man with the Jaguar",
+      "t": "0:48"
+    },
+    {
+      "n": 10,
+      "tool": "flux",
+      "prompt": "A busy narrow London street with buses and taxis, old shop fronts, a large glass tower looming behind, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "He had parked on Eastcheap,",
+      "stock_query": "london street traffic",
+      "t": "0:53",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2019/11/04/28693-371200532_large.mp4",
+        "page": "https://pixabay.com/videos/id-28693/",
+        "user": "Kapuzinerkresschen",
+        "id": 28693,
+        "duration": 10,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 11,
+      "tool": "flux",
+      "prompt": "Close-up of a bent metal car body panel and a softened, warped plastic trim strip, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "He told a newspaper what",
+      "t": "0:58"
+    },
+    {
+      "n": 12,
+      "tool": "flux",
+      "prompt": "A white work van parked on a sunny London street, a toolbox on the pavement beside it, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "He was not the first.",
+      "stock_query": "white van street",
+      "t": "1:06"
+    },
+    {
+      "n": 13,
+      "tool": "flux",
+      "prompt": "Close-up of warped plastic on the side of a white van, sunlight glare, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "His Vauxhall van was damaged",
+      "t": "1:15"
+    },
+    {
+      "n": 14,
+      "tool": "flux",
+      "prompt": "A row of small shop fronts on a London street in bright afternoon sun, awnings, a barber's pole, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Then the shops started to",
+      "stock_query": "london shop fronts",
+      "t": "1:17"
+    },
+    {
+      "n": 15,
+      "tool": "flux",
+      "prompt": "A coir doormat in front of a shop door with a thin wisp of smoke rising from it in a beam of light, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "At a barber's shop on",
+      "t": "1:19"
+    },
+    {
+      "n": 16,
+      "tool": "flux",
+      "prompt": "Close-up of cracked floor tiles at a cafe entrance in hot sunlight, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Tiles cracked at a cafe.",
+      "stock_query": "cracked tiles",
+      "t": "1:24"
+    },
+    {
+      "n": 17,
+      "tool": "flux",
+      "prompt": "Close-up of blistered, bubbled paint on a wooden shop front, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Paint bubbled up on shop",
+      "stock_query": "peeling paint",
+      "t": "1:26"
+    },
+    {
+      "n": 18,
+      "tool": "flux",
+      "prompt": "A hand holding a digital thermometer up in harsh sunlight on a city pavement, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "A reporter from the newspaper",
+      "t": "1:28"
+    },
+    {
+      "n": 19,
+      "tool": "flux",
+      "prompt": "Close-up of a digital thermometer display showing 69 degrees in bright sun, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Near the shop fronts, at",
+      "t": "1:33"
+    },
+    {
+      "n": 20,
+      "tool": "flux",
+      "prompt": "Shimmering heat haze over a sunlit city pavement, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "The BBC reported readings of",
+      "stock_query": "heat haze",
+      "t": "1:39"
+    },
+    {
+      "n": 21,
+      "tool": "flux",
+      "prompt": "An egg frying in a small black pan placed on a sunlit London pavement, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "And a reporter fried an",
+      "t": "1:43"
+    },
+    {
+      "n": 22,
+      "tool": "flux",
+      "prompt": "Looking straight up the curved glass face of a tall tower that leans outwards towards the top, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "To see why, you have",
+      "chapter": "A spoon made of glass",
+      "t": "1:47"
+    },
+    {
+      "n": 23,
+      "tool": "flux",
+      "prompt": "The London skyline with a distinctive top-heavy glass skyscraper among the towers of the City, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "The Walkie Talkie is one",
+      "stock_query": "london skyline city",
+      "t": "1:51",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2025/06/23/287386_medium.mp4",
+        "page": "https://pixabay.com/videos/id-287386/",
+        "user": "TungArt7",
+        "id": 287386,
+        "duration": 8,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 24,
+      "tool": "flux",
+      "prompt": "An architect's hand sketching the outline of a top-heavy tower on tracing paper, pencil, desk lamp, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "It was designed by Rafael",
+      "t": "1:58"
+    },
+    {
+      "n": 25,
+      "tool": "flux",
+      "prompt": "A formal public hearing room with rows of chairs and a long table, papers, viewed from the back, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "It was approved in two",
+      "t": "2:02"
+    },
+    {
+      "n": 26,
+      "tool": "flux",
+      "prompt": "Two simple rectangular glass office towers side by side, straight walls, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Most towers are straight boxes.",
+      "stock_query": "office tower",
+      "t": "2:12",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2024/07/13/220941_medium.mp4",
+        "page": "https://pixabay.com/videos/id-220941/",
+        "user": "TungArt7",
+        "id": 220941,
+        "duration": 10,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 27,
+      "tool": "flux",
+      "prompt": "Side view of a skyscraper that gets wider floor by floor as it rises, top floors overhanging the base, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "It gets wider as it",
+      "t": "2:16"
+    },
+    {
+      "n": 28,
+      "tool": "flux",
+      "prompt": "View from a high office window over London, the River Thames below, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "That was the point. More",
+      "stock_query": "london view from above",
+      "t": "2:22"
+    },
+    {
+      "n": 29,
+      "tool": "flux",
+      "prompt": "The south face of a tall glass tower seen from a street below, the glass visibly curving inwards from top to bottom, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "But that shape has a",
+      "t": "2:28"
+    },
+    {
+      "n": 30,
+      "tool": "flux",
+      "prompt": "Close-up of a polished silver spoon reflecting light from its concave inside, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "From top to bottom, the",
+      "stock_query": "spoon",
+      "t": "2:37",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2020/01/17/31324-385863197_large.mp4",
+        "page": "https://pixabay.com/videos/id-31324/",
+        "user": "PHNguyen",
+        "id": 31324,
+        "duration": 12,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 31,
+      "tool": "flux",
+      "prompt": "A flat hand mirror held in sunshine, light scattering off it, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Here is why that matters.",
+      "stock_query": "hand mirror",
+      "t": "2:42"
+    },
+    {
+      "n": 32,
+      "tool": "flux",
+      "prompt": "A concave mirror gathering sunlight into a bright point on a sheet of paper, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Hold a curved mirror, curved",
+      "t": "2:50"
+    },
+    {
+      "n": 33,
+      "tool": "flux",
+      "prompt": "A round magnifying shaving mirror on a bathroom shelf, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "A shaving mirror does this.",
+      "stock_query": "shaving mirror",
+      "t": "2:55"
+    },
+    {
+      "n": 34,
+      "tool": "flux",
+      "prompt": "A parabolic solar cooker with a pot at its centre, outdoors in sun, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "So does a solar cooker.",
+      "stock_query": "solar cooker",
+      "t": "2:57"
+    },
+    {
+      "n": 35,
+      "tool": "flux",
+      "prompt": "A huge curved wall of glass on a skyscraper blazing with reflected sun, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Now make that mirror one",
+      "t": "3:04"
+    },
+    {
+      "n": 36,
+      "tool": "flux",
+      "prompt": "A glass tower reflecting light harmlessly up into a blue sky, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Most of the year, the",
+      "t": "3:10"
+    },
+    {
+      "n": 37,
+      "tool": "flux",
+      "prompt": "A narrow strip of intense reflected light falling across a London street from a curved glass tower, late summer sun, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "But at certain times, with",
+      "t": "3:21"
+    },
+    {
+      "n": 38,
+      "tool": "flux",
+      "prompt": "A narrow London street in late August sun with one bright band of reflected light lying across the road, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "And in late August twenty",
+      "t": "3:30"
+    },
+    {
+      "n": 39,
+      "tool": "flux",
+      "prompt": "A plain corporate press statement sheet on a desk, text blurred, a coffee cup, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "The developers, Land Securities and",
+      "t": "3:34"
+    },
+    {
+      "n": 40,
+      "tool": "flux",
+      "prompt": "A clock on a city building in afternoon sun, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "They said the beam lasted",
+      "stock_query": "street clock",
+      "t": "3:46",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2018/04/16/15629-265015278_medium.mp4",
+        "page": "https://pixabay.com/videos/id-15629/",
+        "user": "wastedgeneration",
+        "id": 15629,
+        "duration": 11,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 41,
+      "tool": "flux",
+      "prompt": "Parking bays on a London street closed off with orange traffic cones and barriers, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "They also moved fast. The",
+      "stock_query": "traffic cones street",
+      "t": "3:56"
+    },
+    {
+      "n": 42,
+      "tool": "flux",
+      "prompt": "Workers fitting a temporary black mesh screen to the lower part of a tall glass building, scaffold, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "A temporary screen went up",
+      "t": "4:02"
+    },
+    {
+      "n": 43,
+      "tool": "flux",
+      "prompt": "A curved glass tower, a low sun and a clear sky, wide view, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "So, a curved building, a",
+      "t": "4:09"
+    },
+    {
+      "n": 44,
+      "tool": "flux",
+      "prompt": "An architect's hands holding two sets of drawings side by side, one of a curved hotel tower, one of a curved office tower, desk lamp, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Because this architect had seen",
+      "t": "4:18"
+    },
+    {
+      "n": 45,
+      "tool": "flux",
+      "prompt": "A luxury hotel pool in Las Vegas with sunbeds, a tall curved glass hotel tower wrapping around it, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Three years earlier, in September",
+      "stock_query": "las vegas hotel pool",
+      "chapter": "It had happened before",
+      "t": "4:21"
+    },
+    {
+      "n": 46,
+      "tool": "flux",
+      "prompt": "A tall curved glass hotel tower in Las Vegas seen from its pool deck, palm trees, afternoon sun, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "The hotel was called Vdara.",
+      "t": "4:28"
+    },
+    {
+      "n": 47,
+      "tool": "flux",
+      "prompt": "Bright gathered sunlight burning onto poolside sunbeds and towels, harsh glare from a curved glass wall above, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "And on sunny afternoons, it",
+      "t": "4:33"
+    },
+    {
+      "n": 48,
+      "tool": "flux",
+      "prompt": "Empty sunbeds by a pool under a harsh band of reflected sunlight, heat haze, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "One guest said the heat",
+      "stock_query": "pool sunbeds",
+      "t": "4:38"
+    },
+    {
+      "n": 49,
+      "tool": "flux",
+      "prompt": "The Las Vegas Strip skyline in the desert sun, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "People started calling it the",
+      "stock_query": "las vegas strip",
+      "t": "4:42",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2024/03/28/205875_medium.mp4",
+        "page": "https://pixabay.com/videos/id-205875/",
+        "user": "JoshuaWoroniecki",
+        "id": 205875,
+        "duration": 22,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 50,
+      "tool": "flux",
+      "prompt": "A phone screen showing a social media post with a big temperature number, blurred text, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "That brings us to a",
+      "chapter": "The 110 degree myth",
+      "t": "4:49"
+    },
+    {
+      "n": 51,
+      "tool": "flux",
+      "prompt": "Close-up of a digital thermometer showing 110 degrees, blurred background, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "It is often quoted as",
+      "t": "4:55"
+    },
+    {
+      "n": 52,
+      "tool": "flux",
+      "prompt": "Two scientists in a lab looking at a small white architectural model of a curved hotel under a bright lamp, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "In twenty twelve, two German",
+      "t": "5:03"
+    },
+    {
+      "n": 53,
+      "tool": "flux",
+      "prompt": "A small curved model building focusing light from a lamp onto a sensor on a table, lab, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "They used it to study",
+      "t": "5:12"
+    },
+    {
+      "n": 54,
+      "tool": "flux",
+      "prompt": "A small white architectural model of a curved hotel on a lab bench with a ruler beside it to show its tiny size, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "That model is where the",
+      "t": "5:16"
+    },
+    {
+      "n": 55,
+      "tool": "flux",
+      "prompt": "A microphone and a voice recorder on a table in a quiet office interview, no people visible, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Back in London, Rafael Viñoly",
+      "t": "5:25"
+    },
+    {
+      "n": 56,
+      "tool": "flux",
+      "prompt": "A reporter's notebook and pen on a cafe table, handwriting blurred and unreadable, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "He told one reporter, quote,",
+      "t": "5:32"
+    },
+    {
+      "n": 57,
+      "tool": "flux",
+      "prompt": "A long meeting table covered with many separate sets of building drawings and reports, empty chairs, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "He also blamed the way",
+      "t": "5:42"
+    },
+    {
+      "n": 58,
+      "tool": "flux",
+      "prompt": "Many people in suits each looking at a different screen in an open office, seen from behind, nobody talking, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "In other words, too many",
+      "t": "5:49"
+    },
+    {
+      "n": 59,
+      "tool": "flux",
+      "prompt": "An architectural elevation drawing of a curved tower face with horizontal sun shades, old print, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "There was one more claim.",
+      "t": "5:56"
+    },
+    {
+      "n": 60,
+      "tool": "flux",
+      "prompt": "An empty chair at an architect's drafting table, rolled drawings, soft window light, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Viñoly never said that in",
+      "t": "6:07"
+    },
+    {
+      "n": 61,
+      "tool": "flux",
+      "prompt": "A person on a London pavement looking up at a curved glass tower face, seen from behind, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Did anyone check what the",
+      "t": "6:12"
+    },
+    {
+      "n": 62,
+      "tool": "flux",
+      "prompt": "Rows of horizontal aluminium fins fixed across the curved glass face of a tall tower, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "The permanent fix was announced",
+      "chapter": "The fix, and the prize",
+      "t": "6:17"
+    },
+    {
+      "n": 63,
+      "tool": "flux",
+      "prompt": "Close-up of the brackets holding horizontal aluminium sun-breaker fins on a glass facade, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Engineers call them a brise",
+      "t": "6:27"
+    },
+    {
+      "n": 64,
+      "tool": "flux",
+      "prompt": "Close-up of horizontal metal sun-shade fins casting strong shadows across glass, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "The fins block the sun",
+      "stock_query": "sun shade louvres",
+      "t": "6:31"
+    },
+    {
+      "n": 65,
+      "tool": "flux",
+      "prompt": "Workers on a building facade installing aluminium fins from a cradle high above the city, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "They were made by Permasteelisa,",
+      "t": "6:38"
+    },
+    {
+      "n": 66,
+      "tool": "flux",
+      "prompt": "Horizontal window blinds with sunlight coming through the slats, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "If you look at the",
+      "stock_query": "window blinds",
+      "t": "6:47"
+    },
+    {
+      "n": 67,
+      "tool": "flux",
+      "prompt": "A large indoor garden with plants and glass walls at the top of a skyscraper, London view, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "In January twenty fifteen, a",
+      "stock_query": "sky garden london",
+      "t": "6:53",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2019/09/19/27028-361798607_large.mp4",
+        "page": "https://pixabay.com/videos/id-27028/",
+        "user": "davide_giordani",
+        "id": 27028,
+        "duration": 61,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 68,
+      "tool": "flux",
+      "prompt": "A dented old trophy cup on a plain table, dramatic light, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "And in September twenty fifteen,",
+      "t": "7:02"
+    },
+    {
+      "n": 69,
+      "tool": "flux",
+      "prompt": "The City of London skyline at dusk, office lights on, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Two years later, in July",
+      "stock_query": "london city night",
+      "t": "7:12"
+    },
+    {
+      "n": 70,
+      "tool": "flux",
+      "prompt": "A top-heavy glass tower shining in morning sun above busy City of London streets, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "So the mistake did not",
+      "t": "7:18"
+    },
+    {
+      "n": 71,
+      "tool": "flux",
+      "prompt": "An empty London street under grey cloud, calm, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "But there is one part",
+      "chapter": "Saved by clouds",
+      "t": "7:24"
+    },
+    {
+      "n": 72,
+      "tool": "flux",
+      "prompt": "A university computer lab with a 3D model of a city block and light rays on a screen, researcher seen from behind, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Scientists at Imperial College London",
+      "t": "7:32"
+    },
+    {
+      "n": 73,
+      "tool": "flux",
+      "prompt": "A researcher seen from behind at a screen showing a 3D model of a tall tower and the path of the sun, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "A team led by Professor",
+      "t": "7:37"
+    },
+    {
+      "n": 74,
+      "tool": "flux",
+      "prompt": "A printed scientific journal article on a desk, charts visible, text blurred, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "They published their study in",
+      "t": "7:43"
+    },
+    {
+      "n": 75,
+      "tool": "flux",
+      "prompt": "A computer simulation map of a city block with a bright red hot spot of focused sunlight, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "What they found was surprising.",
+      "t": "7:47"
+    },
+    {
+      "n": 76,
+      "tool": "flux",
+      "prompt": "Sunlit rooftops of old London buildings seen from above, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "But here is the twist.",
+      "stock_query": "london rooftops",
+      "t": "7:56"
+    },
+    {
+      "n": 77,
+      "tool": "flux",
+      "prompt": "People walking on a London pavement in soft daylight, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Where people walked, it was",
+      "stock_query": "london pedestrians",
+      "t": "8:06",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2019/12/30/30667-382777753_large.mp4",
+        "page": "https://pixabay.com/videos/id-30667/",
+        "user": "Dex_santana",
+        "id": 30667,
+        "duration": 8,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 78,
+      "tool": "flux",
+      "prompt": "Thick grey clouds rolling over London towers, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "London's famous grey weather was,",
+      "stock_query": "london clouds",
+      "t": "8:13",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2024/10/30/239150_medium.mp4",
+        "page": "https://pixabay.com/videos/id-239150/",
+        "user": "Whitechappel79",
+        "id": 239150,
+        "duration": 15,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 79,
+      "tool": "flux",
+      "prompt": "A lone pedestrian crossing a London street under a break in grey clouds, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Professor Rein put it in",
+      "t": "8:17"
+    },
+    {
+      "n": 80,
+      "tool": "flux",
+      "prompt": "Clouds passing in front of the sun over a city, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Sheer luck. Not the design.",
+      "stock_query": "clouds sun",
+      "t": "8:24",
+      "stock": {
+        "url": "https://cdn.pixabay.com/video/2016/06/22/3520-171835413_large.mp4",
+        "page": "https://pixabay.com/videos/id-3520/",
+        "user": "KlausHausmann",
+        "id": 3520,
+        "duration": 60,
+        "licence": "Pixabay Content License"
+      }
+    },
+    {
+      "n": 81,
+      "tool": "flux",
+      "prompt": "The curved glass tower against the sky at golden hour, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "If you like the part",
+      "t": "8:28"
+    },
+    {
+      "n": 82,
+      "tool": "flux",
+      "prompt": "Looking up at many shiny glass towers in a financial district, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "So what is the real",
+      "stock_query": "glass towers looking up",
+      "chapter": "The real flaw",
+      "t": "8:35"
+    },
+    {
+      "n": 83,
+      "tool": "flux",
+      "prompt": "A magnifying glass focusing sunlight into a single bright point, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "A face curved inward acts",
+      "stock_query": "magnifying glass sun",
+      "t": "8:45"
+    },
+    {
+      "n": 84,
+      "tool": "flux",
+      "prompt": "A giant magnifying glass held over a miniature model of a city street, dramatic sunlight, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Nobody set out to build",
+      "t": "8:56"
+    },
+    {
+      "n": 85,
+      "tool": "flux",
+      "prompt": "Separate neat building drawings laid side by side on a long table, each tidy on its own, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Each decision made sense on",
+      "t": "9:00"
+    },
+    {
+      "n": 86,
+      "tool": "flux",
+      "prompt": "A narrow beam of focused sunlight from a curved glass building striking a street below, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Put together, they made a",
+      "t": "9:09"
+    },
+    {
+      "n": 87,
+      "tool": "flux",
+      "prompt": "A curved glass hotel tower in a desert city at sunset, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "That is why the Vdara",
+      "t": "9:11"
+    },
+    {
+      "n": 88,
+      "tool": "flux",
+      "prompt": "Split view: a curved glass hotel tower in desert sun on the left, a curved glass office tower under grey London sky on the right, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "With the same kind of",
+      "t": "9:20"
+    },
+    {
+      "n": 89,
+      "tool": "flux",
+      "prompt": "The top-heavy London tower today with rows of horizontal fins on its south face, sunny, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Today, the fins are still",
+      "t": "9:23"
+    },
+    {
+      "n": 90,
+      "tool": "flux",
+      "prompt": "An architect's empty desk at night with drawings of a curved tower and a desk lamp, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Here is my question for",
+      "t": "9:34"
+    },
+    {
+      "n": 91,
+      "tool": "flux",
+      "prompt": "Architectural drawings on a table with a patch of sunlight slowly crossing them, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Or is this the kind",
+      "t": "9:42"
+    },
+    {
+      "n": 92,
+      "tool": "flux",
+      "prompt": "The top-heavy London tower at dusk with its fins, quiet street below, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Tell me in the comments.",
+      "t": "9:49"
+    },
+    {
+      "n": 93,
+      "tool": "flux",
+      "prompt": "A space telescope orbiting high above the Earth, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "Next time, we leave the",
+      "t": "9:51"
+    },
+    {
+      "n": 94,
+      "tool": "flux",
+      "prompt": "Close-up of a huge polished telescope mirror in a clean room, engineers in white suits seen from behind, moody 35mm documentary cinematography, cool grey London light with warm sun glare, photorealistic, no text, no logos",
+      "cue": "And its main mirror was",
+      "t": "10:00"
+    }
+  ],
+  "short": {
+    "title": "This London Skyscraper Melted a Car #shorts",
+    "en": "short_en.txt",
+    "ar": "short_ar.txt",
+    "scenes": [
+      {
+        "tool": "flux",
+        "use": 1
+      },
+      {
+        "tool": "flux",
+        "use": 2
+      },
+      {
+        "tool": "flux",
+        "use": 3
+      },
+      {
+        "tool": "flux",
+        "use": 7
+      },
+      {
+        "tool": "flux",
+        "use": 29
+      },
+      {
+        "tool": "flux",
+        "use": 33
+      },
+      {
+        "tool": "flux",
+        "use": 37
+      },
+      {
+        "tool": "flux",
+        "use": 38
+      },
+      {
+        "tool": "flux",
+        "use": 72
+      },
+      {
+        "tool": "flux",
+        "use": 76
+      },
+      {
+        "tool": "flux",
+        "use": 78
+      },
+      {
+        "tool": "flux",
+        "use": 79
+      }
+    ]
+  }
+}
