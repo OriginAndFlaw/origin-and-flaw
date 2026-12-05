@@ -66,10 +66,19 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
       [x] scenes: 94 (team/state/ep10_scenes_builder.py; re-running it drops stock picks), cue_check 30 -> 0;
       [x] Pixabay: 31 searched, 11 picked (6,10,23,26,30,40,49,67,77,78,80), rest go to Flow (83 stills).
       [x] voices: EN 623 s (91-96 Hz), ES 697 s (87-89 Hz), committed in episodes/ep10-walkie-talkie/voice.
-      Next: stills when Flow is signed in, then render, Gemini review, picture reviewer, evaluator.
+      [x] stills (5 Dec 21:40: 80 Flow stills checked on numbered sheets, no wrong tiles; 48 (London rooftop
+      behind a Vegas pool), 74 and 79 (Flow blocked: "unusual activity") replaced by Pixabay 48:2, 74:1, 79:2;
+      cue_check 30 -> 0). [x] render (5 Dec 21:51: qa all OK, 10.39 min, -14.9 LUFS, Short 36 s, es fitted to 623 s);
+      [x] picture reviewer (long sheet every 8 s + Short every 3 s: no wrong tiles, pictures match; nit: in the Short
+      "Imperial College" sits on a street shot and "clouds weakened it" on the lab screen, one slot late).
+      Left: Gemini review (blocked on key), evaluator, then schedule after EP09 (15 Dec evening is the next free one).
 - [ ] Growth: Reddit drafts for the owner (memory reddit-coach), honest only. No bots, no fake engagement.
 
 ## Log
+- 5 Dec (worker run, 21:30): EP10 stills 19-94 contact-sheeted (5 sheets): all match their words, no ID cards or
+  personal photos. 48 rejected (pool with London terraces behind; the scene is Las Vegas). Two jobs had failed: 74 with
+  Flow's "unusual activity" block -> no more Flow this run; 74, 79 and 48 taken from Pixabay instead. 94/94 pictures,
+  cue_check 0 problems. EP10 render done and checked (see item). Queues unchanged (to 13 Dec), EP09 still waits on the Gemini key.
 - 5 Dec (worker run, 18:30): EP09 render checked (qa all OK; long sheet every 8 s + Short every 3 s clean). Gemini
   review blocked (key's project has the API off -> Needs the owner). Flow: the two standalone servers (8787 old code from
   4 Dec, 8799 with a lost token) stopped; ONE standalone `node dist/studio.js` on 8787 with the 5 Dec build now. EP10: 83
