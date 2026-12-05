@@ -65,3 +65,5 @@ in YouTube Studio (built-in browser, the owner is signed in) right after each po
   osT_hmi-9Ag and BFBGXvOHNDA - the watch page's comment section never loads while the Browser pane is hidden
   (scheduled run, no window). Instagram 13 posts (Tacoma reel reached; no comments, no DMs); Facebook page Tacoma
   reel posted 22:31, no viewer comments. Analytics: 19 subscribers, 28.3 watch hours in the last 28 days.
+
+- [ ] AI review (free, never costs money): `python -X utf8 -m oaf.review --episode <ep> --file <long.mp4> --kind long` and the same with `--kind short` for every Short. FIX = do not schedule; fix and render again. A PASS is a second opinion, not a replacement for the contact-sheet and listening checks.

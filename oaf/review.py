@@ -1,4 +1,4 @@
-"""Final AI review of a finished video before it is scheduled (owner, 5 Dec 2026).
+﻿"""Final AI review of a finished video before it is scheduled (owner, 5 Dec 2026).
 
 Gemini watches and listens to the whole file and checks it against the script: picture matches the words, no broken
 AI pictures, no picture held too long, no audio glitches, the Short's closing line. It uses ONLY the key from the
@@ -19,7 +19,7 @@ from pathlib import Path
 import requests
 
 API = "https://generativelanguage.googleapis.com"
-MODEL = "gemini-2.5-flash"
+MODEL = "gemini-flash-latest"  # 2.5-flash answered 404 on the free tier (5 Dec 2026)
 ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -87,12 +87,22 @@ def review(video: Path, script: str, kind: str, key: str) -> dict:
     body = {"contents": [{"parts": [{"file_data": {"mime_type": "video/mp4", "file_uri": f["uri"]}},
                                     {"text": PROMPT.format(kind=kind, closing=closing, script=script[:30000])}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
-    r = requests.post(f"{API}/v1beta/models/{MODEL}:generateContent", headers={"x-goog-api-key": key},
-                      json=body, timeout=900)
+    r = None
+    for model in (MODEL, "gemini-3.5-flash", "gemini-2.5-flash-lite"):  # busy (503) or missing (404): try the next
+        for attempt in range(3):
+            r = requests.post(f"{API}/v1beta/models/{model}:generateContent", headers={"x-goog-api-key": key},
+                              json=body, timeout=900)
+            if r.status_code not in (500, 503):
+                break
+            time.sleep(20 * (attempt + 1))
+        if r.ok or r.status_code == 429:
+            print(f"(reviewed by {model})")
+            break
     requests.delete(f"{API}/v1beta/{f['name']}", headers={"x-goog-api-key": key}, timeout=60)
     if r.status_code == 429:
         sys.exit("free Gemini limit used up for today: review again tomorrow (no money is spent)")
-    r.raise_for_status()
+    if not r.ok:
+        sys.exit(f"Gemini said {r.status_code}: {r.text[:500]}")
     text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
     return json.loads(text)
 
