@@ -69,7 +69,8 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
       [x] source spot-check (Imperial release 2 Apr 2019, news/190748: PASS, one fix "for much of the day");
       [x] scenes: 94 (team/state/ep10_scenes_builder.py; re-running it drops stock picks), cue_check 30 -> 0;
       [x] Pixabay: 31 searched, 11 picked (6,10,23,26,30,40,49,67,77,78,80), rest go to Flow (83 stills).
-      Next: voices EN + ES (see log), then stills when Flow is signed in, render, reviews.
+      [x] voices: EN 623 s (91-96 Hz), ES 697 s (87-89 Hz), committed in episodes/ep10-walkie-talkie/voice.
+      Next: stills when Flow is signed in, then render, Gemini review, picture reviewer, evaluator.
 - [ ] Growth: Reddit drafts for the owner (memory reddit-coach), honest only. No bots, no fake engagement.
 
 ## Log
@@ -78,6 +79,10 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
   many days" -> "for much of the day" (EN+ES, the study modelled one day). 94 scenes written (real people only from
   behind, no logos), Short scenes hand-matched to its lines. Pixabay sheets checked: rejected Empire State/NYC towers,
   London Eye for the tower, generic pools for the Vdara, abstract "blinds". Picked 11.
+  Voices made with Gemini (OAF_SAVE_VOICE=1): EN 10.4 min, ES 11.6 min (1.12x). voice_review claimed narrator
+  changes at 1:38/3:21/4:49, but the measured median pitch of each stretch is 91.4/93.0/94.1/92.0/96.4 Hz: steady,
+  so the take is kept; recheck at the Gemini review after render. pron_check: Vinoly heard "Vignoli" (close to the
+  real "vee-NYO-lee"), Vdara "Videra", Vauxhall "voxel" (= VOX-hall), Permasteelisa "permus de lisa": all kept.
 - 5 Dec (worker run, 06:30): Flow still signed out. EP10 plain-language pass (11 small edits), Spanish script,
   Arabic Short, audit PASS on the edits. Imperial College page refused the fetcher (403), so the source spot-check
   waits. Queues: both to 11 Dec.
