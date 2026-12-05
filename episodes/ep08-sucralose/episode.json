@@ -881,5 +881,156 @@
         "use": 6
       }
     ]
-  }
+  },
+  "extra_shorts": [
+    {
+      "id": "b",
+      "title": "He Heard \"Taste\" Instead of \"Test\" #shorts",
+      "en": "short_b_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 7
+        },
+        {
+          "tool": "flux",
+          "use": 12
+        },
+        {
+          "tool": "flux",
+          "use": 13
+        },
+        {
+          "tool": "flux",
+          "use": 14
+        },
+        {
+          "tool": "flux",
+          "use": 15
+        },
+        {
+          "tool": "flux",
+          "use": 11
+        },
+        {
+          "tool": "flux",
+          "use": 17
+        },
+        {
+          "tool": "flux",
+          "use": 21
+        },
+        {
+          "tool": "flux",
+          "use": 22
+        },
+        {
+          "tool": "flux",
+          "use": 30
+        },
+        {
+          "tool": "flux",
+          "use": 62
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Same Sweetener, Two Different Safe Limits #shorts",
+      "en": "short_c_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 132
+        },
+        {
+          "tool": "flux",
+          "use": 40
+        },
+        {
+          "tool": "flux",
+          "use": 21
+        },
+        {
+          "tool": "flux",
+          "use": 43
+        },
+        {
+          "tool": "flux",
+          "use": 134
+        },
+        {
+          "tool": "flux",
+          "use": 29
+        },
+        {
+          "tool": "flux",
+          "use": 44
+        },
+        {
+          "tool": "flux",
+          "use": 135
+        },
+        {
+          "tool": "flux",
+          "use": 133
+        },
+        {
+          "tool": "flux",
+          "use": 141
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "title": "Diet Pepsi Switched Sweeteners, Then Switched Back #shorts",
+      "en": "short_d_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 38
+        },
+        {
+          "tool": "flux",
+          "use": 131
+        },
+        {
+          "tool": "flux",
+          "use": 125
+        },
+        {
+          "tool": "flux",
+          "use": 4
+        },
+        {
+          "tool": "flux",
+          "use": 26
+        },
+        {
+          "tool": "flux",
+          "use": 3
+        },
+        {
+          "tool": "flux",
+          "use": 28
+        },
+        {
+          "tool": "flux",
+          "use": 126
+        },
+        {
+          "tool": "flux",
+          "use": 31
+        },
+        {
+          "tool": "flux",
+          "use": 120
+        },
+        {
+          "tool": "flux",
+          "use": 62
+        }
+      ]
+    }
+  ]
 }
