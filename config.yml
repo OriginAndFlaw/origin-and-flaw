@@ -11,7 +11,7 @@ video:
   ken_burns_zoom: 0.10   # how far each still zooms over its time (0.10 = 10 %)
 
 voice:
-  engine: gemini      # gemini (Google AI Studio voice, free daily limit, falls back to edge) | edge (free, no key) | chirp (Google Cloud TTS Chirp 3 HD, needs GOOGLE_TTS_KEY_JSON + billing)
+  engine: chirp       # owner 5 Dec 2026: every voice through Cloud TTS (covered by the GCP credit, free tier first). Was gemini. gemini (Google AI Studio voice, free daily limit, falls back to edge) | edge (free, no key) | chirp (Google Cloud TTS Chirp 3 HD, needs GOOGLE_TTS_KEY_JSON + billing)
   pronounce:          # respelled for the voice only (whole words); add any word the pronunciation check flags
     kilns: kilnz
     pozzolana: pot-so-LAH-nah
