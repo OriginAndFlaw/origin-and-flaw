@@ -286,7 +286,7 @@ def narrate(text: str, lang: str, cfg: dict, out_wav: Path) -> Path:
         for word, say in (vc.get("pronounce") or {}).items():
             text = _re.sub(rf"{_re.escape(word)}", say, text, flags=_re.I)
     take = PREREC / f"{_take_id(text, lang, vc)}.m4a" if PREREC else None
-    if take and take.exists() and vc["engine"] == "gemini":
+    if take and take.exists() and vc["engine"] in ("gemini", "chirp"):  # a take recorded earlier (e.g. on the Cloud credit before it expires) costs nothing to reuse
         log(f"using the pre-recorded {lang} narration {take.name}")
         run(["ffmpeg", "-y", "-i", str(take), "-ac", "1", "-ar", "48000", str(out_wav)])
         return out_wav
