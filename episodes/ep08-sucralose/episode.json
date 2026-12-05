@@ -837,31 +837,48 @@
     "ar": "short_ar.txt",
     "scenes": [
       {
-        "n": "s1",
-        "tool": "flow",
-        "prompt": "A plain white paper sweetener packet poured onto a small kitchen scale, white grains piling up in slow motion, moody 35mm documentary cinematography, dark teal and amber color grading, photorealistic, no text",
-        "clip": "hook/short.mp4",
-        "use": 5
+        "tool": "flux",
+        "use": 33
       },
       {
         "tool": "flux",
-        "use": 5
+        "use": 34
       },
       {
         "tool": "flux",
-        "use": 20
+        "use": 129
       },
       {
         "tool": "flux",
-        "use": 35
+        "use": 36
       },
       {
         "tool": "flux",
-        "use": 50
+        "use": 127
       },
       {
         "tool": "flux",
-        "use": 65
+        "use": 128
+      },
+      {
+        "tool": "flux",
+        "use": 21
+      },
+      {
+        "tool": "flux",
+        "use": 22
+      },
+      {
+        "tool": "flux",
+        "use": 12
+      },
+      {
+        "tool": "flux",
+        "use": 14
+      },
+      {
+        "tool": "flux",
+        "use": 6
       }
     ]
   }
