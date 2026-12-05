@@ -4,17 +4,7 @@ The worker task `origin-flaw-worker` (every 3 hours) takes the FIRST unchecked i
 ticks what is finished, adds what it learned, commits. Never skip a quality step to go faster.
 
 ## Needs the owner
-- 4 Dec ~16:00: the Flow Chrome window (CDP 9333) is SIGNED OUT of Google (flow.google.com/about). All 74 EP08 still
-  jobs failed with "Not signed in". The owner signs in to Flow in that Chrome window (npm run login in
-  C:/Users/HP/flow-mcp if the window is closed). Then re-send the EP08 stills (scratch json ep08_g0/ep08_g1 or rebuild
-  from team/state/ep08_ns0/ns1 + episode.json prompts) on the 8799 server.
-- 4 Dec ~19:00 (worker run): Flow still SIGNED OUT (status on 8787: signedIn false). EP08 and EP09 stills both wait.
-- 4 Dec ~19:30 (worker run): still SIGNED OUT. Nothing more can move on EP08/EP09 until the owner signs in.
-- 4 Dec ~21:30 (worker run): still SIGNED OUT (8787 status signedIn false).
-- 5 Dec ~03:30 (worker run): still SIGNED OUT. The 8799 test server is not running either (no token).
-- 5 Dec ~06:30 (worker run): still SIGNED OUT (8787 signedIn false; 8799 token mismatch / not running).
-- 5 Dec ~09:30 (worker run): still SIGNED OUT (8787 status: flow.google.com/about, signedIn false). EP08, EP09 and now
-  EP10 stills (83) all wait for the owner's sign-in.
+- (none) Flow signed in again 5 Dec.
 
 ## Owner's standing words (4 Dec 2026, before leaving)
 - Keep making new videos without stopping.
@@ -44,7 +34,8 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - [ ] EP09 before render: [x] auditor PASS (team/reports/ep09-audit.md); [x] English + Spanish voice recorded and
       committed (episodes/ep09-sadd-el-kafara/voice/, en 11.8 min 93.6 Hz, es 13.3 min 88.9 Hz); [x] pron_check clean.
       Left: render (after the stills), Gemini review, picture reviewer, evaluator. Short scenes in episode.json are placeholders: hand-pick.
-- [ ] EP08 Sucralose stills: 74 Flow images re-queued 4 Dec on the 8799 server (the first two batches failed on the
+- [x] EP08 Sucralose stills (done 5 Dec: 74/74 in images/, checked; 5 were the owner's iPhone HEIC uploads -> deleted,
+      flow-mcp now rejects HEIC results): 74 Flow images re-queued 4 Dec on the 8799 server (the first two batches failed on the
       aspect menu), folders
       flow-mcp-out/OriginAndFlaw-EP08-stills-0/-1, scene numbers in team/state/ep08_ns0.json and ep08_ns1.json = the order of
       scenes without stock and without images in episodes/ep08-sucralose/episode.json). Check EVERY image on a numbered
