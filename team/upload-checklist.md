@@ -66,4 +66,11 @@ in YouTube Studio (built-in browser, the owner is signed in) right after each po
   (scheduled run, no window). Instagram 13 posts (Tacoma reel reached; no comments, no DMs); Facebook page Tacoma
   reel posted 22:31, no viewer comments. Analytics: 19 subscribers, 28.3 watch hours in the last 28 days.
 
+- 7 Dec (nightly check, 23:26 Qatar): Short hK-c8MrfiE8 "Why This Ancient Gear Has 223 Teeth" (EP05 extra, 0:57) posted
+  22:45 Qatar (publish run started 22:44, not 22:30); morning Short E3SO3rVIBtY (Tacoma b, 0:37) at 05:01. Both public.
+  Instagram 19 posts (all reached, 0 comments on the latest 7); Facebook has tonight's reel. Studio steps NOT done: the
+  built-in browser is signed OUT of Google, Instagram and Facebook. To check/do: language, altered content, Related
+  video and question comment on hK-c8MrfiE8, E3SO3rVIBtY, s2k0qaMrFak, jkbKyH99QA0, lCAMPh-R6BA, wWUXHnS93yE (no
+  record here of 5-6 Dec work); question comments on osT_hmi-9Ag and BFBGXvOHNDA. DMs and Facebook comments not read.
+
 - [ ] AI review (free, never costs money): `python -X utf8 -m oaf.review --episode <ep> --file <long.mp4> --kind long` and the same with `--kind short` for every Short. FIX = do not schedule; fix and render again. A PASS is a second opinion, not a replacement for the contact-sheet and listening checks.
