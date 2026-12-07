@@ -899,5 +899,160 @@
         "use": 79
       }
     ]
-  }
+  },
+  "extra_shorts": [
+    {
+      "id": "b",
+      "title": "The Hotel Pool That Warned London #shorts",
+      "en": "short_b_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 3
+        },
+        {
+          "tool": "flux",
+          "use": 45
+        },
+        {
+          "tool": "flux",
+          "use": 49
+        },
+        {
+          "tool": "flux",
+          "use": 46
+        },
+        {
+          "tool": "flux",
+          "use": 47
+        },
+        {
+          "tool": "flux",
+          "use": 48
+        },
+        {
+          "tool": "flux",
+          "use": 44
+        },
+        {
+          "tool": "flux",
+          "use": 7
+        },
+        {
+          "tool": "flux",
+          "use": 55
+        },
+        {
+          "tool": "flux",
+          "use": 89
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "title": "The 110°C London Number That Isn't From London #shorts",
+      "en": "short_c_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 50
+        },
+        {
+          "tool": "flux",
+          "use": 51
+        },
+        {
+          "tool": "flux",
+          "use": 38
+        },
+        {
+          "tool": "flux",
+          "use": 52
+        },
+        {
+          "tool": "flux",
+          "use": 54
+        },
+        {
+          "tool": "flux",
+          "use": 53
+        },
+        {
+          "tool": "flux",
+          "use": 51
+        },
+        {
+          "tool": "flux",
+          "use": 19
+        },
+        {
+          "tool": "flux",
+          "use": 20
+        },
+        {
+          "tool": "flux",
+          "use": 21
+        },
+        {
+          "tool": "flux",
+          "use": 89
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "title": "How London Fixed the Tower That Melted a Car #shorts",
+      "en": "short_d_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 3
+        },
+        {
+          "tool": "flux",
+          "use": 29
+        },
+        {
+          "tool": "flux",
+          "use": 33
+        },
+        {
+          "tool": "flux",
+          "use": 41
+        },
+        {
+          "tool": "flux",
+          "use": 42
+        },
+        {
+          "tool": "flux",
+          "use": 62
+        },
+        {
+          "tool": "flux",
+          "use": 65
+        },
+        {
+          "tool": "flux",
+          "use": 64
+        },
+        {
+          "tool": "flux",
+          "use": 63
+        },
+        {
+          "tool": "flux",
+          "use": 57
+        },
+        {
+          "tool": "flux",
+          "use": 66
+        },
+        {
+          "tool": "flux",
+          "use": 89
+        }
+      ]
+    }
+  ]
 }

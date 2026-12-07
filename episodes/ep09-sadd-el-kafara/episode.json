@@ -932,5 +932,160 @@
         "use": 95
       }
     ]
-  }
+  },
+  "extra_shorts": [
+    {
+      "id": "b",
+      "title": "The Missing Dam Part That Wasn't to Blame #shorts",
+      "en": "short_b_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 53
+        },
+        {
+          "tool": "flux",
+          "use": 50
+        },
+        {
+          "tool": "flux",
+          "use": 6
+        },
+        {
+          "tool": "flux",
+          "use": 49
+        },
+        {
+          "tool": "flux",
+          "use": 74
+        },
+        {
+          "tool": "flux",
+          "use": 80
+        },
+        {
+          "tool": "flux",
+          "use": 78
+        },
+        {
+          "tool": "flux",
+          "use": 77
+        },
+        {
+          "tool": "flux",
+          "use": 83
+        },
+        {
+          "tool": "flux",
+          "use": 63
+        },
+        {
+          "tool": "flux",
+          "use": 95
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "title": "How Mud Proved This Dam Never Worked #shorts",
+      "en": "short_c_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 6
+        },
+        {
+          "tool": "flux",
+          "use": 72
+        },
+        {
+          "tool": "flux",
+          "use": 7
+        },
+        {
+          "tool": "flux",
+          "use": 46
+        },
+        {
+          "tool": "flux",
+          "use": 69
+        },
+        {
+          "tool": "flux",
+          "use": 70
+        },
+        {
+          "tool": "flux",
+          "use": 62
+        },
+        {
+          "tool": "flux",
+          "use": 63
+        },
+        {
+          "tool": "flux",
+          "use": 71
+        },
+        {
+          "tool": "flux",
+          "use": 96
+        },
+        {
+          "tool": "flux",
+          "use": 95
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "title": "Inside Egypt's 4,600-Year-Old Stone Sandwich #shorts",
+      "en": "short_d_en.txt",
+      "scenes": [
+        {
+          "tool": "flux",
+          "use": 2
+        },
+        {
+          "tool": "flux",
+          "use": 32
+        },
+        {
+          "tool": "flux",
+          "use": 33
+        },
+        {
+          "tool": "flux",
+          "use": 36
+        },
+        {
+          "tool": "flux",
+          "use": 37
+        },
+        {
+          "tool": "flux",
+          "use": 38
+        },
+        {
+          "tool": "flux",
+          "use": 40
+        },
+        {
+          "tool": "flux",
+          "use": 41
+        },
+        {
+          "tool": "flux",
+          "use": 61
+        },
+        {
+          "tool": "flux",
+          "use": 66
+        },
+        {
+          "tool": "flux",
+          "use": 95
+        }
+      ]
+    }
+  ]
 }
