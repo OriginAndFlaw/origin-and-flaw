@@ -4,10 +4,7 @@ The worker task `origin-flaw-worker` (every 3 hours) takes the FIRST unchecked i
 ticks what is finished, adds what it learned, commits. Never skip a quality step to go faster.
 
 ## Needs the owner
-- (5 Dec 18:40) The Gemini review cannot run: the key in ~/.flow-mcp/gemini-key-oaf belongs to the PAID project
-  (Gemini API was switched off there on 5 Dec, Google answers 403 SERVICE_DISABLED). Please make a new AI Studio key in
-  the FREE project "OAF Gemini Free" (oaf-gemini-free, billing off) and save it in ~/.flow-mcp/gemini-key-oaf yourself.
-  Do NOT switch the API back on in the paid project. Until then EP09 waits (queue is full to 13 Dec anyway).
+- (nothing open; 9 Dec: the free Gemini key in ~/.flow-mcp/gemini-key-oaf works, answers 200)
 
 ## Owner's standing words (4 Dec 2026, before leaving)
 - Keep making new videos without stopping.
@@ -18,7 +15,7 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - Perfection: every still, every render, every Short is checked on a contact sheet before it is scheduled.
 
 ## Queue status (update every run)
-- Scheduled to 13 Dec 22:30 (evening) and 13 Dec 05:00 (morning) (checked 5 Dec 15:50). Next: EP09 long for the
+- Scheduled to 14 Dec 22:30 (evening) and 16 Dec 05:00 (morning) (checked 9 Dec 22:10). EP10 next: 15 Dec evening. Next: EP09 long for the
   next free evening after its render + reviews, and its Shorts. Keep at least 5 days ahead.
 
 ## Flow note (4 Dec 2026)
@@ -34,11 +31,12 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
       episodes/ep09-sadd-el-kafara/episode.json). Folder flow-mcp-out/OriginAndFlaw-EP09-stills. Contact-sheet every one.
       Copy good ones to episodes/ep09-sadd-el-kafara/images/NN.jpeg. DO NOT re-run team/state/ep09_scenes_builder.py:
       it overwrites episode.json and drops the 12 Pixabay picks (10,11,12,23,24,48,50,51,65,77,81,101).
-- [ ] EP09 before render: [x] auditor PASS (team/reports/ep09-audit.md); [x] English + Spanish voice recorded and
+- [x] EP09 before render: [x] auditor PASS (team/reports/ep09-audit.md); [x] English + Spanish voice recorded and
       committed (episodes/ep09-sadd-el-kafara/voice/, en 11.8 min 93.6 Hz, es 13.3 min 88.9 Hz); [x] pron_check clean.
       [x] render (5 Dec: qa all OK, 11.8 min, -15.0 LUFS, es 708 s = video); [x] picture reviewer (long sheet every 8 s
       and Short every 3 s: no wrong tiles, pictures match words; nit: 2:33 "four storey building" shows ~7 floors).
-      Left: Gemini review (BLOCKED, see Needs the owner), evaluator, then schedule 14 Dec evening.
+      [x] AI review long + Short PASS; [x] evaluator PASS (team/reports/ep09-evaluation.md); [x] scheduled 9 Dec:
+      long + main Short 14 Dec evening, extras b/c/d mornings 14/15/16 Dec (sheets checked, no wrong tiles).
 - [x] EP08 Sucralose stills (done 5 Dec: 74/74 in images/, checked; 5 were the owner's iPhone HEIC uploads -> deleted,
       flow-mcp now rejects HEIC results): 74 Flow images re-queued 4 Dec on the 8799 server (the first two batches failed on the
       aspect menu), folders
@@ -75,6 +73,10 @@ ticks what is finished, adds what it learned, commits. Never skip a quality step
 - [ ] Growth: Reddit drafts for the owner (memory reddit-coach), honest only. No bots, no fake engagement.
 
 ## Log
+- 9 Dec (worker run, 22:00): the Gemini key note was stale (free key saved 5 Dec, answers 200). EP09 AI review PASS
+  (long + Short, done earlier), evaluator PASS, extras b/c/d sheet-checked (no wrong tiles). EP09 queued: long 14 Dec
+  evening, b/c/d mornings 14-16 Dec. EP10 AI review started. A second session was working in the repo at the same
+  time (EP11 research, EP10 extras render): left its files alone.
 - 5 Dec (worker run, 21:30): EP10 stills 19-94 contact-sheeted (5 sheets): all match their words, no ID cards or
   personal photos. 48 rejected (pool with London terraces behind; the scene is Las Vegas). Two jobs had failed: 74 with
   Flow's "unusual activity" block -> no more Flow this run; 74, 79 and 48 taken from Pixabay instead. 94/94 pictures,
