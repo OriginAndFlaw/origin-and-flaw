@@ -25,3 +25,4 @@ ep07-laufenburg 2026-12-08
 ep06-tacoma 2026-12-09 d
 ep07-laufenburg 2026-12-09 b
 ep07-laufenburg 2026-12-10 c
+ep07-laufenburg 2026-12-10 d
